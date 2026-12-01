@@ -1,0 +1,10 @@
+slug,estado,titulo,descripcion,ocasiones,precio_aprox,emoji,imagen,link_afiliado,full,envio_gratis,cuotas,rating,destacado,ml_id,comision_pct,video,revisado,notas
+vaso-termico-cervecero,publicado,Vaso térmico cervecero,"La birra fría hasta el último trago, aunque haga 38°. Regalo unisex que no falla.",amigo-invisible|parrillero,19500,🍺,,,si,si,3 cuotas sin interés,4.7,si,,9,,2026-11-27,EJEMPLO: completar link e imagen
+juego-cartas-previa,publicado,Juego de cartas para la previa,"El que salva Nochebuena cuando la sobremesa se pone densa. Risas garantizadas (y algún ofendido).",amigo-invisible|verano,16000,🃏,,,si,no,,4.8,si,,9,,2026-11-27,EJEMPLO
+molde-hielo-esferico,publicado,Molde de silicona para hielo esférico,"Parece de bar caro, cuesta dos mangos. Ideal para el fernet de las fiestas.",amigo-invisible|parece-caro,11000,🧊,,,no,no,,4.6,no,,10,,2026-11-27,EJEMPLO
+auto-control-remoto,publicado,Auto a control remoto todoterreno,"Sube cordones, derrapa en el pasto y aguanta golpes. El regalo que más se ve en la mañana de Reyes.",reyes,52000,🚙,,,si,si,6 cuotas sin interés,4.5,si,,9,,2026-11-27,EJEMPLO
+consola-retro,publicado,Consola retro portátil con cientos de juegos,"Para el chico… y para el padre que se la va a robar. Cientos de clásicos en el bolsillo.",reyes|parece-caro,34000,🎮,,,si,si,3 cuotas sin interés,4.4,no,,8,,2026-11-27,EJEMPLO
+pistola-agua-electrica,publicado,Pistola de agua eléctrica de ráfaga,"Gana todas las guerras de agua del verano. Se carga por USB.",verano|reyes,36000,💦,,,si,no,,4.5,no,,9,,2026-11-27,EJEMPLO
+inflable-gigante,publicado,Inflable gigante para la pileta,"El flamenco que aparece en todas las fotos de enero.",verano,27000,🦩,,,no,si,,4.3,no,,9,,2026-11-27,EJEMPLO
+airfryer,link-pendiente,Freidora de aire 5 litros,"Milanesas crocantes sin una gota de aceite. Regalo grande para la casa.",parece-caro,140000,🍟,,,si,si,12 cuotas sin interés,4.7,no,,4,,,EJEMPLO: falta generar link en la Central de Afiliados
+parlante-bluetooth,idea,Parlante bluetooth resistente al agua,"Música en la pileta sin miedo a que se moje.",verano,45000,🔊,,,,,,,,,8,,,Buscar uno con buena reputación

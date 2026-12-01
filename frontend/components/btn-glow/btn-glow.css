@@ -1,0 +1,134 @@
+/**
+ * Corebase UI · Botón con brillo (candidato a OMNI_ENGINE; hoy vive en la tienda)
+ * Capa: @layer components
+ *
+ * Basado en "AI button" de Uiverse.io por prikshit_1236 (licencia MIT, uiverse.io), adaptado al framework:
+ *   · El color sale de UNA variable, `--btn-color` (por defecto, el acento del tema). El degradado usa la misma escala
+ *     de luminosidad que las utilidades `bg-*_±N` (±0.08), y el halo y el resplandor, el mismo color con transparencia.
+ *   · El texto lo elige `contrast-color()` sobre ese color: cambia solo con el modo claro/oscuro.
+ *   · Medidas, radio, tipografía y tiempos: tokens. Sin la fuente "Outfit" ni el reset propio del original.
+ *   · Sin `<span>` obligatorio: el brillo y el grano van en capas DEBAJO del texto (`isolation` + `z-index: -1`).
+ *
+ * Uso:  <button class="btn btn-glow">Ver en Mercado Libre</button>          (grande: la ficha)
+ *       <a class="btn btn-glow btn-sm">Ver en Mercado Libre</a>          (chico: tarjetas y banners)
+ *       <a class="btn btn-glow" style="--btn-color: var(--color-success)">…</a>
+ */
+
+@layer components {
+  .btn-glow {
+    --btn-color: var(--color-accent);
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: var(--space_4) var(--space_10);
+    border: 0;
+    border-radius: var(--radius_full);
+    background: linear-gradient(180deg,
+      oklch(from var(--btn-color) calc(l + 0.08) c h) 0%,
+      var(--btn-color) 45%,
+      oklch(from var(--btn-color) calc(l - 0.08) c h) 100%);
+    color: contrast-color(var(--btn-color));
+    font-size: var(--font-size_1);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    box-shadow:
+      0 0 0 6px color-mix(in oklch, var(--btn-color) 12%, transparent),
+      0 10px 30px color-mix(in oklch, var(--btn-color) 35%, transparent),
+      inset 0 2px 10px rgb(255 255 255 / 0.22);
+    transition:
+      translate var(--duration-slow) var(--easing),
+      scale var(--duration-slow) var(--easing),
+      box-shadow var(--duration-slow) var(--easing);
+
+    /* Brillo de arriba. */
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 2px;
+      z-index: -1;
+      border-radius: inherit;
+      background: linear-gradient(180deg, rgb(255 255 255 / 0.22), rgb(255 255 255 / 0.05) 45%, transparent);
+      pointer-events: none;
+    }
+
+    /* Grano y resplandor de abajo. */
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: inherit;
+      background-image:
+        radial-gradient(circle at bottom center, rgb(255 255 255 / 0.42) 0%, rgb(255 255 255 / 0.18) 18%,
+          rgb(255 255 255 / 0.06) 35%, transparent 65%),
+        radial-gradient(rgb(255 255 255 / 0.14) 0.8px, transparent 0.8px),
+        radial-gradient(rgb(255 255 255 / 0.08) 0.5px, transparent 0.5px),
+        radial-gradient(rgb(0 0 0 / 0.08) 0.7px, transparent 0.7px);
+      background-size: 100% 100%, 4px 4px, 7px 7px, 5px 5px;
+      background-position: center, 0 0, 2px 2px, 1px 3px;
+      opacity: 0.55;
+      mix-blend-mode: overlay;
+      pointer-events: none;
+    }
+
+    &:hover {
+      /* Pisa el oscurecido del `.btn` base: este botón se levanta en vez de cambiar de color. */
+      background: linear-gradient(180deg,
+        oklch(from var(--btn-color) calc(l + 0.08) c h) 0%,
+        var(--btn-color) 45%,
+        oklch(from var(--btn-color) calc(l - 0.08) c h) 100%);
+      translate: 0 -2px;
+      scale: 1.02;
+      box-shadow:
+        0 0 0 10px color-mix(in oklch, var(--btn-color) 16%, transparent),
+        0 16px 40px color-mix(in oklch, var(--btn-color) 42%, transparent),
+        inset 0 2px 10px rgb(255 255 255 / 0.28);
+    }
+
+    &:active {
+      translate: 0 0;
+      scale: 0.98;
+    }
+
+    /* Chico (tarjetas, banners): menos relleno, halo y resplandor más cortos para no invadir a los vecinos. */
+    &.btn-sm {
+      padding: var(--space_2) var(--space_5);
+      font-size: var(--font-size_-1);
+      font-weight: 700;
+      box-shadow:
+        0 0 0 3px color-mix(in oklch, var(--btn-color) 14%, transparent),
+        0 6px 16px color-mix(in oklch, var(--btn-color) 35%, transparent),
+        inset 0 2px 6px rgb(255 255 255 / 0.22);
+
+      &:hover {
+        box-shadow:
+          0 0 0 5px color-mix(in oklch, var(--btn-color) 18%, transparent),
+          0 10px 22px color-mix(in oklch, var(--btn-color) 42%, transparent),
+          inset 0 2px 6px rgb(255 255 255 / 0.28);
+      }
+    }
+  }
+
+  /* Deshabilitado ("Link próximamente"): el mismo botón, apagado y quieto. */
+  .btn-glow:is(:disabled, [aria-disabled="true"]) {
+    cursor: not-allowed;
+    filter: grayscale(0.7);
+    opacity: 0.6;
+
+    &:is(:hover, :active) {
+      translate: none;
+      scale: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .btn-glow,
+    .btn-glow:hover,
+    .btn-glow:active {
+      translate: none;
+      scale: none;
+      transition: box-shadow var(--duration-fast) linear;
+    }
+  }
+}

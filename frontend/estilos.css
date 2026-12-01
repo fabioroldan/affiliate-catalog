@@ -1,0 +1,13 @@
+/**
+ * Punto de entrada del CSS de la tienda, enlazado con <link> en `index.html`.
+ *
+ * Va como <link> y no como `import` en `main.js`: en `npm run dev` Vite inyecta el CSS importado desde JS recién
+ * cuando corre el módulo, así que la primera pintura salía SIN estilos y después todo saltaba (CLS 0.36 + 0.46,
+ * medido). Enlazado, bloquea el render igual en dev que en el build (donde Vite lo empaqueta en un solo archivo).
+ */
+@import 'omni-engine/framework/css/framework.css';
+@import './themes/don-noel/don-noel.theme.css';
+@import './iconos/iconos.css';
+@import './components/carousel/carousel.css';
+@import './components/btn-glow/btn-glow.css';
+@import './tienda.css';

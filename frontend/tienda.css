@@ -1,0 +1,631 @@
+/**
+ * La Tienda de Don Noel · layout propio
+ * ------------------------------------------------------------------
+ * Tercer nivel del CSS (README del CSS §2.0). Los espaciados fijos, radios, sombras y el color van en el MARCADO con
+ * las utilidades del framework (`p_N`, `gap_N`, `rounded_N`, `shadow_N`, `bg-*`). Acá queda sólo lo que no es una
+ * utilidad: posiciones, proporciones y lo que cambia según el ancho (las utilidades no tienen variantes por tamaño).
+ *
+ * Ojo: este archivo no tiene @layer, así que le gana a las utilidades; por eso no repite propiedades que ya pone una
+ * utilidad en el mismo elemento.
+ *
+ * Estética: la del mockup de escritorio; en el celular cambia la distribución, no el estilo.
+ */
+
+/* La barra de scroll aparece cuando la página crece: sin reservarle el lugar, el panel centrado se corría de costado
+   (layout shift medido en escritorio). */
+html {
+  scrollbar-gutter: stable;
+}
+
+.sr-only {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ── Estructura ───────────────────────────────────────────────────── */
+.tienda {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100dvh;
+  background: var(--color-background);
+}
+
+.tienda-main {
+  flex: 1 1 auto;
+}
+
+.tienda-footer {
+  border-block-start: var(--border-width) solid var(--color-border);
+}
+
+/* ── Cabecera: logo + buscador ────────────────────────────────────── */
+.tienda-header {
+  position: relative;
+  z-index: var(--z-index_2);   /* el cartel se apoya sobre el borde del banner */
+  display: grid;
+  justify-items: center;
+  gap: var(--space_3);
+  padding: var(--space_4) var(--space_4) 0;
+}
+
+.tienda-marca {
+  display: block;
+  line-height: 0;
+}
+
+.tienda-marca img {
+  inline-size: min(13rem, 60vw);
+  block-size: auto;
+  filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.25));
+}
+
+.tienda-buscador {
+  inline-size: 100%;
+}
+
+.buscador {
+  position: relative;
+}
+
+.buscador-icono {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: var(--space_4);
+  translate: 0 -50%;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.buscador .buscador-campo {
+  inline-size: 100%;
+  padding: var(--space_3) var(--space_5) var(--space_3) calc(var(--space_4) + 1.75rem);
+  font-size: 1rem;   /* 16px: evita el zoom automático de iOS al enfocar */
+}
+
+/* ── Banners (carrusel de la portada) ─────────────────────────────── */
+/* El relleno superior de la diapositiva (`pt_4`) es el lugar donde "se sale del marco" la cabeza de los personajes. */
+.hero-banner {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-block-size: 12.5rem;
+  block-size: 100%;
+  isolation: isolate;
+}
+
+/* Los puntos del carrusel van montados sobre el banner (el mockup no tiene controles debajo). */
+.hero-carrusel .carousel {
+  position: relative;
+}
+
+.hero-carrusel .carousel-controls {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: var(--space_3);
+  pointer-events: none;
+}
+
+.hero-carrusel .carousel-dot {
+  pointer-events: auto;
+}
+
+.hero-carrusel .carousel-arrow {
+  display: none;   /* se pasa con los puntos, el dedo o la rueda */
+}
+
+/* Banner con foto (`fondo` en `data/banners.js`, llega como `--hero-fondo`): va de `background-image` del propio banner,
+   así lo recorta su `border-radius` sin `overflow: hidden` (que también cortaría a los personajes que se salen del
+   marco). Se precarga en `index.html` porque el navegador no descubre una imagen de fondo hasta tener el CSS. */
+.hero-con-fondo {
+  background-image: var(--hero-fondo);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-texto {
+  position: relative;
+  z-index: 1;
+  max-inline-size: 58%;
+}
+
+.hero-titulo {
+  margin: 0;
+  font-size: clamp(1.25rem, 5vw, 3.2rem);
+  line-height: 1.1;
+}
+
+.hero-con-fondo .hero-titulo {
+  text-shadow: 0 2px 8px rgb(0 0 0 / 0.35);
+}
+
+/* Sobre la foto el remate va con el acento; sobre un banner de color, en el mismo color del texto. */
+.hero-con-fondo .hero-acento {
+  color: var(--color-accent);
+}
+
+/* Personajes recortados (`noel.webp`, con transparencia): pegados a la esquina de abajo a la derecha (la imagen ya
+   trae esa esquina redondeada) y más altos que el banner, así la cabeza "se sale del marco" por el relleno superior
+   de la diapositiva (`--hero-asoma`). Sin sombra: se vería en el borde recto de abajo y de la derecha.
+   Ojo: un z-index acá no la saca del carrusel. El carrusel es un scroller horizontal y `overflow-x: auto` recorta
+   también en vertical: la cabeza sólo puede asomar DENTRO del relleno de la diapositiva. */
+.hero-slide {
+  --hero-asoma: var(--space_1);
+  padding-block-start: var(--hero-asoma);
+}
+
+.hero-personajes {
+  position: absolute;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  block-size: calc(85% + var(--hero-asoma));
+  max-inline-size: 60%;
+  object-fit: contain;
+  object-position: right bottom;
+  border-end-end-radius: inherit;
+  pointer-events: none;
+}
+
+.hero-emoji {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 6%;
+  display: grid;
+  place-items: center;
+  font-size: clamp(4rem, 16vw, 9rem);
+  line-height: 1;
+}
+
+.hero-emoji:empty {
+  display: none;
+}
+
+/* ── Ocasiones: pastillas (en el celular se desplazan de costado) ─── */
+.ocasiones {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
+  overflow-x: auto;
+  padding-block-end: var(--space_2);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+/* Relieve suave (como las pastillas del mockup): un brillo arriba, una sombra interna abajo y una sombra que lo
+   despega. Es el material «glass» del tema en versión tenue, para superficies blancas. */
+.ocasion,
+.chip {
+  border: var(--border-width) solid var(--color-border);
+  background-image: linear-gradient(rgb(255 255 255 / 0.9), rgb(255 255 255 / 0) 60%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    inset 0 -3px 6px rgb(0 0 0 / 0.06),
+    0 3px 8px rgb(0 0 0 / 0.1);
+}
+
+.ocasion {
+  font-weight: 800;
+  line-height: 1.15;
+  text-decoration: none;
+  scroll-snap-align: start;
+  transition: translate var(--duration-fast) var(--easing), box-shadow var(--duration-fast) var(--easing);
+}
+
+.ocasion:hover,
+.ocasion:focus-visible {
+  translate: 0 -2px;
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    inset 0 -3px 6px rgb(0 0 0 / 0.06),
+    0 6px 14px rgb(0 0 0 / 0.14);
+}
+
+.ocasion-emoji {
+  font-size: 1.9rem;
+  line-height: 1;
+}
+
+/* Ícono 3D de la ocasión (una imagen, no un ícono SVG): `public/img/<nombre>-icon.png`. */
+.ocasion-imagen {
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  object-fit: contain;
+}
+
+/* ── Filtros ──────────────────────────────────────────────────────── */
+.chip {
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* ── Tarjetas de producto: compactas, se despliegan con el acordeón ─ */
+/* Columnas y separación: utilidades en el marcado (`grid grid-auto-fill grid-cols_3_at-lg gap_5`). */
+.producto-grid {
+  align-items: start;   /* las tarjetas no se estiran al alto de la más alta de la fila */
+}
+
+.producto-media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--color-background);
+}
+
+.producto-media img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.producto-emoji {
+  font-size: 4.5rem;
+  line-height: 1;
+}
+
+/* Etiqueta principal montada sobre el borde inferior de la foto, con el rating a la derecha. */
+.producto-meta {
+  position: relative;
+  min-block-size: 1.6rem;
+  margin-block-start: calc(-1 * var(--space_5));
+}
+
+.producto-meta .badge {
+  box-shadow: var(--shadow_1);
+}
+
+.producto-rating {
+  margin-inline-start: auto;
+  align-self: end;
+  font-size: var(--font-size_-1);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.producto-precio {
+  margin: 0;
+  line-height: 1;
+}
+
+.producto-precio small {
+  display: block;
+  font-size: var(--font-size_-2);
+  opacity: 0.7;
+}
+
+.producto-precio strong {
+  font-size: var(--font-size_2);
+  font-weight: 800;
+}
+
+
+/* ── Detalle superpuesto ──────────────────────────────────────────────
+   La fila "Ver detalle" queda siempre en su lugar (abierta sólo se vuelve invisible), así la tarjeta nunca cambia de
+   alto. El panel se posiciona sobre TODA la tarjeta y el `<summary>` muestra el botón de cerrar en la esquina. */
+.producto {
+  position: relative;
+}
+
+.producto-detalle {
+  border-block-start: var(--border-width) solid var(--color-border);
+  margin: 0 calc(-1 * var(--space_3)) calc(-1 * var(--space_3));   /* de borde a borde (anula el `p_3`) */
+}
+
+.producto-detalle-boton {
+  justify-content: center;
+  padding: var(--space_2) var(--space_3);
+  font-size: var(--font-size_-1);
+
+  &::after { content: none; }   /* el ▸ del acordeón: acá el indicador es un ícono */
+}
+
+.producto-detalle-cerrar {
+  display: none;
+}
+
+.producto-detalle[open] .producto-detalle-abrir {
+  visibility: hidden;
+}
+
+/* El panel está SIEMPRE posicionado (no sólo abierto): así, mientras se anima el cierre, no vuelve un instante al
+   flujo de la tarjeta. Cerrado no se ve porque el `<details>` oculta su contenido. Fondo: la superficie base del tema
+   (la crema del panel), distinta del blanco de la tarjeta. */
+.producto-detalle-panel {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-index_1);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  padding: var(--space_8) var(--space_3) var(--space_3);   /* arriba: lugar para el botón de cerrar */
+  background: var(--color-background);
+}
+
+/* El scroll va en una capa INTERNA, metida en el relleno del panel: la barra queda lejos de las esquinas redondeadas
+   (con `overflow` en el propio panel, la barra recta asomaba por las curvas). El borde de abajo se desvanece para que
+   se note que hay más texto; al llegar al final, lo desvanecido es sólo el relleno. */
+.producto-detalle-scroll {
+  align-content: start;
+  overflow-y: auto;
+  overscroll-behavior: contain;   /* el scroll del detalle no arrastra la página */
+  padding: 0 var(--space_2) var(--space_4);
+  scrollbar-width: thin;
+  mask-image: linear-gradient(to bottom, #000 calc(100% - var(--space_4)), transparent);
+}
+
+/* Animación: la del framework, en el marcado (`toggle-reveal-up duration-slow` + `--reveal-radius`): el detalle sube
+   desde "Ver detalle" recortándose con las esquinas de la tarjeta, y el cierre la deshace. */
+
+/* Botón de cerrar: sólo la ✕, sin borde ni fondo; al pasar el mouse, un círculo suave. */
+.producto-detalle[open] .producto-detalle-cerrar {
+  position: absolute;
+  inset-block-start: var(--space_2);
+  inset-inline-end: var(--space_2);
+  z-index: var(--z-index_2);
+  display: grid;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border-radius: var(--radius_full);
+  font-size: var(--font-size_1);
+  transition:
+    background var(--duration-fast) var(--easing),
+    opacity var(--duration-slow) var(--easing);
+}
+
+@starting-style {
+  .producto-detalle[open] .producto-detalle-cerrar {
+    opacity: 0;
+  }
+}
+
+.producto-detalle[open] .producto-detalle-boton:hover .producto-detalle-cerrar {
+  background: var(--color-default);
+}
+
+/* El foco del teclado se ve en el botón visible (abierto, el `<summary>` está abajo pero se muestra arriba). */
+.producto-detalle[open] .producto-detalle-boton:focus-visible {
+  outline: none;
+
+  & .producto-detalle-cerrar {
+    outline: 2px solid var(--color-info);
+    outline-offset: 2px;
+  }
+}
+
+.producto-detalle-ficha {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space_1);
+  font-weight: 700;
+}
+
+.producto-detalle-titulo {
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.producto-detalle-titulo a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.producto-desc {
+  font-size: var(--font-size_-1);
+  opacity: 0.8;
+}
+
+.producto-badges:empty {
+  display: none;
+}
+
+.catalogo-vacio {
+  grid-column: 1 / -1;
+  justify-items: start;
+  border: var(--border-width) dashed var(--color-border);
+}
+
+/* ── Ocasión y ficha ──────────────────────────────────────────────── */
+.hero-chico h1 {
+  font-size: clamp(1.4rem, 5vw, 2.2rem);
+}
+
+.hero-bajada {
+  margin-block-start: var(--space_2);
+  max-inline-size: 36rem;
+  opacity: 0.9;
+}
+
+.hero-bajada a {
+  text-decoration: underline;
+}
+
+.ficha-media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--color-background);
+}
+
+.ficha-media img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.ficha-emoji {
+  font-size: 8rem;
+}
+
+.ficha-titulo {
+  margin: 0;
+  font-size: clamp(1.4rem, 5vw, 2.2rem);
+  line-height: 1.1;
+}
+
+.ficha-precio strong {
+  font-size: var(--font-size_3);
+  font-weight: 800;
+}
+
+.ficha-precio small {
+  margin-inline-start: 0.4em;
+  opacity: 0.7;
+}
+
+.ficha-cta {
+  align-self: start;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
+}
+
+.ficha-nota {
+  font-size: var(--font-size_-1);
+  opacity: 0.7;
+}
+
+/* ── Esqueleto de carga (`index.html`: lo ve sólo quien llega sin prerender, p. ej. `npm run dev`) ── */
+.esqueleto-banner {
+  min-block-size: calc(12.5rem + var(--space_4));
+}
+
+.esqueleto-pastilla {
+  inline-size: 9rem;
+  block-size: 3.25rem;
+}
+
+.esqueleto-tarjeta {
+  block-size: 18rem;
+}
+
+/* ── Pantallas medianas ───────────────────────────────────────────── */
+@media (min-width: 48rem) {
+  .tienda-header {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space_6);
+    padding: var(--space_5) var(--space_6) 0;
+  }
+
+  .hero-banner {
+    min-block-size: 17rem;
+  }
+
+  .hero-texto {
+    max-inline-size: 50%;
+  }
+
+  .ocasiones {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(5, 1fr);
+    overflow: visible;
+  }
+
+  .ocasion {
+    justify-content: center;
+  }
+
+  .esqueleto-pastilla {
+    inline-size: auto;
+  }
+
+}
+
+/* ── Escritorio: el panel sobre el taller, como en el mockup ──────── */
+@media (min-width: 64rem) {
+  body {
+    padding: var(--space_12) 5vw var(--space_8);
+  }
+
+  /* Fondo del taller en una capa FIJA aparte: el compositor la deja quieta al scrollear. Con
+     `background-attachment: fixed` el navegador repintaba la imagen entera en cada cuadro del scroll (lento, a
+     saltos). */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url("/img/fondo-desenfocado.webp") center / cover;
+  }
+
+  .tienda {
+    max-inline-size: 90rem;
+    min-block-size: calc(100dvh - var(--space_12) - var(--space_8));
+    margin-inline: auto;
+    border-radius: var(--radius_3);
+    box-shadow: var(--shadow_3);
+  }
+
+  /* El buscador arranca después del cartel; el cartel va posicionado, asoma sobre el panel y se apoya sobre la
+     esquina del banner sin empujar el alto de la cabecera. */
+  .tienda-header {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--space_3) var(--space_8) 0 calc(15rem + 2 * var(--space_8));
+  }
+
+  .tienda-marca {
+    position: absolute;
+    inset-block-start: calc(-1 * var(--space_8));
+    inset-inline-start: var(--space_1);
+  }
+
+  .tienda-marca img {
+    inline-size: 18rem;
+  }
+
+  /* En la portada el cartel se apoya sobre el banner (a propósito); en las demás páginas taparía la ruta. */
+  .breadcrumb {
+    margin-block-start: var(--space_8);
+  }
+
+  .hero-banner {
+    min-block-size: 19rem;
+  }
+
+  /* Don Noel se sale del banner y tapa el costado del buscador, como en el mockup. Como el carrusel recorta (ver
+     `.hero-personajes`), se agranda el relleno de arriba de la diapositiva y el carrusel sube lo mismo: el banner
+     queda donde estaba y ese relleno transparente queda encima del buscador. Los clics en el relleno pasan al
+     buscador (`pointer-events`); el banner y los puntos los siguen recibiendo, y la rueda o el dedo sobre el banner
+     siguen moviendo el carrusel (el scroll sube al contenedor que scrollea aunque éste no reciba clics).
+     Para que el carrusel pinte encima del buscador, la cabecera deja de ser un contexto de apilamiento propio y sólo
+     el cartel queda por encima de todo. */
+  .tienda-header {
+    z-index: auto;
+  }
+
+  .tienda-marca {
+    z-index: var(--z-index_2);
+  }
+
+  .hero-carrusel {
+    position: relative;
+    z-index: var(--z-index_1);
+    margin-block-start: calc(var(--space_4) - 5rem);
+    pointer-events: none;
+  }
+
+  .hero-slide {
+    --hero-asoma: 5rem;
+  }
+
+  .hero-banner,
+  .hero-carrusel .carousel-dot {
+    pointer-events: auto;
+  }
+
+  /* El banner va casi de borde a borde (12 px); el resto del contenido, más adentro (unos 50 px), como en el mockup.
+     Se nombran las secciones: los `@if`/`@for` dejan envoltorios `display: contents`, así que "hijo directo de
+     .pagina" no sirve. */
+  :is(.ocasiones, .catalogo, .breadcrumb, .hero-chico, .ficha, .relacionados, .esqueleto > :not(.esqueleto-banner)) {
+    margin-inline: var(--space_8);
+  }
+
+  .tienda-footer {
+    padding-inline: var(--space_10);
+  }
+}

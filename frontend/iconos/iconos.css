@@ -1,0 +1,41 @@
+/**
+ * Corebase UI · Íconos SVG (candidato a OMNI_ENGINE; hoy vive en la tienda)
+ * Capa: @layer components
+ *
+ * Uso:  <span class="icon icon-search" aria-hidden="true"></span>
+ *
+ * - El SVG es una MÁSCARA y se pinta con `currentColor`: toma el color del texto, así que se colorea con las
+ *   utilidades del framework (`text-accent`, o el `color` que pone un `bg-*`).
+ * - Mide `1.25em`: sigue al tamaño del texto (y a `font-size_N`).
+ * - Cada ícono sólo define `--icon`. Un tema puede cambiar el juego entero sin tocar el marcado, anidando dentro de
+ *   su selector: `[data-theme="x"] { & .icon-search { --icon: url(…/otro-search.svg); } }`.
+ * - Son decorativos (`aria-hidden="true"`): el texto o un `.sr-only` al lado dice lo que significan.
+ *
+ * Basado en la prueba de `UI_FRAMEWORK/src/css/icons.css` (máscara + currentColor). Geometría de Feather Icons
+ * (MIT, ver `svg/LICENSE`). Vite incrusta los SVG chicos en el CSS del build: no suman pedidos.
+ */
+
+@layer components {
+  .icon {
+    display: inline-block;
+    flex: none;
+    inline-size: 1.25em;
+    block-size: 1.25em;
+    vertical-align: -0.25em;
+    background-color: currentColor;
+    mask: var(--icon) center / contain no-repeat;
+  }
+
+  .icon-search        { --icon: url("./svg/search.svg"); }
+  .icon-zap           { --icon: url("./svg/zap.svg"); }
+  .icon-star          { --icon: url("./svg/star.svg"); }
+  .icon-star-filled   { --icon: url("./svg/star-filled.svg"); }
+  .icon-credit-card   { --icon: url("./svg/credit-card.svg"); }
+  .icon-truck         { --icon: url("./svg/truck.svg"); }
+  .icon-shopping-bag  { --icon: url("./svg/shopping-bag.svg"); }
+  .icon-x             { --icon: url("./svg/x.svg"); }
+  .icon-chevron-down  { --icon: url("./svg/chevron-down.svg"); }
+  .icon-chevron-left  { --icon: url("./svg/chevron-left.svg"); }
+  .icon-chevron-right { --icon: url("./svg/chevron-right.svg"); }
+  .icon-external-link { --icon: url("./svg/external-link.svg"); }
+}

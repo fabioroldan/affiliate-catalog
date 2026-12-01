@@ -1,0 +1,90 @@
+/**
+ * Corebase UI · Componente Carousel (candidato a OMNI_ENGINE; hoy vive en la tienda)
+ * Capa: @layer components
+ *
+ * .carousel           → contenedor (lo pinta `<ui-carousel>`)
+ * .carousel-track     → pista con scroll-snap; cada hijo proyectado es una diapositiva
+ * .carousel-slide     → la pone el componente a cada diapositiva (también dentro de un `@for`)
+ * .carousel-controls  → flechas + puntos (sólo con más de una diapositiva)
+ * .carousel-dot-active → punto de la diapositiva visible
+ *
+ * Consume sólo tokens del framework; un tema lo ajusta anidando `& .carousel-dot { … }` como a cualquier componente.
+ * Para que asome la siguiente diapositiva, la app achica `grid-auto-columns` de `.carousel-track` (p. ej. 90%).
+ */
+
+@layer components {
+  .carousel {
+    display: grid;
+    gap: var(--space_3);
+    min-inline-size: 0;
+  }
+
+  .carousel-track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 100%;
+    gap: var(--space_4);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar { display: none; }
+  }
+
+  .carousel-slide {
+    min-inline-size: 0;
+    scroll-snap-align: start;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .carousel-track { scroll-behavior: smooth; }
+  }
+
+  .carousel-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space_3);
+  }
+
+  .carousel-arrow {
+    display: grid;
+    place-items: center;
+    inline-size: 2rem;
+    block-size: 2rem;
+    padding: 0;
+    border: var(--border-width) solid var(--color-border);
+    border-radius: var(--radius_full);
+    background: var(--color-default);
+    color: inherit;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+
+    &:hover { background: color-mix(in oklch, var(--color-default) 88%, black); }
+  }
+
+  .carousel-dots {
+    display: flex;
+    align-items: center;
+    gap: var(--space_2);
+  }
+
+  .carousel-dot {
+    inline-size: 0.6rem;
+    block-size: 0.6rem;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius_full);
+    background: color-mix(in oklab, currentColor 25%, transparent);
+    cursor: pointer;
+    /* Sólo color: animar `inline-size` recalculaba el layout en cada cuadro. */
+    transition: background var(--duration-base) var(--easing);
+  }
+
+  .carousel-dot-active {
+    inline-size: 1.6rem;
+    background: var(--color-accent);
+  }
+}

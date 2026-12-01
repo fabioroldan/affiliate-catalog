@@ -1,0 +1,19 @@
+{
+  "name": "tienda-don-noel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "datos": "node scripts/datos.mjs",
+    "dev": "npm run datos && vite",
+    "build": "npm run datos && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "test": "node tests/cliente.test.mjs && node --import ./tests/compilado.loader.mjs tests/cliente.test.mjs && node --import ./tests/compilado.loader.mjs tests/carga-directa.test.mjs producto && node --import ./tests/compilado.loader.mjs tests/carga-directa.test.mjs ocasion"
+  },
+  "dependencies": {
+    "omni-engine": "file:../../../COREBASE/OMNI_ENGINE"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3",
+    "vite": "^8.3.5"
+  }
+}

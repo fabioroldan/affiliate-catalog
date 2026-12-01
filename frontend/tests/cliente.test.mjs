@@ -1,0 +1,144 @@
+/**
+ * Prueba del cliente sobre jsdom: arranca el Router encima del HTML PRERENDERIZADO (dist/index.html, como lo recibe
+ * el navegador) y conduce la tienda como un usuario: buscar, filtrar por presupuesto, entrar a una ocasión y a una
+ * ficha, y volver.
+ *
+ *     npm run build && npm test
+ */
+
+import { readFileSync } from 'node:fs';
+import { JSDOM } from 'jsdom';
+
+const html = readFileSync(new URL('../dist/index.html', import.meta.url), 'utf8');
+const dom = new JSDOM(html, { url: 'http://localhost/' });
+global.window = dom.window;
+global.document = dom.window.document;
+global.HTMLElement = dom.window.HTMLElement;
+global.Node = dom.window.Node;
+global.Event = dom.window.Event;
+
+let passed = 0;
+let failed = 0;
+function assert(condition, message) {
+    if (condition) { passed++; console.log(`  ✅ ${message}`); }
+    else { failed++; console.error(`  ❌ ${message}`); }
+}
+
+const $ = (selector) => document.querySelector(selector);
+const $$ = (selector) => [...document.querySelectorAll(selector)];
+const tarjetas = () => $$('#page-outlet .producto-grid > * .producto, #page-outlet .producto-grid .producto').length;
+const tick = () => new Promise((resolve) => setTimeout(resolve, 0));
+const click = async (element) => { element.dispatchEvent(new window.MouseEvent('click', { bubbles: true, cancelable: true })); await tick(); };
+const escribir = async (texto) => {
+    const input = $('.tienda-header input[type="search"]');
+    input.value = texto;
+    input.dispatchEvent(new window.Event('input', { bubbles: true }));
+    await tick();
+};
+
+const { CATALOGO } = await import('../data/catalogo.js');
+const { Router } = await import('omni-engine/framework/view/Router.js');
+const { routesTree } = await import('../routes.js');
+const { store } = await import('../store.js');
+
+console.log('\n▶ Arranque sobre el HTML prerenderizado');
+assert(tarjetas() === CATALOGO.length, `el prerender ya trae ${CATALOGO.length} tarjetas antes del JS (hay ${tarjetas()})`);
+const router = new Router('page-outlet');
+router.use(routesTree);
+router.start();
+const { montarCabecera } = await import('../cabecera.js');
+montarCabecera(router);
+await tick();
+assert($$('#page-outlet .pagina').length === 1, 'el Router reemplaza el prerender (no lo duplica)');
+assert(tarjetas() === CATALOGO.length, `catálogo completo montado por el cliente (${tarjetas()})`);
+assert($$('.tienda-header input[type="search"]').length === 1, 'el buscador de la cabecera se monta una sola vez');
+
+console.log('\n▶ Carrusel');
+const { BANNERS } = await import('../data/banners.js');
+const puntos = () => $$('#page-outlet .carousel-dot');
+const activo = () => puntos().findIndex((p) => p.classList.contains('carousel-dot-active'));
+assert(puntos().length === BANNERS.length, `un punto por banner (${puntos().length} de ${BANNERS.length})`);
+assert(activo() === 0, 'arranca en el primero');
+await click($('#page-outlet .carousel-arrow[aria-label="Siguiente"]'));
+assert(activo() === 1, 'la flecha "Siguiente" avanza');
+await click(puntos()[0]);
+assert(activo() === 0, 'un punto lleva a su banner');
+await click($('#page-outlet .carousel-arrow[aria-label="Anterior"]'));
+assert(activo() === BANNERS.length - 1, '"Anterior" desde el primero da la vuelta al último');
+assert($('#page-outlet .hero-slide[role="group"]')?.getAttribute('aria-label') === `1 de ${BANNERS.length}`, 'cada banner se anuncia "n de m"');
+
+console.log('\n▶ Tarjeta compacta');
+const tarjeta = $('#page-outlet .producto');
+const detalle = tarjeta.querySelector('details.producto-detalle');
+assert(detalle !== null && !detalle.open, 'la tarjeta arranca compacta (el detalle cerrado)');
+detalle.querySelector('summary').dispatchEvent(new window.MouseEvent('click', { bubbles: true, cancelable: true }));
+detalle.open = true;   // jsdom no alterna <details> al hacer clic en <summary>
+assert(detalle.querySelector('.producto-detalle-titulo a')?.textContent.trim() === CATALOGO[0].titulo, 'el detalle muestra el título con enlace a la ficha');
+assert(detalle.querySelector('summary .producto-detalle-cerrar .sr-only')?.textContent.includes('Cerrar'), 'abierto, el botón dice "Cerrar detalle" a los lectores de pantalla');
+detalle.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+await tick();
+assert(!detalle.open, '`Esc` cierra el detalle');
+assert(document.activeElement === detalle.querySelector('summary'), 'y devuelve el foco a su botón');
+
+console.log('\n▶ Buscador');
+await escribir('auto');
+assert(tarjetas() === 1, `"auto" deja 1 tarjeta (hay ${tarjetas()})`);
+assert($('#page-outlet .hero-carrusel') === null, 'buscando, el carrusel se oculta para mostrar los resultados');
+assert(Boolean($('#page-outlet .catalogo-resultados')?.textContent.includes('auto')), 'dice "Resultados para …"');
+assert(store.busqueda === 'auto', 'la búsqueda se copia al store');
+await escribir('CAMION inexistente');
+assert($('#page-outlet .catalogo-vacio') !== null, 'sin resultados aparece el mensaje vacío');
+await escribir('pileta');
+assert(tarjetas() === 1, `"pileta" (sin tildes/mayúsculas) deja 1 (hay ${tarjetas()})`);
+await escribir('');
+assert(tarjetas() === CATALOGO.length, 'borrar la búsqueda vuelve a todo');
+assert($('#page-outlet .hero-carrusel') !== null, 'y vuelve el carrusel');
+
+console.log('\n▶ Presupuesto');
+const chip15 = $$('#page-outlet .chip').find((chip) => chip.textContent.includes('15.000'));
+await click(chip15);
+const baratos = CATALOGO.filter((p) => p.presupuesto === 'hasta-15000').length;
+assert(tarjetas() === baratos, `"Hasta $15.000" deja ${baratos} (hay ${tarjetas()})`);
+assert(chip15.classList.contains('chip-activo'), 'el chip elegido queda activo');
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('15.000')));
+assert(tarjetas() === CATALOGO.length, 'tocar el chip activo lo apaga');
+
+console.log('\n▶ Ocasión');
+await click($('#page-outlet a[href="/ocasion/reyes"]'));
+const deReyes = CATALOGO.filter((p) => p.ocasiones.includes('reyes')).length;
+assert(window.location.pathname === '/ocasion/reyes', 'la URL cambia a /ocasion/reyes');
+assert(tarjetas() === deReyes, `muestra los ${deReyes} de Reyes (hay ${tarjetas()})`);
+assert(document.title.includes('Reyes'), `título dinámico: "${document.title}"`);
+
+console.log('\n▶ Ficha');
+const primero = CATALOGO.find((p) => p.ocasiones.includes('reyes'));
+await click($(`#page-outlet a.producto-media[href="/p/${primero.slug}"]`));
+assert($('#page-outlet h1')?.textContent.trim() === primero.titulo, `ficha de "${primero.titulo}"`);
+assert(document.title.startsWith(primero.titulo), 'título de la ficha');
+assert($('#page-outlet .relacionados') !== null, 'muestra "Más ideas"');
+
+console.log('\n▶ Los filtros sobreviven a la navegación');
+await click($('#page-outlet a[href="/"]'));
+await escribir('vaso');
+await click($('#page-outlet a.producto-media[href="/p/vaso-termico-cervecero"]'));
+await click($('#page-outlet a[href="/"]'));
+assert($('.tienda-header input[type="search"]').value === 'vaso', 'el buscador conserva "vaso" al volver');
+assert(tarjetas() === 1, `y sigue filtrado (hay ${tarjetas()})`);
+
+console.log('\n▶ Buscar desde una ficha');
+await click($('#page-outlet a.producto-media[href="/p/vaso-termico-cervecero"]'));
+const campo = $('.tienda-header input[type="search"]');
+campo.focus();
+await escribir('pileta');
+assert(window.location.pathname === '/', 'escribir en una ficha lleva a la portada');
+assert(tarjetas() === 1, `con los resultados (hay ${tarjetas()})`);
+assert(document.activeElement === campo, 'sin sacarle el foco al buscador');
+await click($('#page-outlet .catalogo-resultados button'));
+assert(campo.value === '' && tarjetas() === CATALOGO.length, '"Borrar búsqueda" vacía el campo de la cabecera y vuelve a todo');
+
+console.log('\n▶ Enlaces de afiliado');
+const externos = $$('#page-outlet a[target="_blank"]');
+assert(externos.every((a) => !a.hasAttribute('data-link') && /sponsored/.test(a.rel)), 'los links a ML son externos y rel="sponsored"');
+
+console.log(`\n${failed === 0 ? '✅' : '❌'} ${passed} ok · ${failed} fallas\n`);
+process.exit(failed === 0 ? 0 : 1);

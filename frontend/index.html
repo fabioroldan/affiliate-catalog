@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es-AR" data-theme="don-noel" data-scheme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="/">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎅</text></svg>">
+    <title>La Tienda de Don Noel — regalos que no fallan</title>
+    <link rel="stylesheet" href="/estilos.css">
+    <!-- Fondo del primer banner: es un background-image (lo recorta el border-radius), así que el navegador no lo
+         descubre hasta tener el CSS. Precargado, sigue siendo lo primero en bajar (es el LCP). -->
+    <link rel="preload" as="image" href="/img/banner-taller.webp" fetchpriority="high">
+    <!--omni:head-->
+</head>
+<body>
+    <div class="tienda">
+        <header class="tienda-header">
+            <a class="tienda-marca" href="/" data-link>
+                <img src="/img/logo.webp" alt="Don Noel Regalos: inicio" width="322" height="141">
+            </a>
+            <!-- Lo reemplaza el componente BuscadorRegalos (cabecera.js); este marcado cubre la primera pintura. -->
+            <div id="buscador-raiz" class="tienda-buscador">
+                <form class="buscador" role="search">
+                    <span class="buscador-icono icon icon-search" aria-hidden="true"></span>
+                    <input class="input buscador-campo" type="search" placeholder="¿Qué regalo estás buscando?"
+                           aria-label="Buscar un regalo" autocomplete="off" enterkeyhint="search">
+                </form>
+            </div>
+        </header>
+
+        <!-- El prerender reemplaza el esqueleto por la página. En `npm run dev` (sin prerender) el esqueleto ocupa el
+             lugar hasta que monta el Router, así el pie no salta (CLS). -->
+        <main id="page-outlet" class="tienda-main px_3 pb_6">
+            <div class="pagina esqueleto" aria-hidden="true">
+                <div class="skeleton rounded_3 esqueleto-banner"></div>
+                <div class="ocasiones">
+                    <div class="skeleton rounded_full esqueleto-pastilla"></div>
+                    <div class="skeleton rounded_full esqueleto-pastilla"></div>
+                    <div class="skeleton rounded_full esqueleto-pastilla"></div>
+                    <div class="skeleton rounded_full esqueleto-pastilla"></div>
+                    <div class="skeleton rounded_full esqueleto-pastilla"></div>
+                </div>
+                <div class="producto-grid grid grid-auto-fill grid-cols_3_at-lg gap_5">
+                    <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
+                    <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
+                    <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="tienda-footer grid gap_2 px_6 py_5 font-size_-1 fade_1">
+            <p>
+                <strong>Aviso de afiliación:</strong> algunos enlaces de esta página son enlaces de afiliado de
+                Mercado Libre. Si comprás a través de ellos, Don Noel puede recibir una comisión, sin costo extra
+                para vos.
+            </p>
+            <p>
+                Los precios y el stock los fijan los vendedores en Mercado Libre y pueden cambiar. El precio válido
+                es el publicado en Mercado Libre al momento de la compra. Don Noel no vende ni envía productos.
+            </p>
+        </footer>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+/**
+ * Corebase UI · Tema Don Noel (taller de juguetes)
+ * Capa: @layer themes
+ *
+ * Mismo contrato que `themes/neo-brutalism` (README del CSS §7): fija tokens y ajusta componentes anidados bajo
+ * `[data-theme="don-noel"]`.
+ *
+ * Color: el tema fija `--color-accent` (el dorado del botón de compra) y las dos superficies base, que son los únicos
+ * roles sin utilidad (`background` no se expone, §6). TODO lo demás se pinta en el marcado con las utilidades que
+ * `core/utilities.css` genera desde el acento: roles (`.bg-success`, `.bg-info`), armonía (`.bg-split-a`,
+ * `.bg-analog-far-b`…) y su escala de luminosidad (`_-2 … _2`). Cambiando el acento, la tienda entera rota.
+ */
+
+@layer themes {
+  [data-theme="don-noel"] {
+    --color-accent: #ffd23f;
+    --color-background: oklch(from var(--color-accent) 0.96 0.02 h);
+    /* crema del panel */
+    --color-default: #ffffff;
+    /* tarjetas, buscador, pastillas */
+
+    /* ---------- Forma ---------- */
+    --radius_1: 10px;
+    --radius_2: 16px;
+    --radius_3: 22px;
+
+    /* ---------- Tipografía redondeada (sin descargas: la que tenga el sistema) ---------- */
+    --font-sans: "Nunito", ui-rounded, "SF Pro Rounded", "Segoe UI", system-ui, sans-serif;
+
+    /* ---------- Componentes ---------- */
+    & :is(h1, h2, h3) {
+      font-family: "Fredoka", "Baloo 2", ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", var(--font-sans);
+    }
+
+    /* El acento es amarillo: como color de texto no se lee sobre crema. Los enlaces heredan. */
+    & a:not(.btn),
+    & a:not(.btn):hover {
+      color: inherit;
+    }
+
+    & .breadcrumb-item[aria-current="page"] {
+      color: inherit;
+    }
+
+    & .btn {
+      border-radius: var(--radius_full);
+      font-weight: 800;
+    }
+
+    /* La tarjeta se pinta con la superficie blanca, pero SIN redefinir `--color-background` adentro: así lo que vive
+       en una tarjeta (el detalle de producto, la foto) sigue pudiendo usar la crema del tema. */
+    & .card {
+      background: var(--color-default);
+      color: contrast-color(var(--color-default));
+      border-radius: var(--radius_3);
+      box-shadow: var(--shadow_2);
+    }
+
+    /* Pastillas más grandes que las del framework, como en el mockup. */
+    & .badge {
+      border: 0;
+      padding: 0.4em 0.85em;
+      font-size: var(--font-size_-1);
+      font-weight: 800;
+    }
+
+    & .input {
+      border-radius: var(--radius_full);
+      box-shadow: var(--shadow_1);
+    }
+
+    /* ---------- Material «glass»: el brillo de juguete del mockup ----------
+       Luz arriba a la izquierda, sombra abajo a la derecha, brillos y sombra internos y una sombra que lo despega.
+       NO trae color: pinta encima del fondo que tenga el elemento (el acento del botón, el `bg-success` de un badge),
+       así sirve para cualquier color de la armonía. Blanco y negro con transparencia son luz y sombra, no paleta. */
+    & :is(.effect-glass, .btn-accent) {
+      border: 0;
+      background-image:
+        radial-gradient(93% 87% at 87% 89%, rgb(0 0 0 / 0.2) 0%, transparent 86%),
+        radial-gradient(66% 66% at 26% 20%, rgb(255 255 255 / 0.55) 0%, transparent 70%);
+      box-shadow:
+        inset -3px -3px 9px rgb(255 255 255 / 0.25),
+        inset 0 3px 9px rgb(255 255 255 / 0.3),
+        inset 0 1px 1px rgb(255 255 255 / 0.6),
+        inset 0 -6px 18px rgb(0 0 0 / 0.2),
+        0 6px 14px rgb(0 0 0 / 0.18);
+      transition: translate var(--duration-fast) var(--easing), box-shadow var(--duration-fast) var(--easing),
+        filter var(--duration-fast) var(--easing);
+
+      &:hover { filter: brightness(1.05); }
+
+      &:active {
+        translate: 0 1px;
+        box-shadow:
+          inset 0 1px 1px rgb(255 255 255 / 0.6),
+          inset 0 -4px 12px rgb(0 0 0 / 0.22),
+          0 2px 5px rgb(0 0 0 / 0.2);
+      }
+    }
+
+    /* El mismo material, a escala de una pastilla. */
+    & .badge {
+      background-image:
+        radial-gradient(90% 90% at 85% 90%, rgb(0 0 0 / 0.14) 0%, transparent 85%),
+        radial-gradient(70% 80% at 25% 15%, rgb(255 255 255 / 0.5) 0%, transparent 70%);
+      box-shadow:
+        inset 0 1px 1px rgb(255 255 255 / 0.6),
+        inset 0 -2px 6px rgb(0 0 0 / 0.14),
+        0 2px 4px rgb(0 0 0 / 0.14);
+    }
+
+    /* Botón «glass» suelto (la prueba original con color propio): turquesa de la armonía (acento + 90°), que es casi
+       exactamente el #38D2D2 de la prueba. */
+    & .effect-glass {
+      padding: var(--space_4) var(--space_6);
+      background-color: var(--color-tetra-a);
+      color: contrast-color(var(--color-tetra-a));
+      font-weight: 700;
+      font-size: var(--font-size_0);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+      cursor: pointer;
+    }
+  }
+}
