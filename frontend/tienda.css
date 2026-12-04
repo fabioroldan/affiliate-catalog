@@ -86,18 +86,38 @@ html {
   font-size: 1rem;   /* 16px: evita el zoom automático de iOS al enfocar */
 }
 
-/* ── Banners (carrusel de la portada) ─────────────────────────────── */
-/* El relleno superior de la diapositiva (`pt_4`) es el lugar donde "se sale del marco" la cabeza de los personajes. */
+/* ── Banners (carrusel de la portada: imagen pura desktop + mobile) ── */
 .hero-banner {
+  display: block;
   position: relative;
-  display: grid;
-  align-items: center;
-  min-block-size: 12.5rem;
-  block-size: 100%;
-  isolation: isolate;
+  overflow: hidden;
+  line-height: 0;
+  background: var(--color-default);
 }
 
-/* Los puntos del carrusel van montados sobre el banner (el mockup no tiene controles debajo). */
+.hero-banner-link {
+  text-decoration: none;
+}
+
+.hero-banner-link:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.hero-imagen {
+  display: block;
+  inline-size: 100%;
+}
+
+.hero-imagen img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 800 / 560;
+  object-fit: cover;
+}
+
+/* Los puntos del carrusel van montados sobre el borde inferior del banner. */
 .hero-carrusel .carousel {
   position: relative;
 }
@@ -115,72 +135,6 @@ html {
 
 .hero-carrusel .carousel-arrow {
   display: none;   /* se pasa con los puntos, el dedo o la rueda */
-}
-
-/* Banner con foto (`fondo` en `data/banners.js`, llega como `--hero-fondo`): va de `background-image` del propio banner,
-   así lo recorta su `border-radius` sin `overflow: hidden` (que también cortaría a los personajes que se salen del
-   marco). Se precarga en `index.html` porque el navegador no descubre una imagen de fondo hasta tener el CSS. */
-.hero-con-fondo {
-  background-image: var(--hero-fondo);
-  background-size: cover;
-  background-position: center;
-}
-
-.hero-texto {
-  position: relative;
-  z-index: 1;
-  max-inline-size: 58%;
-}
-
-.hero-titulo {
-  margin: 0;
-  font-size: clamp(1.25rem, 5vw, 3.2rem);
-  line-height: 1.1;
-}
-
-.hero-con-fondo .hero-titulo {
-  text-shadow: 0 2px 8px rgb(0 0 0 / 0.35);
-}
-
-/* Sobre la foto el remate va con el acento; sobre un banner de color, en el mismo color del texto. */
-.hero-con-fondo .hero-acento {
-  color: var(--color-accent);
-}
-
-/* Personajes recortados (`noel.webp`, con transparencia): pegados a la esquina de abajo a la derecha (la imagen ya
-   trae esa esquina redondeada) y más altos que el banner, así la cabeza "se sale del marco" por el relleno superior
-   de la diapositiva (`--hero-asoma`). Sin sombra: se vería en el borde recto de abajo y de la derecha.
-   Ojo: un z-index acá no la saca del carrusel. El carrusel es un scroller horizontal y `overflow-x: auto` recorta
-   también en vertical: la cabeza sólo puede asomar DENTRO del relleno de la diapositiva. */
-.hero-slide {
-  --hero-asoma: var(--space_1);
-  padding-block-start: var(--hero-asoma);
-}
-
-.hero-personajes {
-  position: absolute;
-  inset-block-end: 0;
-  inset-inline-end: 0;
-  block-size: calc(85% + var(--hero-asoma));
-  max-inline-size: 60%;
-  object-fit: contain;
-  object-position: right bottom;
-  border-end-end-radius: inherit;
-  pointer-events: none;
-}
-
-.hero-emoji {
-  position: absolute;
-  inset-block: 0;
-  inset-inline-end: 6%;
-  display: grid;
-  place-items: center;
-  font-size: clamp(4rem, 16vw, 9rem);
-  line-height: 1;
-}
-
-.hero-emoji:empty {
-  display: none;
 }
 
 /* ── Ocasiones: pastillas (en el celular se desplazan de costado) ─── */
@@ -491,7 +445,8 @@ html {
 
 /* ── Esqueleto de carga (`index.html`: lo ve sólo quien llega sin prerender, p. ej. `npm run dev`) ── */
 .esqueleto-banner {
-  min-block-size: calc(12.5rem + var(--space_4));
+  inline-size: 100%;
+  aspect-ratio: 800 / 560;
 }
 
 .esqueleto-pastilla {
@@ -512,12 +467,9 @@ html {
     padding: var(--space_5) var(--space_6) 0;
   }
 
-  .hero-banner {
-    min-block-size: 17rem;
-  }
-
-  .hero-texto {
-    max-inline-size: 50%;
+  .hero-imagen img,
+  .esqueleto-banner {
+    aspect-ratio: 1600 / 520;
   }
 
   .ocasiones {
@@ -583,39 +535,8 @@ html {
     margin-block-start: var(--space_8);
   }
 
-  .hero-banner {
-    min-block-size: 19rem;
-  }
-
-  /* Don Noel se sale del banner y tapa el costado del buscador, como en el mockup. Como el carrusel recorta (ver
-     `.hero-personajes`), se agranda el relleno de arriba de la diapositiva y el carrusel sube lo mismo: el banner
-     queda donde estaba y ese relleno transparente queda encima del buscador. Los clics en el relleno pasan al
-     buscador (`pointer-events`); el banner y los puntos los siguen recibiendo, y la rueda o el dedo sobre el banner
-     siguen moviendo el carrusel (el scroll sube al contenedor que scrollea aunque éste no reciba clics).
-     Para que el carrusel pinte encima del buscador, la cabecera deja de ser un contexto de apilamiento propio y sólo
-     el cartel queda por encima de todo. */
-  .tienda-header {
-    z-index: auto;
-  }
-
-  .tienda-marca {
-    z-index: var(--z-index_2);
-  }
-
   .hero-carrusel {
-    position: relative;
-    z-index: var(--z-index_1);
-    margin-block-start: calc(var(--space_4) - 5rem);
-    pointer-events: none;
-  }
-
-  .hero-slide {
-    --hero-asoma: 5rem;
-  }
-
-  .hero-banner,
-  .hero-carrusel .carousel-dot {
-    pointer-events: auto;
+    margin-block-start: var(--space_4);
   }
 
   /* El banner va casi de borde a borde (12 px); el resto del contenido, más adentro (unos 50 px), como en el mockup.

@@ -1,5 +1,5 @@
 /* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/productos.csv — no editar a mano. */
-export const GENERADO = "2026-12-01";
+export const GENERADO = "2026-12-04";
 export const CATALOGO = [
     {
         "slug": "juego-cartas-previa",

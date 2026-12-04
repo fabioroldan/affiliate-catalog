@@ -33,24 +33,21 @@ export class InicioPage extends View {
                         <ui-carousel label="Destacados de Don Noel" autoplay="7000">
                             @for (banner in banners key banner.id) {
                                 <article class="hero-slide">
-                                    <div class="hero-banner bg-{{ banner.tono }} pt_6 px_6 pb_10 rounded_3 shadow_2" @class.hero-con-fondo="banner.fondo" style="--hero-fondo: url({{ banner.fondo }})">
-                                        <div class="hero-texto" @class.text-default="banner.fondo">
-                                            <h2 class="hero-titulo">{{ banner.titulo }} <span class="hero-acento">{{ banner.acento }}</span></h2>
-                                            <p class="hero-pastillas flex flex-wrap items-center gap_2 mt_4">
-                                                @for (pastilla in banner.pastillas) {
-                                                    <span class="badge {{ pastilla.clase }}"><span class="icon icon-{{ pastilla.icono }}" aria-hidden="true"></span> {{ pastilla.texto }}</span>
-                                                }
-                                                @if (banner.href) {
-                                                    <a class="btn btn-glow btn-sm" @href="banner.href" data-link>{{ banner.cta }}</a>
-                                                }
-                                            </p>
+                                    @if (banner.href) {
+                                        <a class="hero-banner hero-banner-link rounded_3 shadow_2" @href="banner.href" data-link>
+                                            <picture class="hero-imagen">
+                                                <source media="(min-width: 48rem)" srcset="{{ banner.desktop }}" width="1600" height="520" />
+                                                <img @src="banner.mobile" @alt="banner.alt" width="800" height="560" decoding="async" />
+                                            </picture>
+                                        </a>
+                                    } @else {
+                                        <div class="hero-banner rounded_3 shadow_2">
+                                            <picture class="hero-imagen">
+                                                <source media="(min-width: 48rem)" srcset="{{ banner.desktop }}" width="1600" height="520" />
+                                                <img @src="banner.mobile" @alt="banner.alt" width="800" height="560" fetchpriority="high" decoding="async" />
+                                            </picture>
                                         </div>
-                                        @if (banner.personajes) {
-                                            <img class="hero-personajes" @src="banner.personajes" alt="" />
-                                        } @else {
-                                            <span class="hero-emoji" aria-hidden="true">{{ banner.emoji }}</span>
-                                        }
-                                    </div>
+                                    }
                                 </article>
                             }
                         </ui-carousel>

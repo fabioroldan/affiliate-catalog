@@ -1,53 +1,32 @@
 /**
- * Diapositivas del carrusel de la portada.
+ * Diapositivas del carrusel de la portada (estilo Mercado Libre: imágenes puras, sin HTML adentro).
  *
- * Imágenes (en `public/img/`, ver README → "Tema e imágenes"):
- *   · `fondo`: el fondo del banner, ocupa todo el marco (se recorta con `object-fit: cover`, anclado a la derecha).
- *   · `personajes`: PNG/WebP con TRANSPARENCIA, anclado abajo a la derecha; es más alto que el banner, así que la
- *     cabeza "se sale del marco". Mientras no exista, dejá `null` (el fondo provisorio ya trae a Don Noel pintado).
- *   · `emoji`: lo que se muestra a la derecha cuando no hay `personajes`.
- *   · `tono`: color del banner cuando no tiene `fondo`, como utilidad del framework (`bg-<tono>`).
- *
- * `href` null = el banner no es un link (el principal).
+ * Cada banner tiene dos imágenes WebP en `public/img/`:
+ *   · `desktop`: 1600×520 (se muestra desde `48rem` en adelante).
+ *   · `mobile`: 800×560 (se muestra en pantallas angostas).
+ *   · `alt`: texto accesible con el mensaje completo del banner.
+ *   · `href`: destino al tocar el banner (`null` si el banner no es un link).
  */
 export const BANNERS = [
     {
         id: 'don-noel',
-        titulo: 'Los regalos que no fallan,',
-        acento: 'elegidos por Don Noel',
-        pastillas: [
-            { texto: 'En Mercado Libre', clase: 'bg-accent', icono: 'shopping-bag' },
-            { texto: 'Envío FULL', clase: 'bg-info', icono: 'zap' },
-        ],
-        fondo: '/img/banner-taller.webp',
-        personajes: '/img/noel.webp',
-        emoji: '',
-        tono: 'analog-a_-2',
+        desktop: '/img/banner-don-noel-desktop.webp',
+        mobile: '/img/banner-don-noel-mobile.webp',
+        alt: 'Los regalos que no fallan, elegidos por Don Noel. En Mercado Libre, con envío FULL.',
         href: null,
-        cta: '',
     },
     {
         id: 'reyes',
-        titulo: 'La cartita de Reyes,',
-        acento: 'resuelta',
-        pastillas: [],
-        fondo: '/img/banner-reyes.jpg',
-        personajes: '',
-        emoji: '',
-        tono: 'analog-far-a_-1',
+        desktop: '/img/banner-reyes-desktop.webp',
+        mobile: '/img/banner-reyes-mobile.webp',
+        alt: 'La cartita de Reyes, resuelta. Ver la cartita.',
         href: '/ocasion/reyes',
-        cta: 'Ver la cartita',
     },
     {
         id: 'verano',
-        titulo: 'Verano y pileta,',
-        acento: 'para toda la familia',
-        pastillas: [],
-        fondo: '',
-        personajes: null,
-        emoji: '🏖️',
-        tono: 'split-a_-1',
+        desktop: '/img/banner-verano-desktop.webp',
+        mobile: '/img/banner-verano-mobile.webp',
+        alt: 'Verano y pileta, para toda la familia. Ver ideas de verano.',
         href: '/ocasion/verano',
-        cta: 'Ver ideas de verano',
     },
 ];

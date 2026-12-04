@@ -7,9 +7,9 @@
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎅</text></svg>">
     <title>La Tienda de Don Noel — regalos que no fallan</title>
     <link rel="stylesheet" href="/estilos.css">
-    <!-- Fondo del primer banner: es un background-image (lo recorta el border-radius), así que el navegador no lo
-         descubre hasta tener el CSS. Precargado, sigue siendo lo primero en bajar (es el LCP). -->
-    <link rel="preload" as="image" href="/img/banner-taller.webp" fetchpriority="high">
+    <!-- Primer banner (LCP): precarga solo la versión que corresponde al ancho de pantalla. -->
+    <link rel="preload" as="image" href="/img/banner-don-noel-mobile.webp" media="(max-width: 47.99rem)" fetchpriority="high">
+    <link rel="preload" as="image" href="/img/banner-don-noel-desktop.webp" media="(min-width: 48rem)" fetchpriority="high">
     <!--omni:head-->
 </head>
 <body>
