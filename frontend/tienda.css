@@ -497,12 +497,17 @@ html {
 }
 
 .esqueleto-pastilla {
-  inline-size: 9rem;
-  block-size: 3.25rem;
+  inline-size: 9.5rem;
+  block-size: 4rem;
+}
+
+.esqueleto-chip {
+  inline-size: 7.5rem;
+  block-size: 2rem;
 }
 
 .esqueleto-tarjeta {
-  block-size: 18rem;
+  block-size: 22rem;
 }
 
 /* ── Pantallas medianas ───────────────────────────────────────────── */
@@ -587,7 +592,8 @@ html {
     margin-block-start: var(--space_8);
   }
 
-  .hero-carrusel {
+  .hero-carrusel,
+  .esqueleto-banner {
     margin-block-start: var(--space_4);
   }
 

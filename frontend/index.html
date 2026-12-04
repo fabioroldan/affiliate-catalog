@@ -37,19 +37,29 @@
         <!-- El prerender reemplaza el esqueleto por la página. En `npm run dev` (sin prerender) el esqueleto ocupa el
              lugar hasta que monta el Router, así el pie no salta (CLS). -->
         <main id="page-outlet" class="tienda-main px_3 pb_6">
-            <div class="pagina esqueleto" aria-hidden="true">
+            <div class="pagina esqueleto flex flex-col gap_5" aria-hidden="true">
                 <div class="skeleton rounded_3 esqueleto-banner"></div>
-                <div class="ocasiones">
+                <div class="ocasiones gap_3">
                     <div class="skeleton rounded_full esqueleto-pastilla"></div>
                     <div class="skeleton rounded_full esqueleto-pastilla"></div>
                     <div class="skeleton rounded_full esqueleto-pastilla"></div>
                     <div class="skeleton rounded_full esqueleto-pastilla"></div>
                     <div class="skeleton rounded_full esqueleto-pastilla"></div>
                 </div>
-                <div class="producto-grid grid grid-auto-fill grid-cols_3_at-lg gap_5">
-                    <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
-                    <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
-                    <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
+                <div class="catalogo flex flex-col gap_5">
+                    <div class="chips flex flex-wrap gap_2">
+                        <div class="skeleton rounded_full esqueleto-chip"></div>
+                        <div class="skeleton rounded_full esqueleto-chip"></div>
+                        <div class="skeleton rounded_full esqueleto-chip"></div>
+                        <div class="skeleton rounded_full esqueleto-chip"></div>
+                        <div class="skeleton rounded_full esqueleto-chip"></div>
+                        <div class="skeleton rounded_full esqueleto-chip"></div>
+                    </div>
+                    <div class="producto-grid grid grid-auto-fill grid-cols_3_at-lg gap_5">
+                        <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
+                        <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
+                        <div class="skeleton rounded_3 esqueleto-tarjeta"></div>
+                    </div>
                 </div>
             </div>
         </main>
