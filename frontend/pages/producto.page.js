@@ -19,7 +19,12 @@ export class ProductoPage extends View {
         this.computed$('ocasionesDelProducto', () =>
             (this.$producto ? this.$producto.ocasiones.map(ocasionPorSlug).filter(Boolean) : []));
         this.computed$('relacionados', () => (this.$producto ? store.relacionados(this.$producto.slug) : []));
-        exponerDerivados(this, 'producto', 'ocasionesDelProducto', 'relacionados');
+        this.computed$('esFav', () => Boolean(this.$producto) && (store.favoritos ?? []).includes(this.$producto.slug));
+        exponerDerivados(this, 'producto', 'ocasionesDelProducto', 'relacionados', 'esFav');
+    }
+
+    alternarFav() {
+        if (this.$producto?.slug) store.alternarFavorito(this.$producto.slug);
     }
 
     meta() {
@@ -59,6 +64,7 @@ export class ProductoPage extends View {
                             <p class="producto-badges flex flex-wrap gap_1">
                                 @if (producto.full) { <span class="badge bg-success text-on-dark"><span class="icon icon-zap" aria-hidden="true"></span> FULL Llega rápido</span> }
                                 @if (producto.envioGratis) { <span class="badge bg-default"><span class="icon icon-truck" aria-hidden="true"></span> Envío gratis</span> }
+                                @if (producto.industriaNacional) { <span class="badge bg-info">🇦🇷 Industria nacional</span> }
                                 @if (producto.cuotas) { <span class="badge bg-info"><span class="icon icon-credit-card" aria-hidden="true"></span> {{ producto.cuotas }}</span> }
                                 @if (producto.rating) { <span class="badge bg-default"><span class="icon icon-star-filled text-accent" aria-hidden="true"></span> {{ producto.rating }}<span class="sr-only"> de 5</span></span> }
                             </p>
@@ -67,11 +73,19 @@ export class ProductoPage extends View {
                                 Aprox. <strong>{{ producto.precioTexto }}</strong>
                                 @if (producto.revisadoTexto) { <small>(revisado el {{ producto.revisadoTexto }})</small> }
                             </p>
-                            @if (producto.link) {
-                                <a class="btn btn-glow ficha-cta" @href="producto.link" target="_blank" rel="sponsored noopener noreferrer">Ver precio final en Mercado Libre</a>
-                            } @else {
-                                <span class="btn btn-glow ficha-cta" aria-disabled="true">Link próximamente</span>
-                            }
+                            <div class="ficha-acciones flex flex-wrap items-center gap_3">
+                                @if (producto.link) {
+                                    <a class="btn btn-glow ficha-cta" @href="producto.link" target="_blank" rel="sponsored noopener noreferrer">Ver precio final en Mercado Libre</a>
+                                } @else {
+                                    <span class="btn btn-glow ficha-cta" aria-disabled="true">Link próximamente</span>
+                                }
+                                <button class="btn btn-outline ficha-fav" type="button"
+                                        @class.bg-accent="esFav"
+                                        @aria-pressed="esFav"
+                                        @on-click="alternarFav()">
+                                    @if (esFav) { ❤️ En favoritos } @else { 🤍 Guardar en favoritos }
+                                </button>
+                            </div>
                             <p class="ficha-nota">El precio y el stock los define el vendedor y pueden cambiar.</p>
                             <p class="chips flex flex-wrap gap_2">
                                 @for (ocasion in ocasionesDelProducto) {

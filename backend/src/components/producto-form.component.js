@@ -34,10 +34,13 @@ export class ProductoForm extends View {
         this.$('link_afiliado', '');
         this.$('full', false);
         this.$('envio_gratis', false);
+        this.$('industria_nacional', false);
         this.$('cuotas', '');
         this.$('rating', '');
+        this.$('opiniones', '');
         this.$('destacado', false);
         this.$('ml_id', '');
+        this.$('vendedor', '');
         this.$('comision_pct', '');
         this.$('video', '');
         this.$('revisado', hoyISO());
@@ -103,10 +106,13 @@ export class ProductoForm extends View {
             this.link_afiliado = base.link_afiliado || '';
             this.full = Boolean(base.full);
             this.envio_gratis = Boolean(base.envio_gratis);
+            this.industria_nacional = Boolean(base.industria_nacional);
             this.cuotas = base.cuotas || '';
             this.rating = base.rating !== null && base.rating !== undefined ? String(base.rating) : '';
+            this.opiniones = base.opiniones !== null && base.opiniones !== undefined ? String(base.opiniones) : '';
             this.destacado = Boolean(base.destacado);
             this.ml_id = base.ml_id || '';
+            this.vendedor = base.vendedor || '';
             this.comision_pct = base.comision_pct !== null && base.comision_pct !== undefined ? String(base.comision_pct) : '';
             this.video = base.video || '';
             this.revisado = base.revisado || '';
@@ -125,10 +131,13 @@ export class ProductoForm extends View {
             this.link_afiliado = '';
             this.full = false;
             this.envio_gratis = false;
+            this.industria_nacional = false;
             this.cuotas = '';
             this.rating = '';
+            this.opiniones = '';
             this.destacado = false;
             this.ml_id = '';
+            this.vendedor = '';
             this.comision_pct = '';
             this.video = '';
             this.revisado = hoyISO();
@@ -187,10 +196,13 @@ export class ProductoForm extends View {
             link_afiliado: this.link_afiliado,
             full: this.full,
             envio_gratis: this.envio_gratis,
+            industria_nacional: this.industria_nacional,
             cuotas: this.cuotas,
             rating: this.rating,
+            opiniones: this.opiniones,
             destacado: this.destacado,
             ml_id: this.ml_id,
+            vendedor: this.vendedor,
             comision_pct: this.comision_pct,
             video: this.video,
             revisado: this.revisado,
@@ -342,6 +354,10 @@ export class ProductoForm extends View {
                                 <span>Envío gratis</span>
                             </label>
                             <label class="switch-item">
+                                <input class="switch" type="checkbox" @model="industria_nacional" />
+                                <span>🇦🇷 Industria nacional</span>
+                            </label>
+                            <label class="switch-item">
                                 <input class="switch" type="checkbox" @model="destacado" />
                                 <span>Destacado (arriba en la grilla)</span>
                             </label>
@@ -354,6 +370,16 @@ export class ProductoForm extends View {
                         <div class="form-group">
                             <label for="f-ml-id">ML ID</label>
                             <input id="f-ml-id" class="input" type="text" placeholder="MLA..." @model="ml_id" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="f-vendedor">Vendedor / nivel</label>
+                            <input id="f-vendedor" class="input" type="text" placeholder="Tienda Oficial · Platinum" @model="vendedor" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="f-opiniones">Opiniones en ML</label>
+                            <input id="f-opiniones" class="input" type="number" min="0" step="1" placeholder="120" @model="opiniones" />
                         </div>
 
                         <div class="form-group">

@@ -7,6 +7,12 @@ import { exponerDerivados } from '../lib/derivados.js';
 
 Compiler.register('producto-card', ProductoCard);
 
+const formatoPesos = new Intl.NumberFormat('es-AR', {
+    style: 'currency',
+    currency: 'ARS',
+    maximumFractionDigits: 0,
+});
+
 /**
  * Filtro de presupuesto + grilla. Lo usan la portada (todas las ocasiones) y cada página de ocasión
  * (`<catalogo-lista ocasion="reyes">`). El texto a buscar lo escribe el buscador de la cabecera en `store.busqueda`.
@@ -18,12 +24,27 @@ export class CatalogoLista extends View {
         this.presupuestos = PRESUPUESTOS;
         this.$('ocasion', '');                  // prop del marcador ('' = todas)
         this.computed$('filtrados', () => store.filtrar(this.ocasion));
-        this.computed$('hayFiltros', () => Boolean(store.busqueda) || Boolean(store.presupuesto));
-        exponerDerivados(this, 'filtrados', 'hayFiltros');
+        this.computed$('hayFiltros', () =>
+            Boolean(store.busqueda) || Boolean(store.presupuesto) || Boolean(store.soloIndustriaNacional) || Boolean(store.soloFavoritos));
+        this.computed$('cantidadFavoritos', () => (store.favoritos ?? []).length);
+        this.computed$('totalFavoritosTexto', () => formatoPesos.format(store.totalFavoritos()).replace(/\s/g, ''));
+        exponerDerivados(this, 'filtrados', 'hayFiltros', 'cantidadFavoritos', 'totalFavoritosTexto');
     }
 
     limpiar() {
         store.limpiarFiltros();   // el buscador de la cabecera escucha al store y también se vacía
+    }
+
+    compartirWhatsApp() {
+        if (typeof window === 'undefined') return;
+        const items = store.productosFavoritos();
+        if (items.length === 0) return;
+        const origin = window.location?.origin && window.location.origin !== 'null'
+            ? window.location.origin
+            : '';
+        const lineas = items.map((p) => `• ${p.titulo} (${p.precioTexto})${origin ? ` ${origin}/p/${p.slug}` : ''}`);
+        const msg = `🎅 Mi lista de regalos de Don Noel (aprox. ${this.totalFavoritosTexto}):\n${lineas.join('\n')}`;
+        window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
     }
 
     onRender() {
@@ -36,7 +57,7 @@ export class CatalogoLista extends View {
                             <button class="btn btn-ghost btn-sm" type="button" @on-click="limpiar()">Borrar búsqueda</button>
                         </p>
                     }
-                    <div class="chips flex flex-wrap gap_2" role="group" aria-label="Presupuesto">
+                    <div class="chips flex flex-wrap gap_2" role="group" aria-label="Presupuesto y filtros">
                         @for (rango in presupuestos) {
                             <button class="chip py_1 px_3 rounded_full font-size_-1" type="button"
                                     @class.chip-activo="store.presupuesto === rango.slug"
@@ -44,7 +65,28 @@ export class CatalogoLista extends View {
                                     @class.bg-default="store.presupuesto !== rango.slug"
                                     @on-click="store.elegirPresupuesto(rango.slug)">{{ rango.nombre }}</button>
                         }
+                        <button class="chip py_1 px_3 rounded_full font-size_-1" type="button"
+                                @class.chip-activo="store.soloIndustriaNacional"
+                                @class.bg-accent="store.soloIndustriaNacional"
+                                @class.bg-default="!store.soloIndustriaNacional"
+                                @on-click="store.alternarIndustriaNacional()">🇦🇷 Industria nacional</button>
+                        <button class="chip py_1 px_3 rounded_full font-size_-1" type="button"
+                                @class.chip-activo="store.soloFavoritos"
+                                @class.bg-accent="store.soloFavoritos"
+                                @class.bg-default="!store.soloFavoritos"
+                                @on-click="store.alternarSoloFavoritos()">❤️ Favoritos ({{ cantidadFavoritos }})</button>
                     </div>
+                    @if (store.soloFavoritos && cantidadFavoritos > 0) {
+                        <div class="favoritos-resumen card p_3 flex flex-wrap items-center justify-between gap_3">
+                            <p class="m_0 font-size_-1">
+                                Tu lista tiene <strong>{{ cantidadFavoritos }}</strong> regalo(s) · Total aprox.: <strong>{{ totalFavoritosTexto }}</strong>
+                            </p>
+                            <div class="flex flex-wrap gap_2">
+                                <button class="btn btn-glow btn-sm" type="button" @on-click="compartirWhatsApp()">Compartir por WhatsApp</button>
+                                <button class="btn btn-ghost btn-sm" type="button" @on-click="store.limpiarFavoritos()">Vaciar lista</button>
+                            </div>
+                        </div>
+                    }
                 </div>
 
                 <div class="producto-grid grid grid-auto-fill grid-cols_3_at-lg gap_5">

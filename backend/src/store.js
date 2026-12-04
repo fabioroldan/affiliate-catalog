@@ -67,6 +67,12 @@ export const adminStore = createStore({
         filtroEstado: '',
         filtroOcasion: '',
 
+        mlConfigurado: false,
+        mlAbierto: false,
+        mlCargando: false,
+        mlError: '',
+        mlResultados: [],
+
         modoEditor: '',        // '' | 'crear' | 'editar'
         editandoSlug: '',
 
@@ -86,6 +92,7 @@ export const adminStore = createStore({
                 this.presupuestos = data.presupuestos ?? [];
                 this.actualizado = data.actualizado ?? '';
                 this.resumen = data.resumen ?? { total: this.productos.length, porEstado: {}, avisos: [] };
+                await this.consultarEstadoMl();
             } catch (err) {
                 this.mostrarAviso('danger', err.message);
             } finally {
@@ -119,6 +126,52 @@ export const adminStore = createStore({
         cerrarEditor() {
             this.modoEditor = '';
             this.editandoSlug = '';
+        },
+
+        async consultarEstadoMl() {
+            try {
+                const est = await apiFetch('/api/ml/estado');
+                this.mlConfigurado = Boolean(est.configurado);
+            } catch {
+                this.mlConfigurado = false;
+            }
+        },
+
+        alternarBuscadorMl() {
+            this.mlAbierto = !this.mlAbierto;
+        },
+
+        async buscarEnMl(params) {
+            this.mlCargando = true;
+            this.mlError = '';
+            try {
+                const sp = new URLSearchParams({
+                    q: params.q ?? '',
+                    soloFull: String(Boolean(params.soloFull)),
+                    soloLider: String(Boolean(params.soloLider)),
+                    minStock: String(params.minStock ?? 10),
+                    minRating: String(params.minRating ?? 4.5),
+                    minOpiniones: String(params.minOpiniones ?? 5),
+                });
+                const data = await apiFetch(`/api/ml/buscar?${sp.toString()}`);
+                this.mlResultados = data.resultados ?? [];
+            } catch (err) {
+                this.mlError = err.message;
+                this.mlResultados = [];
+            } finally {
+                this.mlCargando = false;
+            }
+        },
+
+        async importarDesdeMl(candidato) {
+            const payload = {
+                ...candidato,
+                notas: [candidato.vendedor ? `Vendedor: ${candidato.vendedor}` : '', candidato.permalink ? `Original: ${candidato.permalink}` : ''].filter(Boolean).join(' · '),
+            };
+            const res = await this.guardarProducto(payload, '');
+            if (!res.ok) {
+                this.mostrarAviso('danger', (res.errores ?? ['No se pudo importar.']).join(' · '));
+            }
         },
 
         productoPorSlug(slug) {

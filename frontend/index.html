@@ -6,6 +6,7 @@
     <base href="/">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎅</text></svg>">
     <title>La Tienda de Don Noel — regalos que no fallan</title>
+    <script>try{if(localStorage.getItem('don-noel-scheme')==='dark')document.documentElement.dataset.scheme='dark';}catch{}</script>
     <link rel="stylesheet" href="/estilos.css">
     <!-- Primer banner (LCP): precarga solo la versión que corresponde al ancho de pantalla. -->
     <link rel="preload" as="image" href="/img/banner-don-noel-mobile.webp" media="(max-width: 47.99rem)" fetchpriority="high">
@@ -25,6 +26,11 @@
                     <input class="input buscador-campo" type="search" placeholder="¿Qué regalo estás buscando?"
                            aria-label="Buscar un regalo" autocomplete="off" enterkeyhint="search">
                 </form>
+            </div>
+            <div id="esquema-raiz" class="tienda-esquema">
+                <button class="btn btn-ghost btn-sm tema-toggle" type="button" aria-label="Cambiar a modo oscuro">
+                    <span aria-hidden="true">🌙</span> <span>Oscuro</span>
+                </button>
             </div>
         </header>
 

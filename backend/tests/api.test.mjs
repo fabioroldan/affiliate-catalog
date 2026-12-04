@@ -32,17 +32,22 @@ async function reqJson(path, options = {}) {
 }
 
 try {
-    // 1. GET /api/tienda
+    // 1. GET /api/tienda + /api/ml/estado
     {
         const { status, data } = await reqJson('/api/tienda');
         assert.equal(status, 200);
         assert.equal(data.productos.length, 9);
         assert.equal(data.banners.length, 3);
         assert.equal(data.ocasiones.length, 5);
-        console.log('  ✅ GET /api/tienda carga semilla (9 productos, 3 banners, 5 ocasiones)');
+
+        const ml = await reqJson('/api/ml/estado');
+        assert.equal(ml.status, 200);
+        assert.equal(typeof ml.data.configurado, 'boolean');
+        assert.ok(Array.isArray(ml.data.faltantes));
+        console.log('  ✅ GET /api/tienda y /api/ml/estado responden correctamente');
     }
 
-    // 2. POST /api/productos válido
+    // 2. POST /api/productos válido (con industria_nacional, rating bajo, vendedor, opiniones)
     {
         const { status, data } = await reqJson('/api/productos', {
             method: 'POST',
@@ -55,6 +60,10 @@ try {
                 precio_aprox: 42000,
                 link_afiliado: 'https://mercadolibre.com.ar/termo-mate-antartico',
                 full: true,
+                industria_nacional: true,
+                rating: 4.1,
+                opiniones: 84,
+                vendedor: 'Tienda Oficial · Platinum',
                 comision_pct: 9,
                 ml_id: 'MLA999999',
                 notas: 'secreto interno',
@@ -63,8 +72,10 @@ try {
         });
         assert.equal(status, 201);
         assert.equal(data.producto.slug, 'termo-mate-antartico');
+        assert.equal(data.producto.industria_nacional, true);
         assert.equal(data.resumen.total, 10);
-        console.log('  ✅ POST /api/productos crea producto válido');
+        assert.ok(data.resumen.avisos.some((a) => a.slug === 'termo-mate-antartico' && a.tipo === 'rating'));
+        console.log('  ✅ POST /api/productos crea producto válido, guarda industria_nacional y alerta rating < 4.3');
     }
 
     // 3. Validaciones: slug inválido, duplicado, link no-https, precio 0 en publicado
@@ -132,8 +143,11 @@ try {
         assert.equal(exportado.productos.length, 8);
         const termo = exportado.productos.find((p) => p.slug === 'termo-don-noel');
         assert.ok(termo);
+        assert.equal(termo.industria_nacional, true);
         assert.equal('ml_id' in termo, false);
         assert.equal('comision_pct' in termo, false);
+        assert.equal('opiniones' in termo, false);
+        assert.equal('vendedor' in termo, false);
         assert.equal('video' in termo, false);
         assert.equal('notas' in termo, false);
         assert.equal('estado' in termo, false);

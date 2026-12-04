@@ -15,6 +15,7 @@ import {
     normalizarProducto,
     validarProducto,
 } from './repositorio.mjs';
+import { buscarCandidatosMl, estadoCredencialesMl } from './mercadolibre.mjs';
 
 const execAsync = promisify(exec);
 
@@ -115,6 +116,25 @@ export function crearManejadorApi(opciones = {}) {
                     ...datos,
                     resumen: calcularAvisos(datos),
                 });
+            }
+
+            // GET /api/ml/estado
+            if (method === 'GET' && pathname === '/api/ml/estado') {
+                return enviarJson(res, 200, estadoCredencialesMl());
+            }
+
+            // GET /api/ml/buscar
+            if (method === 'GET' && pathname === '/api/ml/buscar') {
+                const q = url.searchParams.get('q') ?? '';
+                const resultados = await buscarCandidatosMl({
+                    q,
+                    soloFull: url.searchParams.get('soloFull') !== 'false',
+                    soloLider: url.searchParams.get('soloLider') !== 'false',
+                    minStock: Number(url.searchParams.get('minStock') ?? 10),
+                    minRating: Number(url.searchParams.get('minRating') ?? 4.5),
+                    minOpiniones: Number(url.searchParams.get('minOpiniones') ?? 5),
+                });
+                return enviarJson(res, 200, { resultados });
             }
 
             // POST /api/productos

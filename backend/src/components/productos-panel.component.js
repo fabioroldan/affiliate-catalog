@@ -25,6 +25,12 @@ export class ProductosPanel extends View {
         this.$('filtroEstado', adminStore.filtroEstado);
         this.$('filtroOcasion', adminStore.filtroOcasion);
 
+        this.$('mlQuery', '');
+        this.$('mlSoloFull', true);
+        this.$('mlSoloLider', true);
+        this.$('mlMinRating', '4.5');
+        this.$('mlMinStock', '10');
+
         this.watch('busqueda', () => {
             if (adminStore.busqueda !== this.busqueda) adminStore.busqueda = this.busqueda;
         });
@@ -64,6 +70,7 @@ export class ProductosPanel extends View {
             const faltantes = [];
             if (p.estado === 'publicado' && !p.link_afiliado) faltantes.push('Sin link');
             if (p.estado === 'publicado' && !p.imagen) faltantes.push('Sin foto');
+            if (p.rating !== null && p.rating < 4.3) faltantes.push(`Rating ${p.rating}`);
             return {
                 slug: p.slug,
                 titulo: p.titulo || '(sin título)',
@@ -76,6 +83,7 @@ export class ProductosPanel extends View {
                 comisionTexto: p.comision_pct ? `${p.comision_pct}% (${ganancia})` : '—',
                 ocasionesTexto: (p.ocasiones ?? []).join(', ') || '—',
                 full: Boolean(p.full),
+                industriaNacional: Boolean(p.industria_nacional),
                 destacado: Boolean(p.destacado),
                 alertaTexto: faltantes.join(' · '),
             };
@@ -97,6 +105,16 @@ export class ProductosPanel extends View {
     confirmarEliminar(slug, titulo) {
         if (typeof window !== 'undefined' && !window.confirm(`¿Eliminar "${titulo}" (${slug})?`)) return;
         adminStore.eliminarProducto(slug);
+    }
+
+    buscarMl() {
+        adminStore.buscarEnMl({
+            q: this.mlQuery,
+            soloFull: this.mlSoloFull,
+            soloLider: this.mlSoloLider,
+            minRating: this.mlMinRating,
+            minStock: this.mlMinStock,
+        });
     }
 
     onRender() {
@@ -125,6 +143,77 @@ export class ProductosPanel extends View {
                     <producto-form></producto-form>
                 }
 
+                @if (adminStore.mlAbierto) {
+                    <section class="card p_4 grid gap_3" aria-label="Buscador en Mercado Libre">
+                        <div class="flex flex-wrap items-center justify-between gap_2">
+                            <strong>Preselección desde API de Mercado Libre (MLA)</strong>
+                            <button class="btn btn-ghost btn-sm" type="button" @on-click="adminStore.alternarBuscadorMl()">Cerrar</button>
+                        </div>
+
+                        @if (!adminStore.mlConfigurado) {
+                            <p class="m_0 font-size_-1 fade_1">
+                                Configurá <code>ML_ACCESS_TOKEN</code> (o <code>ML_CLIENT_ID</code>, <code>ML_CLIENT_SECRET</code> y <code>ML_REFRESH_TOKEN</code>) en <code>tienda/backend/.env</code> para buscar directo en Mercado Libre filtrando FULL, MercadoLíder, stock y calificación.
+                            </p>
+                        } @else {
+                            <form class="flex flex-wrap items-end gap_3" @on-submit.prevent="buscarMl()">
+                                <div class="form-group toolbar-search">
+                                    <label for="ml-q">Producto a buscar</label>
+                                    <input id="ml-q" class="input" type="search" placeholder="Ej: vaso térmico stanley" @model="mlQuery" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="ml-rating">Rating mín.</label>
+                                    <input id="ml-rating" class="input" type="number" min="0" max="5" step="0.1" @model="mlMinRating" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="ml-stock">Stock mín.</label>
+                                    <input id="ml-stock" class="input" type="number" min="1" step="1" @model="mlMinStock" />
+                                </div>
+                                <label class="switch-item">
+                                    <input class="switch" type="checkbox" @model="mlSoloFull" />
+                                    <span>Solo FULL</span>
+                                </label>
+                                <label class="switch-item">
+                                    <input class="switch" type="checkbox" @model="mlSoloLider" />
+                                    <span>Gold/Platinum/Oficial</span>
+                                </label>
+                                <button class="btn btn-glow" type="submit" @disabled="adminStore.mlCargando">Buscar en ML</button>
+                            </form>
+
+                            @if (adminStore.mlError) {
+                                <p class="m_0 font-size_-1 text-danger">{{ adminStore.mlError }}</p>
+                            }
+
+                            @if (adminStore.mlResultados.length) {
+                                <div class="grid gap_2">
+                                    @for (cand in adminStore.mlResultados key cand.ml_id) {
+                                        <div class="card p_3 flex flex-wrap items-center justify-between gap_3">
+                                            <div class="prod-cell-main">
+                                                <div class="prod-thumb rounded_2">
+                                                    @if (cand.imagen) {
+                                                        <img @src="cand.imagen" alt="" />
+                                                    } @else {
+                                                        <span>🎁</span>
+                                                    }
+                                                </div>
+                                                <div>
+                                                    <div><strong>{{ cand.titulo }}</strong></div>
+                                                    <div class="font-size_-1 fade_1">
+                                                        $ {{ cand.precio_aprox }} · Stock: {{ cand.stock }} · {{ cand.vendedor }}
+                                                        @if (cand.rating) { · ⭐ {{ cand.rating }} ({{ cand.opiniones || 0 }}) }
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <button class="btn btn-outline btn-sm" type="button" @on-click="adminStore.importarDesdeMl(cand)">
+                                                Importar borrador
+                                            </button>
+                                        </div>
+                                    }
+                                </div>
+                            }
+                        }
+                    </section>
+                }
+
                 <section class="card p_4 toolbar">
                     <div class="toolbar-top">
                         <input class="input toolbar-search" type="search" placeholder="Buscar por título, slug o nota..."
@@ -136,6 +225,10 @@ export class ProductosPanel extends View {
                                 <option value="{{ oc.slug }}">{{ oc.emoji }} {{ oc.nombre }}</option>
                             }
                         </select>
+
+                        <button class="btn btn-outline" type="button" @on-click="adminStore.alternarBuscadorMl()">
+                            Buscar en ML (API)
+                        </button>
 
                         <button class="btn btn-glow" type="button" @on-click="adminStore.abrirNuevo()">
                             + Nuevo producto
@@ -200,6 +293,9 @@ export class ProductosPanel extends View {
                                             }
                                             @if (prod.full) {
                                                 <span class="badge bg-success text-on-dark">FULL</span>
+                                            }
+                                            @if (prod.industriaNacional) {
+                                                <span class="badge bg-info">🇦🇷 Nacional</span>
                                             }
                                             @if (prod.alertaTexto) {
                                                 <span class="badge bg-danger text-on-dark">{{ prod.alertaTexto }}</span>

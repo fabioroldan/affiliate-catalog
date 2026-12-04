@@ -1,4 +1,6 @@
 import { View } from 'omni-engine/framework/view/View.js';
+import { store } from '../store.js';
+import { exponerDerivados } from '../lib/derivados.js';
 
 /**
  * Tarjeta de producto, COMPACTA como en el mockup de escritorio: foto, una etiqueta, rating, precio y botón de compra.
@@ -24,6 +26,13 @@ export class ProductoCard extends View {
     constructor() {
         super('ProductoCard');
         this.$('producto', null);   // lo rellena el marcador antes de montar
+        this.computed$('esFav', () => Boolean(this.producto) && (store.favoritos ?? []).includes(this.producto.slug));
+        this.computed$('favLabel', () => (this.$esFav ? 'Quitar de favoritos' : 'Guardar en favoritos'));
+        exponerDerivados(this, 'esFav', 'favLabel');
+    }
+
+    alternarFav() {
+        if (this.producto?.slug) store.alternarFavorito(this.producto.slug);
     }
 
     /** `Esc` cierra el detalle (un `<details>` nativo no lo hace) y deja el foco en su botón. */
@@ -43,13 +52,26 @@ export class ProductoCard extends View {
     onRender() {
         return `
             <article class="card producto flex flex-col gap_2 p_3">
-                <a class="producto-media rounded_2" href="/p/{{ producto.slug }}" data-link @ref="media" @on-click="prepararTransicion()">
-                    @if (producto.imagen) {
-                        <img @src="producto.imagen" @alt="producto.titulo" loading="lazy" decoding="async" />
-                    } @else {
-                        <span class="producto-emoji" aria-hidden="true">{{ producto.emoji }}</span>
-                    }
-                </a>
+                <div class="producto-media-wrap">
+                    <a class="producto-media rounded_2" href="/p/{{ producto.slug }}" data-link @ref="media" @on-click="prepararTransicion()">
+                        @if (producto.imagen) {
+                            <img @src="producto.imagen" @alt="producto.titulo" loading="lazy" decoding="async" />
+                        } @else {
+                            <span class="producto-emoji" aria-hidden="true">{{ producto.emoji }}</span>
+                        }
+                    </a>
+                    <button class="producto-fav" type="button"
+                            @class.producto-fav-activo="esFav"
+                            @aria-pressed="esFav"
+                            @aria-label="favLabel"
+                            @on-click="alternarFav()">
+                        @if (esFav) {
+                            <span aria-hidden="true">❤️</span>
+                        } @else {
+                            <span aria-hidden="true">🤍</span>
+                        }
+                    </button>
+                </div>
 
                 <p class="producto-meta flex items-center justify-between gap_2 px_2">
                     @if (producto.full) {
@@ -89,6 +111,7 @@ export class ProductoCard extends View {
                         <p class="producto-badges flex flex-wrap gap_1">
                             @if (producto.full) { <span class="badge bg-success text-on-dark"><span class="icon icon-zap" aria-hidden="true"></span> FULL</span> }
                             @if (producto.envioGratis) { <span class="badge bg-default"><span class="icon icon-truck" aria-hidden="true"></span> Envío gratis</span> }
+                            @if (producto.industriaNacional) { <span class="badge bg-info">🇦🇷 Industria nacional</span> }
                             @if (producto.cuotas) { <span class="badge bg-info"><span class="icon icon-credit-card" aria-hidden="true"></span> {{ producto.cuotas }}</span> }
                         </p>
                         <a class="producto-detalle-ficha font-size_-1" href="/p/{{ producto.slug }}" data-link @on-click="prepararTransicion()">Ver la ficha completa <span class="icon icon-chevron-right" aria-hidden="true"></span></a>

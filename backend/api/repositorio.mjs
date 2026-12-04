@@ -100,6 +100,9 @@ export function normalizarProducto(entrada = {}) {
     const ratingNum = entrada.rating === '' || entrada.rating === null || entrada.rating === undefined
         ? null
         : aNumero(entrada.rating);
+    const opinionesNum = entrada.opiniones === '' || entrada.opiniones === null || entrada.opiniones === undefined
+        ? null
+        : aNumero(entrada.opiniones);
     const comisionNum = entrada.comision_pct === '' || entrada.comision_pct === null || entrada.comision_pct === undefined
         ? null
         : aNumero(entrada.comision_pct);
@@ -116,10 +119,13 @@ export function normalizarProducto(entrada = {}) {
         link_afiliado: String(entrada.link_afiliado ?? '').trim(),
         full: siNo(entrada.full),
         envio_gratis: siNo(entrada.envio_gratis),
+        industria_nacional: siNo(entrada.industria_nacional),
         cuotas: String(entrada.cuotas ?? '').trim(),
         rating: ratingNum !== null && Number.isFinite(ratingNum) ? Math.round(ratingNum * 10) / 10 : null,
+        opiniones: opinionesNum !== null && Number.isFinite(opinionesNum) ? Math.max(0, Math.round(opinionesNum)) : null,
         destacado: siNo(entrada.destacado),
         ml_id: String(entrada.ml_id ?? '').trim(),
+        vendedor: String(entrada.vendedor ?? '').trim(),
         comision_pct: comisionNum !== null && Number.isFinite(comisionNum) ? Math.round(comisionNum * 100) / 100 : null,
         video: String(entrada.video ?? '').trim(),
         revisado: String(entrada.revisado ?? '').trim(),
@@ -260,6 +266,9 @@ export function calcularAvisos(datos) {
         if (!p.link_afiliado) avisos.push({ slug: p.slug, tipo: 'link', texto: `${p.slug}: publicado sin link de afiliado` });
         if (!p.imagen) avisos.push({ slug: p.slug, tipo: 'imagen', texto: `${p.slug}: sin imagen (muestra emoji)` });
         if (p.ocasiones.length === 0) avisos.push({ slug: p.slug, tipo: 'ocasion', texto: `${p.slug}: sin ocasión asignada` });
+        if (p.rating !== null && p.rating < 4.3) {
+            avisos.push({ slug: p.slug, tipo: 'rating', texto: `${p.slug}: calificación baja (${p.rating}/5)` });
+        }
         const dias = diasDesde(p.revisado, hoy);
         if (dias > DIAS_REVISION) {
             avisos.push({
@@ -309,6 +318,7 @@ export async function exportarParaFrontend(archivoFuente = DATA_FILE, archivoDes
             link_afiliado: p.link_afiliado,
             full: p.full,
             envio_gratis: p.envio_gratis,
+            industria_nacional: p.industria_nacional,
             cuotas: p.cuotas,
             rating: p.rating,
             destacado: p.destacado,

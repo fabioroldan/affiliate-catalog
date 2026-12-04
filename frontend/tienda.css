@@ -47,14 +47,26 @@ html {
   position: relative;
   z-index: var(--z-index_2);   /* el cartel se apoya sobre el borde del banner */
   display: grid;
-  justify-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
   gap: var(--space_3);
   padding: var(--space_4) var(--space_4) 0;
 }
 
 .tienda-marca {
+  grid-column: 1 / -1;
+  justify-self: center;
   display: block;
   line-height: 0;
+}
+
+.tienda-esquema {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tema-toggle {
+  white-space: nowrap;
 }
 
 .tienda-marca img {
@@ -200,6 +212,41 @@ html {
 /* Columnas y separación: utilidades en el marcado (`grid grid-auto-fill grid-cols_3_at-lg gap_5`). */
 .producto-grid {
   align-items: start;   /* las tarjetas no se estiran al alto de la más alta de la fila */
+}
+
+.producto-media-wrap {
+  position: relative;
+}
+
+.producto-fav {
+  position: absolute;
+  inset-block-start: var(--space_2);
+  inset-inline-end: var(--space_2);
+  z-index: 1;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius_full);
+  border: var(--border-width) solid var(--color-border);
+  background: rgb(255 255 255 / 0.88);
+  box-shadow: var(--shadow_1);
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  transition: transform var(--duration-fast) var(--easing), background var(--duration-fast) var(--easing);
+}
+
+.producto-fav:hover {
+  transform: scale(1.06);
+}
+
+.producto-fav-activo {
+  background: color-mix(in oklab, var(--color-accent) 45%, var(--color-default));
+}
+
+.favoritos-resumen {
+  border: var(--border-width) solid var(--color-border);
 }
 
 .producto-media {
@@ -461,10 +508,15 @@ html {
 /* ── Pantallas medianas ───────────────────────────────────────────── */
 @media (min-width: 48rem) {
   .tienda-header {
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: auto minmax(0, 1fr) auto;
     align-items: center;
-    gap: var(--space_6);
+    gap: var(--space_4);
     padding: var(--space_5) var(--space_6) 0;
+  }
+
+  .tienda-marca {
+    grid-column: auto;
+    justify-self: start;
   }
 
   .hero-imagen img,
@@ -516,7 +568,7 @@ html {
   /* El buscador arranca después del cartel; el cartel va posicionado, asoma sobre el panel y se apoya sobre la
      esquina del banner sin empujar el alto de la cabecera. */
   .tienda-header {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
     padding: var(--space_3) var(--space_8) 0 calc(15rem + 2 * var(--space_8));
   }
 
@@ -548,5 +600,33 @@ html {
 
   .tienda-footer {
     padding-inline: var(--space_10);
+  }
+}
+
+/* ── Modo oscuro en la tienda pública (`data-scheme="dark"`) ──────── */
+:root[data-scheme="dark"] .card {
+  border: var(--border-width) solid var(--color-border);
+}
+
+:root[data-scheme="dark"] .ocasion,
+:root[data-scheme="dark"] .chip {
+  background-image: linear-gradient(rgb(255 255 255 / 0.08), rgb(255 255 255 / 0) 60%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.12),
+    inset 0 -3px 6px rgb(0 0 0 / 0.25),
+    0 3px 8px rgb(0 0 0 / 0.35);
+}
+
+:root[data-scheme="dark"] .producto-fav {
+  background: rgb(20 20 26 / 0.85);
+}
+
+:root[data-scheme="dark"] .producto-fav-activo {
+  background: color-mix(in oklab, var(--color-accent) 45%, var(--color-default));
+}
+
+@media (min-width: 64rem) {
+  :root[data-scheme="dark"] body::before {
+    filter: brightness(0.45);
   }
 }

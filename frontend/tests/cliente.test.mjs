@@ -16,6 +16,7 @@ global.document = dom.window.document;
 global.HTMLElement = dom.window.HTMLElement;
 global.Node = dom.window.Node;
 global.Event = dom.window.Event;
+global.localStorage = dom.window.localStorage;
 
 let passed = 0;
 let failed = 0;
@@ -139,6 +140,31 @@ assert(campo.value === '' && tarjetas() === CATALOGO.length, '"Borrar búsqueda"
 console.log('\n▶ Enlaces de afiliado');
 const externos = $$('#page-outlet a[target="_blank"]');
 assert(externos.every((a) => !a.hasAttribute('data-link') && /sponsored/.test(a.rel)), 'los links a ML son externos y rel="sponsored"');
+
+console.log('\n▶ Tema claro / oscuro');
+await click($('.tienda-header .tema-toggle'));
+assert(document.documentElement.dataset.scheme === 'dark', 'cambia a modo oscuro');
+assert(localStorage.getItem('don-noel-scheme') === 'dark', 'persiste en localStorage');
+await click($('.tienda-header .tema-toggle'));
+assert(document.documentElement.dataset.scheme === 'light', 'vuelve a modo claro');
+
+console.log('\n▶ Favoritos e Industria nacional');
+await click($('#page-outlet .producto .producto-fav'));
+assert(store.favoritos.length === 1, 'guarda 1 producto en favoritos');
+assert(JSON.parse(localStorage.getItem('don-noel-favoritos') || '[]').length === 1, 'persiste favoritos en localStorage');
+const chipFavs = $$('#page-outlet .chip').find((chip) => chip.textContent.includes('Favoritos'));
+await click(chipFavs);
+assert(tarjetas() === 1, 'filtrar por Favoritos deja 1 tarjeta');
+assert($('#page-outlet .favoritos-resumen') !== null, 'muestra el resumen con total aproximado');
+await click($('#page-outlet .favoritos-resumen button:last-child'));
+assert(store.favoritos.length === 0 && tarjetas() === CATALOGO.length, 'vaciar favoritos vuelve a mostrar todo');
+
+const chipNac = $$('#page-outlet .chip').find((chip) => chip.textContent.includes('Industria nacional'));
+await click(chipNac);
+const nacionales = CATALOGO.filter((p) => p.industriaNacional).length;
+assert(tarjetas() === nacionales, `filtrar Industria nacional deja ${nacionales} (hay ${tarjetas()})`);
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Industria nacional')));
+assert(tarjetas() === CATALOGO.length, 'apagar Industria nacional restaura todo');
 
 console.log(`\n${failed === 0 ? '✅' : '❌'} ${passed} ok · ${failed} fallas\n`);
 process.exit(failed === 0 ? 0 : 1);

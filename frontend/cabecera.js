@@ -1,19 +1,26 @@
 /**
- * Monta las partes vivas de la cabecera (hoy, el buscador) sobre el HTML estático de `index.html`.
- *
- * La cabecera queda FUERA del `#page-outlet`: el Router vacía el outlet en cada navegación, y el buscador tiene que
- * sobrevivir (conservar texto y foco) al ir de una ficha a la portada.
+ * Monta las partes vivas de la cabecera (buscador y selector de tema) sobre el HTML estático de `index.html`.
  */
 
 import { mountView } from 'omni-engine/framework/compiler/mounting.js';
 import { BuscadorRegalos } from './components/buscador.component.js';
+import { TemaToggle } from './components/tema-toggle.component.js';
 
 /**
  * @param {import('omni-engine/framework/view/Router.js').Router} router
  * @param {Element} [raiz]
+ * @param {Element} [raizEsquema]
  * @returns {BuscadorRegalos | null}
  */
-export function montarCabecera(router, raiz = document.getElementById('buscador-raiz')) {
+export function montarCabecera(
+    router,
+    raiz = document.getElementById('buscador-raiz'),
+    raizEsquema = document.getElementById('esquema-raiz'),
+) {
+    if (raizEsquema) {
+        raizEsquema.innerHTML = '';
+        mountView(new TemaToggle(), raizEsquema);
+    }
     if (!raiz) return null;
     const buscador = new BuscadorRegalos();
     buscador.router = router;
