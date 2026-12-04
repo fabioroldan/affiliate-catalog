@@ -58,6 +58,9 @@ export class AdminApp extends View {
                     </nav>
 
                     <div class="admin-actions">
+                        <button class="btn btn-ghost btn-sm" type="button" @on-click="adminStore.alternarEsquema()">
+                            @if (adminStore.esquema === 'dark') { ☀️ Claro } @else { 🌙 Oscuro }
+                        </button>
                         <button class="btn btn-outline" type="button" @disabled="adminStore.ocupado" @on-click="adminStore.exportarJson()">
                             Generar JSON para build
                         </button>

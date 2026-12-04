@@ -178,6 +178,16 @@ html {
   resize: vertical;
 }
 
+select.input option {
+  background: var(--color-default);
+  color: contrast-color(var(--color-default));
+}
+
+:root[data-scheme="dark"] .card {
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.45);
+  border: var(--border-width) solid var(--color-border);
+}
+
 .editor-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));

@@ -35,6 +35,23 @@ async function apiFetch(url, opciones = {}) {
     return data;
 }
 
+const STORAGE_SCHEME = 'don-noel-admin-scheme';
+
+function leerEsquemaInicial() {
+    if (typeof localStorage === 'undefined') return 'dark';
+    const guardado = localStorage.getItem(STORAGE_SCHEME);
+    return guardado === 'light' || guardado === 'dark' ? guardado : 'dark';
+}
+
+function aplicarEsquema(esquema) {
+    if (typeof document !== 'undefined') {
+        document.documentElement.dataset.scheme = esquema;
+    }
+}
+
+const esquemaInicial = leerEsquemaInicial();
+aplicarEsquema(esquemaInicial);
+
 export const adminStore = createStore({
     state: {
         productos: [],
@@ -44,6 +61,7 @@ export const adminStore = createStore({
         actualizado: '',
         resumen: { total: 0, porEstado: {}, avisos: [] },
 
+        esquema: esquemaInicial,
         tab: 'productos',      // 'productos' | 'banners' | 'ocasiones'
         busqueda: '',
         filtroEstado: '',
@@ -77,6 +95,15 @@ export const adminStore = createStore({
 
         seleccionarTab(tab) {
             this.tab = tab;
+        },
+
+        alternarEsquema() {
+            const siguiente = this.esquema === 'dark' ? 'light' : 'dark';
+            this.esquema = siguiente;
+            aplicarEsquema(siguiente);
+            if (typeof localStorage !== 'undefined') {
+                localStorage.setItem(STORAGE_SCHEME, siguiente);
+            }
         },
 
         abrirNuevo() {

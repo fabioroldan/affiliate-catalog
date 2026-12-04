@@ -123,4 +123,11 @@
       cursor: pointer;
     }
   }
+
+  /* Modo oscuro para el Admin (`data-scheme="dark"`), manteniendo intacto el modo claro de la tienda. */
+  [data-theme="don-noel"][data-scheme="dark"] {
+    --color-background: oklch(from var(--color-accent) 0.16 0.015 h);
+    --color-default: oklch(from var(--color-accent) 0.22 0.015 h);
+    --color-border: rgb(255 255 255 / 0.14);
+  }
 }
