@@ -4,141 +4,199 @@
   "productos": [
     {
       "slug": "vaso-termico-cervecero",
-      "titulo": "Vaso térmico cervecero",
-      "descripcion": "La birra fría hasta el último trago, aunque haga 38°. Regalo unisex que no falla.",
+      "titulo": "Vaso Térmico Cervecero 500ml Dakota Acero Inoxidable Con Tapa Y Destapador Color Gris Oscuro",
+      "descripcion": "Mantiene la birra helada todo el asado y encima trae destapador en la tapa para no quedarte a pata.",
       "ocasiones": [
         "amigo-invisible",
         "parrillero"
       ],
-      "precio_aprox": 19500,
+      "precio_aprox": 19138,
       "emoji": "🍺",
-      "imagen": "",
-      "link_afiliado": "",
-      "full": true,
-      "envio_gratis": true,
-      "industria_nacional": false,
-      "cuotas": "3 cuotas sin interés",
-      "rating": 4.7,
-      "destacado": true,
-      "revisado": "2026-11-27"
-    },
-    {
-      "slug": "juego-cartas-previa",
-      "titulo": "Juego de cartas para la previa",
-      "descripcion": "El que salva Nochebuena cuando la sobremesa se pone densa. Risas garantizadas (y algún ofendido).",
-      "ocasiones": [
-        "amigo-invisible",
-        "verano"
-      ],
-      "precio_aprox": 16000,
-      "emoji": "🃏",
-      "imagen": "",
-      "link_afiliado": "",
+      "imagen": "/img/productos/vaso-termico-cervecero.webp",
+      "link_afiliado": "https://meli.la/1GJ5mrG",
       "full": true,
       "envio_gratis": false,
       "industria_nacional": false,
       "cuotas": "",
       "rating": 4.8,
       "destacado": true,
-      "revisado": "2026-11-27"
+      "revisado": "2026-12-04"
     },
     {
-      "slug": "molde-hielo-esferico",
-      "titulo": "Molde de silicona para hielo esférico",
-      "descripcion": "Parece de bar caro, cuesta dos mangos. Ideal para el fernet de las fiestas.",
+      "slug": "juego-cartas-previa",
+      "titulo": "Amigos De Mierda Buró Juego Cartas Para Previas Español",
+      "descripcion": "El clásico infaltable para prender cualquier previa de verano y ver quién se anima a decir la verdad.",
+      "ocasiones": [
+        "amigo-invisible",
+        "verano"
+      ],
+      "precio_aprox": 17991,
+      "emoji": "🃏",
+      "imagen": "/img/productos/juego-cartas-previa.webp",
+      "link_afiliado": "https://meli.la/1KBdKiK",
+      "full": true,
+      "envio_gratis": false,
+      "industria_nacional": false,
+      "cuotas": "",
+      "rating": 4.7,
+      "destacado": true,
+      "revisado": "2026-12-04"
+    },
+    {
+      "slug": "espumador-leche-regalo",
+      "titulo": "Espumador De Leche Eléctrico Recargable Usb 3 Velocidades",
+      "descripcion": "Convierte cualquier café de todos los días en un latte de cafetería en segundos y sin gastar de más.",
       "ocasiones": [
         "amigo-invisible",
         "parece-caro"
       ],
-      "precio_aprox": 11000,
-      "emoji": "🧊",
-      "imagen": "",
-      "link_afiliado": "",
-      "full": false,
+      "precio_aprox": 12199,
+      "emoji": "☕",
+      "imagen": "/img/productos/espumador-leche-regalo.webp",
+      "link_afiliado": "https://meli.la/2gwGGRf",
+      "full": true,
+      "envio_gratis": false,
+      "industria_nacional": false,
+      "cuotas": "",
+      "rating": 4.7,
+      "destacado": false,
+      "revisado": "2026-12-04"
+    },
+    {
+      "slug": "auto-control-remoto",
+      "titulo": "Auto A Radio Control Remoto Libercam RAUT-50 Todo Terreno 4x4 Ruedas Intercambiables Luz Led Batería Recargable",
+      "descripcion": "Un 4x4 recargable con luces LED y ruedas intercambiables para que se vuelvan locos en Reyes desde el minuto uno.",
+      "ocasiones": [
+        "reyes"
+      ],
+      "precio_aprox": 69999,
+      "emoji": "🚙",
+      "imagen": "/img/productos/auto-control-remoto.webp",
+      "link_afiliado": "https://meli.la/2sno9Pb",
+      "full": true,
+      "envio_gratis": true,
+      "industria_nacional": false,
+      "cuotas": "2 cuotas sin interés de $34.999",
+      "rating": 4.5,
+      "destacado": true,
+      "revisado": "2026-12-04"
+    },
+    {
+      "slug": "bloques-magneticos",
+      "titulo": "Bloques Magnéticos Para Armar 100 Piezas Construcción Tiles 100",
+      "descripcion": "Cien piezas imantadas traslúcidas que enganchan a grandes y chicos armando castillos y pistas sin pantallas.",
+      "ocasiones": [
+        "reyes",
+        "parece-caro"
+      ],
+      "precio_aprox": 53900,
+      "emoji": "🧲",
+      "imagen": "/img/productos/bloques-magneticos.webp",
+      "link_afiliado": "https://meli.la/2tWfMro",
+      "full": true,
+      "envio_gratis": true,
+      "industria_nacional": false,
+      "cuotas": "2 cuotas sin interés de $26.950",
+      "rating": 5,
+      "destacado": true,
+      "revisado": "2026-12-04"
+    },
+    {
+      "slug": "pistola-agua-electrica",
+      "titulo": "Pistola De Agua Eléctrica Automática Con Mira Y Luces Gris Con Naranja",
+      "descripcion": "Dispara ráfagas automáticas con mira y luces LED para ganar cualquier batalla de pileta este verano.",
+      "ocasiones": [
+        "verano",
+        "reyes"
+      ],
+      "precio_aprox": 32999,
+      "emoji": "💦",
+      "imagen": "/img/productos/pistola-agua-electrica.webp",
+      "link_afiliado": "https://meli.la/2Z9cnvX",
+      "full": true,
+      "envio_gratis": false,
+      "industria_nacional": false,
+      "cuotas": "",
+      "rating": 4.8,
+      "destacado": false,
+      "revisado": "2026-12-04"
+    },
+    {
+      "slug": "inflable-gigante",
+      "titulo": "Colchoneta Flotador Inflable Bestway 43028 Color Gris",
+      "descripcion": "El sillón flotador XL con posavasos para tirarte a tomar sol en la pileta con total comodidad.",
+      "ocasiones": [
+        "verano"
+      ],
+      "precio_aprox": 42990,
+      "emoji": "🛟",
+      "imagen": "/img/productos/inflable-gigante.webp",
+      "link_afiliado": "https://meli.la/15TuRin",
+      "full": true,
+      "envio_gratis": true,
+      "industria_nacional": false,
+      "cuotas": "",
+      "rating": 4.6,
+      "destacado": false,
+      "revisado": "2026-12-04"
+    },
+    {
+      "slug": "tabla-asado-teca",
+      "titulo": "Tabla de Madera Teca con Canaleta 40 x 26.5 cm para Asado y Picada",
+      "descripcion": "Tabla maciza de madera noble con canaleta profunda para trinchar el asado y servir picadas con facha.",
+      "ocasiones": [
+        "parrillero"
+      ],
+      "precio_aprox": 32999,
+      "emoji": "🥩",
+      "imagen": "/img/productos/tabla-asado-teca.webp",
+      "link_afiliado": "https://meli.la/1QzJXnz",
+      "full": true,
       "envio_gratis": false,
       "industria_nacional": false,
       "cuotas": "",
       "rating": 4.6,
       "destacado": false,
-      "revisado": "2026-11-27"
+      "revisado": "2026-12-04"
     },
     {
-      "slug": "auto-control-remoto",
-      "titulo": "Auto a control remoto todoterreno",
-      "descripcion": "Sube cordones, derrapa en el pasto y aguanta golpes. El regalo que más se ve en la mañana de Reyes.",
+      "slug": "termometro-digital-cocina",
+      "titulo": "Termómetro Digital LIBERCAM TER-01 Cocina Pinchacarne Display LCD Acero Inoxidable Color Negro",
+      "descripcion": "Pinche digital de acero inoxidable para clavar el punto justo del asado y quedar como un chef profesional.",
       "ocasiones": [
-        "reyes"
-      ],
-      "precio_aprox": 52000,
-      "emoji": "🚙",
-      "imagen": "",
-      "link_afiliado": "",
-      "full": true,
-      "envio_gratis": true,
-      "industria_nacional": false,
-      "cuotas": "6 cuotas sin interés",
-      "rating": 4.5,
-      "destacado": true,
-      "revisado": "2026-11-27"
-    },
-    {
-      "slug": "consola-retro",
-      "titulo": "Consola retro portátil con cientos de juegos",
-      "descripcion": "Para el chico… y para el padre que se la va a robar. Cientos de clásicos en el bolsillo.",
-      "ocasiones": [
-        "reyes",
+        "parrillero",
         "parece-caro"
       ],
-      "precio_aprox": 34000,
-      "emoji": "🎮",
-      "imagen": "",
-      "link_afiliado": "",
-      "full": true,
-      "envio_gratis": true,
-      "industria_nacional": false,
-      "cuotas": "3 cuotas sin interés",
-      "rating": 4.4,
-      "destacado": false,
-      "revisado": "2026-11-27"
-    },
-    {
-      "slug": "pistola-agua-electrica",
-      "titulo": "Pistola de agua eléctrica de ráfaga",
-      "descripcion": "Gana todas las guerras de agua del verano. Se carga por USB.",
-      "ocasiones": [
-        "verano",
-        "reyes"
-      ],
-      "precio_aprox": 36000,
-      "emoji": "💦",
-      "imagen": "",
-      "link_afiliado": "",
+      "precio_aprox": 6699,
+      "emoji": "🌡️",
+      "imagen": "/img/productos/termometro-digital-cocina.webp",
+      "link_afiliado": "https://meli.la/1phbxhN",
       "full": true,
       "envio_gratis": false,
       "industria_nacional": false,
       "cuotas": "",
-      "rating": 4.5,
+      "rating": 4.6,
       "destacado": false,
-      "revisado": "2026-11-27"
+      "revisado": "2026-12-04"
     },
     {
-      "slug": "inflable-gigante",
-      "titulo": "Inflable gigante para la pileta",
-      "descripcion": "El flamenco que aparece en todas las fotos de enero.",
+      "slug": "velador-galaxia-luna",
+      "titulo": "Proyector Lámpara Astronauta Galaxia Gadnic 7 Colores Led 5w Blanco",
+      "descripcion": "Astronauta con cabeza articulada y control remoto que llena todo el techo de nebulosas y estrellas al instante.",
       "ocasiones": [
-        "verano"
+        "parece-caro"
       ],
-      "precio_aprox": 27000,
-      "emoji": "🦩",
-      "imagen": "",
-      "link_afiliado": "",
-      "full": false,
+      "precio_aprox": 33835,
+      "emoji": "✨",
+      "imagen": "/img/productos/velador-galaxia-luna.webp",
+      "link_afiliado": "https://meli.la/1P3utR5",
+      "full": true,
       "envio_gratis": true,
       "industria_nacional": false,
       "cuotas": "",
-      "rating": 4.3,
+      "rating": 4.8,
       "destacado": false,
-      "revisado": "2026-11-27"
+      "revisado": "2026-12-04"
     }
   ],
   "banners": [

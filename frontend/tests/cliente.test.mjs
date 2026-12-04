@@ -40,7 +40,8 @@ const escribir = async (texto) => {
 const { CATALOGO } = await import('../data/catalogo.js');
 const { Router } = await import('omni-engine/framework/view/Router.js');
 const { routesTree } = await import('../routes.js');
-const { store } = await import('../store.js');
+const { router: _r } = {};
+const { normalizar, store } = await import('../store.js');
 
 console.log('\n▶ Arranque sobre el HTML prerenderizado');
 assert(tarjetas() === CATALOGO.length, `el prerender ya trae ${CATALOGO.length} tarjetas antes del JS (hay ${tarjetas()})`);
@@ -82,15 +83,16 @@ assert(!detalle.open, '`Esc` cierra el detalle');
 assert(document.activeElement === detalle.querySelector('summary'), 'y devuelve el foco a su botón');
 
 console.log('\n▶ Buscador');
+const coinciden = (q) => CATALOGO.filter((p) => normalizar(`${p.titulo} ${p.descripcion}`).includes(normalizar(q))).length;
 await escribir('auto');
-assert(tarjetas() === 1, `"auto" deja 1 tarjeta (hay ${tarjetas()})`);
+assert(tarjetas() === coinciden('auto'), `"auto" deja ${coinciden('auto')} tarjeta(s) (hay ${tarjetas()})`);
 assert($('#page-outlet .hero-carrusel') === null, 'buscando, el carrusel se oculta para mostrar los resultados');
 assert(Boolean($('#page-outlet .catalogo-resultados')?.textContent.includes('auto')), 'dice "Resultados para …"');
 assert(store.busqueda === 'auto', 'la búsqueda se copia al store');
 await escribir('CAMION inexistente');
 assert($('#page-outlet .catalogo-vacio') !== null, 'sin resultados aparece el mensaje vacío');
 await escribir('pileta');
-assert(tarjetas() === 1, `"pileta" (sin tildes/mayúsculas) deja 1 (hay ${tarjetas()})`);
+assert(tarjetas() === coinciden('pileta'), `"pileta" (sin tildes/mayúsculas) deja ${coinciden('pileta')} (hay ${tarjetas()})`);
 await escribir('');
 assert(tarjetas() === CATALOGO.length, 'borrar la búsqueda vuelve a todo');
 assert($('#page-outlet .hero-carrusel') !== null, 'y vuelve el carrusel');
@@ -124,7 +126,7 @@ await escribir('vaso');
 await click($('#page-outlet a.producto-media[href="/p/vaso-termico-cervecero"]'));
 await click($('#page-outlet a[href="/"]'));
 assert($('.tienda-header input[type="search"]').value === 'vaso', 'el buscador conserva "vaso" al volver');
-assert(tarjetas() === 1, `y sigue filtrado (hay ${tarjetas()})`);
+assert(tarjetas() === coinciden('vaso'), `y sigue filtrado (hay ${tarjetas()})`);
 
 console.log('\n▶ Buscar desde una ficha');
 await click($('#page-outlet a.producto-media[href="/p/vaso-termico-cervecero"]'));
@@ -132,7 +134,7 @@ const campo = $('.tienda-header input[type="search"]');
 campo.focus();
 await escribir('pileta');
 assert(window.location.pathname === '/', 'escribir en una ficha lleva a la portada');
-assert(tarjetas() === 1, `con los resultados (hay ${tarjetas()})`);
+assert(tarjetas() === coinciden('pileta'), `con los resultados (hay ${tarjetas()})`);
 assert(document.activeElement === campo, 'sin sacarle el foco al buscador');
 await click($('#page-outlet .catalogo-resultados button'));
 assert(campo.value === '' && tarjetas() === CATALOGO.length, '"Borrar búsqueda" vacía el campo de la cabecera y vuelve a todo');
