@@ -124,10 +124,10 @@
     }
   }
 
-  /* Modo oscuro para el Admin (`data-scheme="dark"`), manteniendo intacto el modo claro de la tienda. */
+  /* Modo oscuro cálido (madera oscura de taller) para el Admin y la tienda en `data-scheme="dark"`. */
   [data-theme="don-noel"][data-scheme="dark"] {
-    --color-background: oklch(from var(--color-accent) 0.16 0.015 h);
-    --color-default: oklch(from var(--color-accent) 0.22 0.015 h);
-    --color-border: rgb(255 255 255 / 0.14);
+    --color-background: #241711;
+    --color-default: #332118;
+    --color-border: rgb(255 224 178 / 0.18);
   }
 }

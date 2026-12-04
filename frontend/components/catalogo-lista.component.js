@@ -42,8 +42,8 @@ export class CatalogoLista extends View {
         const origin = window.location?.origin && window.location.origin !== 'null'
             ? window.location.origin
             : '';
-        const lineas = items.map((p) => `• ${p.titulo} (${p.precioTexto})${origin ? ` ${origin}/p/${p.slug}` : ''}`);
-        const msg = `🎅 Mi lista de regalos de Don Noel (aprox. ${this.totalFavoritosTexto}):\n${lineas.join('\n')}`;
+        const lineas = items.map((p) => `- ${p.titulo} (${p.precioTexto})${origin ? ` - ${origin}/p/${p.slug}` : ''}`);
+        const msg = `*Mi lista de regalos de Don Noel* (aprox. ${this.totalFavoritosTexto}):\n${lineas.join('\n')}`;
         window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
     }
 

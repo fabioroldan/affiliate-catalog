@@ -618,7 +618,7 @@ html {
 }
 
 :root[data-scheme="dark"] .producto-fav {
-  background: rgb(20 20 26 / 0.85);
+  background: color-mix(in oklab, var(--color-background) 88%, transparent);
 }
 
 :root[data-scheme="dark"] .producto-fav-activo {
@@ -627,6 +627,6 @@ html {
 
 @media (min-width: 64rem) {
   :root[data-scheme="dark"] body::before {
-    filter: brightness(0.45);
+    filter: brightness(0.5) sepia(0.15);
   }
 }
