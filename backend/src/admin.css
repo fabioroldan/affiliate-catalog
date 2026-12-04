@@ -1,0 +1,252 @@
+/**
+ * Admin de La Tienda de Don Noel · usa los tokens y material del tema `don-noel`.
+ */
+
+html {
+  scrollbar-gutter: stable;
+}
+
+.admin-shell {
+  min-block-size: 100dvh;
+  max-inline-size: 82rem;
+  margin-inline: auto;
+}
+
+/* ── Cabecera ────────────────────────────────────────────────────── */
+.admin-header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space_4);
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space_3);
+}
+
+.admin-brand-logo {
+  inline-size: 5.5rem;
+  block-size: auto;
+  filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.18));
+}
+
+.admin-brand-title {
+  margin: 0;
+  font-size: var(--font-size_2);
+  line-height: 1.1;
+}
+
+.admin-brand-sub {
+  margin: 0;
+  font-size: var(--font-size_-1);
+  opacity: 0.75;
+}
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space_2);
+}
+
+@media (max-width: 52rem) {
+  .admin-header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .admin-actions {
+    justify-content: flex-start;
+  }
+}
+
+/* ── Pestañas ────────────────────────────────────────────────────── */
+.admin-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space_2);
+}
+
+.admin-tab {
+  border: var(--border-width) solid var(--color-border);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* ── KPIs ────────────────────────────────────────────────────────── */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr));
+  gap: var(--space_3);
+}
+
+.kpi-card {
+  display: grid;
+  gap: var(--space_1);
+}
+
+.kpi-label {
+  font-size: var(--font-size_-1);
+  opacity: 0.75;
+  font-weight: 700;
+}
+
+.kpi-value {
+  font-size: var(--font-size_3);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/* ── Barra de filtros ────────────────────────────────────────────── */
+.toolbar {
+  display: grid;
+  gap: var(--space_3);
+}
+
+.toolbar-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space_3);
+}
+
+.toolbar-search {
+  flex: 1 1 16rem;
+  max-inline-size: 28rem;
+}
+
+.toolbar-select {
+  inline-size: auto;
+  min-inline-size: 12rem;
+}
+
+.chip {
+  border: var(--border-width) solid var(--color-border);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ── Tabla de productos ──────────────────────────────────────────── */
+.prod-cell-main {
+  display: flex;
+  align-items: center;
+  gap: var(--space_3);
+  min-inline-size: 14rem;
+}
+
+.prod-thumb {
+  inline-size: 3rem;
+  block-size: 3rem;
+  flex: none;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--color-background);
+  border: var(--border-width) solid var(--color-border);
+  font-size: 1.5rem;
+}
+
+.prod-thumb img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.prod-slug {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: var(--font-size_-2);
+  opacity: 0.72;
+}
+
+.row-actions {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space_2);
+  justify-content: flex-end;
+}
+
+/* ── Editor de producto ──────────────────────────────────────────── */
+.editor-card {
+  border: 2px solid color-mix(in oklab, var(--color-accent) 65%, var(--color-border));
+}
+
+.editor-card textarea.input {
+  border-radius: var(--radius_2);
+  min-block-size: 4.5rem;
+  resize: vertical;
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: var(--space_4);
+}
+
+.editor-span-full {
+  grid-column: 1 / -1;
+}
+
+.switch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space_5);
+  align-items: center;
+}
+
+.switch-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space_2);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.img-preview-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space_4);
+}
+
+.img-preview-thumb {
+  inline-size: 5rem;
+  block-size: 5rem;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--color-background);
+  border: var(--border-width) solid var(--color-border);
+  font-size: 2.25rem;
+}
+
+.img-preview-thumb img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.banner-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: var(--space_4);
+}
+
+.banner-preview-img {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: var(--radius_2);
+  border: var(--border-width) solid var(--color-border);
+}
+
+.build-log {
+  margin: 0;
+  padding: var(--space_3);
+  border-radius: var(--radius_2);
+  background: color-mix(in oklab, currentColor 6%, transparent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: var(--font-size_-2);
+  overflow-x: auto;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,225 @@
+import { createStore } from 'omni-engine/core/reactivity/Store.js';
+
+export const ESTADOS_PRODUCTO = [
+    { valor: 'publicado', nombre: 'Publicado', clase: 'bg-success text-on-dark' },
+    { valor: 'link-pendiente', nombre: 'Link pendiente', clase: 'bg-accent' },
+    { valor: 'idea', nombre: 'Idea', clase: 'bg-info' },
+    { valor: 'pausado', nombre: 'Pausado', clase: 'bg-default' },
+    { valor: 'descartado', nombre: 'Descartado', clase: 'bg-danger text-on-dark' },
+];
+
+export function normalizarTexto(texto) {
+    return String(texto ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
+export function slugify(texto) {
+    return normalizarTexto(texto)
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '')
+        .slice(0, 64);
+}
+
+async function apiFetch(url, opciones = {}) {
+    const res = await fetch(url, {
+        headers: { 'Content-Type': 'application/json', ...(opciones.headers ?? {}) },
+        ...opciones,
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) {
+        const msg = data.error ?? `Error HTTP ${res.status}`;
+        const err = new Error(msg);
+        err.errores = data.errores ?? [msg];
+        err.salida = data.salida ?? '';
+        throw err;
+    }
+    return data;
+}
+
+export const adminStore = createStore({
+    state: {
+        productos: [],
+        banners: [],
+        ocasiones: [],
+        presupuestos: [],
+        actualizado: '',
+        resumen: { total: 0, porEstado: {}, avisos: [] },
+
+        tab: 'productos',      // 'productos' | 'banners' | 'ocasiones'
+        busqueda: '',
+        filtroEstado: '',
+        filtroOcasion: '',
+
+        modoEditor: '',        // '' | 'crear' | 'editar'
+        editandoSlug: '',
+
+        ocupado: false,
+        avisoTipo: '',         // '' | 'success' | 'danger' | 'info'
+        avisoTexto: '',
+        avisoDetalle: '',
+    },
+    actions: {
+        async cargar() {
+            this.ocupado = true;
+            try {
+                const data = await apiFetch('/api/tienda');
+                this.productos = data.productos ?? [];
+                this.banners = data.banners ?? [];
+                this.ocasiones = data.ocasiones ?? [];
+                this.presupuestos = data.presupuestos ?? [];
+                this.actualizado = data.actualizado ?? '';
+                this.resumen = data.resumen ?? { total: this.productos.length, porEstado: {}, avisos: [] };
+            } catch (err) {
+                this.mostrarAviso('danger', err.message);
+            } finally {
+                this.ocupado = false;
+            }
+        },
+
+        seleccionarTab(tab) {
+            this.tab = tab;
+        },
+
+        abrirNuevo() {
+            this.editandoSlug = '';
+            this.modoEditor = 'crear';
+        },
+
+        abrirEditar(slug) {
+            this.editandoSlug = slug;
+            this.modoEditor = 'editar';
+        },
+
+        cerrarEditor() {
+            this.modoEditor = '';
+            this.editandoSlug = '';
+        },
+
+        productoPorSlug(slug) {
+            return this.productos.find((p) => p.slug === slug) ?? null;
+        },
+
+        filtrados() {
+            const q = normalizarTexto(this.busqueda).trim();
+            return this.productos.filter((p) => {
+                if (this.filtroEstado && p.estado !== this.filtroEstado) return false;
+                if (this.filtroOcasion && !(p.ocasiones ?? []).includes(this.filtroOcasion)) return false;
+                if (q) {
+                    const pajar = normalizarTexto(`${p.titulo} ${p.slug} ${p.descripcion} ${p.notas}`);
+                    if (!pajar.includes(q)) return false;
+                }
+                return true;
+            });
+        },
+
+        async guardarProducto(payload, slugOriginal = '') {
+            this.ocupado = true;
+            try {
+                if (slugOriginal) {
+                    const data = await apiFetch(`/api/productos/${encodeURIComponent(slugOriginal)}`, {
+                        method: 'PUT',
+                        body: JSON.stringify(payload),
+                    });
+                    const idx = this.productos.findIndex((p) => p.slug === slugOriginal);
+                    if (idx !== -1) {
+                        const copia = [...this.productos];
+                        copia[idx] = data.producto;
+                        this.productos = copia;
+                    }
+                    this.resumen = data.resumen;
+                    this.mostrarAviso('success', `Producto "${data.producto.titulo || data.producto.slug}" actualizado.`);
+                } else {
+                    const data = await apiFetch('/api/productos', {
+                        method: 'POST',
+                        body: JSON.stringify(payload),
+                    });
+                    this.productos = [...this.productos, data.producto];
+                    this.resumen = data.resumen;
+                    this.mostrarAviso('success', `Producto "${data.producto.titulo || data.producto.slug}" creado.`);
+                }
+                this.cerrarEditor();
+                return { ok: true };
+            } catch (err) {
+                return { ok: false, errores: err.errores ?? [err.message] };
+            } finally {
+                this.ocupado = false;
+            }
+        },
+
+        async eliminarProducto(slug) {
+            this.ocupado = true;
+            try {
+                const data = await apiFetch(`/api/productos/${encodeURIComponent(slug)}`, {
+                    method: 'DELETE',
+                });
+                this.productos = this.productos.filter((p) => p.slug !== slug);
+                this.resumen = data.resumen;
+                if (this.editandoSlug === slug) this.cerrarEditor();
+                this.mostrarAviso('info', `Producto "${slug}" eliminado.`);
+            } catch (err) {
+                this.mostrarAviso('danger', err.message);
+            } finally {
+                this.ocupado = false;
+            }
+        },
+
+        async subirImagen(slug, dataUrl) {
+            const data = await apiFetch(`/api/productos/${encodeURIComponent(slug)}/imagen`, {
+                method: 'POST',
+                body: JSON.stringify({ dataUrl }),
+            });
+            const idx = this.productos.findIndex((p) => p.slug === slug);
+            if (idx !== -1) {
+                const copia = [...this.productos];
+                copia[idx] = { ...copia[idx], imagen: data.imagen };
+                this.productos = copia;
+            }
+            return data.imagen;
+        },
+
+        async exportarJson() {
+            this.ocupado = true;
+            try {
+                const data = await apiFetch('/api/exportar', { method: 'POST' });
+                this.mostrarAviso(
+                    'success',
+                    `Exportado ${data.archivo}: ${data.publicados} publicados (de ${data.total} totales).`,
+                    data.avisos?.length ? data.avisos.map((a) => `· ${a.texto}`).join('\n') : '',
+                );
+            } catch (err) {
+                this.mostrarAviso('danger', err.message, (err.errores ?? []).join('\n'));
+            } finally {
+                this.ocupado = false;
+            }
+        },
+
+        async buildFrontend() {
+            this.ocupado = true;
+            try {
+                const data = await apiFetch('/api/build-frontend', { method: 'POST' });
+                this.mostrarAviso(
+                    'success',
+                    `JSON exportado (${data.exportacion.publicados} publicados) y build del frontend completado.`,
+                    data.salida ?? '',
+                );
+            } catch (err) {
+                this.mostrarAviso('danger', err.message, err.salida ?? (err.errores ?? []).join('\n'));
+            } finally {
+                this.ocupado = false;
+            }
+        },
+
+        mostrarAviso(tipo, texto, detalle = '') {
+            this.avisoTipo = tipo;
+            this.avisoTexto = texto;
+            this.avisoDetalle = detalle;
+        },
+
+        limpiarAviso() {
+            this.avisoTipo = '';
+            this.avisoTexto = '';
+            this.avisoDetalle = '';
+        },
+    },
+});
+
+export default adminStore;

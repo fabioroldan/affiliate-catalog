@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-04",
+  "productos": [
+    {
+      "slug": "vaso-termico-cervecero",
+      "estado": "publicado",
+      "titulo": "Vaso térmico cervecero",
+      "descripcion": "La birra fría hasta el último trago, aunque haga 38°. Regalo unisex que no falla.",
+      "ocasiones": [
+        "amigo-invisible",
+        "parrillero"
+      ],
+      "precio_aprox": 19500,
+      "emoji": "🍺",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": true,
+      "envio_gratis": true,
+      "cuotas": "3 cuotas sin interés",
+      "rating": 4.7,
+      "destacado": true,
+      "ml_id": "",
+      "comision_pct": 9,
+      "video": "",
+      "revisado": "2026-11-27",
+      "notas": "EJEMPLO: completar link e imagen"
+    },
+    {
+      "slug": "juego-cartas-previa",
+      "estado": "publicado",
+      "titulo": "Juego de cartas para la previa",
+      "descripcion": "El que salva Nochebuena cuando la sobremesa se pone densa. Risas garantizadas (y algún ofendido).",
+      "ocasiones": [
+        "amigo-invisible",
+        "verano"
+      ],
+      "precio_aprox": 16000,
+      "emoji": "🃏",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": true,
+      "envio_gratis": false,
+      "cuotas": "",
+      "rating": 4.8,
+      "destacado": true,
+      "ml_id": "",
+      "comision_pct": 9,
+      "video": "",
+      "revisado": "2026-11-27",
+      "notas": "EJEMPLO"
+    },
+    {
+      "slug": "molde-hielo-esferico",
+      "estado": "publicado",
+      "titulo": "Molde de silicona para hielo esférico",
+      "descripcion": "Parece de bar caro, cuesta dos mangos. Ideal para el fernet de las fiestas.",
+      "ocasiones": [
+        "amigo-invisible",
+        "parece-caro"
+      ],
+      "precio_aprox": 11000,
+      "emoji": "🧊",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": false,
+      "envio_gratis": false,
+      "cuotas": "",
+      "rating": 4.6,
+      "destacado": false,
+      "ml_id": "",
+      "comision_pct": 10,
+      "video": "",
+      "revisado": "2026-11-27",
+      "notas": "EJEMPLO"
+    },
+    {
+      "slug": "auto-control-remoto",
+      "estado": "publicado",
+      "titulo": "Auto a control remoto todoterreno",
+      "descripcion": "Sube cordones, derrapa en el pasto y aguanta golpes. El regalo que más se ve en la mañana de Reyes.",
+      "ocasiones": [
+        "reyes"
+      ],
+      "precio_aprox": 52000,
+      "emoji": "🚙",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": true,
+      "envio_gratis": true,
+      "cuotas": "6 cuotas sin interés",
+      "rating": 4.5,
+      "destacado": true,
+      "ml_id": "",
+      "comision_pct": 9,
+      "video": "",
+      "revisado": "2026-11-27",
+      "notas": "EJEMPLO"
+    },
+    {
+      "slug": "consola-retro",
+      "estado": "publicado",
+      "titulo": "Consola retro portátil con cientos de juegos",
+      "descripcion": "Para el chico… y para el padre que se la va a robar. Cientos de clásicos en el bolsillo.",
+      "ocasiones": [
+        "reyes",
+        "parece-caro"
+      ],
+      "precio_aprox": 34000,
+      "emoji": "🎮",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": true,
+      "envio_gratis": true,
+      "cuotas": "3 cuotas sin interés",
+      "rating": 4.4,
+      "destacado": false,
+      "ml_id": "",
+      "comision_pct": 8,
+      "video": "",
+      "revisado": "2026-11-27",
+      "notas": "EJEMPLO"
+    },
+    {
+      "slug": "pistola-agua-electrica",
+      "estado": "publicado",
+      "titulo": "Pistola de agua eléctrica de ráfaga",
+      "descripcion": "Gana todas las guerras de agua del verano. Se carga por USB.",
+      "ocasiones": [
+        "verano",
+        "reyes"
+      ],
+      "precio_aprox": 36000,
+      "emoji": "💦",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": true,
+      "envio_gratis": false,
+      "cuotas": "",
+      "rating": 4.5,
+      "destacado": false,
+      "ml_id": "",
+      "comision_pct": 9,
+      "video": "",
+      "revisado": "2026-11-27",
+      "notas": "EJEMPLO"
+    },
+    {
+      "slug": "inflable-gigante",
+      "estado": "publicado",
+      "titulo": "Inflable gigante para la pileta",
+      "descripcion": "El flamenco que aparece en todas las fotos de enero.",
+      "ocasiones": [
+        "verano"
+      ],
+      "precio_aprox": 27000,
+      "emoji": "🦩",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": false,
+      "envio_gratis": true,
+      "cuotas": "",
+      "rating": 4.3,
+      "destacado": false,
+      "ml_id": "",
+      "comision_pct": 9,
+      "video": "",
+      "revisado": "2026-11-27",
+      "notas": "EJEMPLO"
+    },
+    {
+      "slug": "airfryer",
+      "estado": "link-pendiente",
+      "titulo": "Freidora de aire 5 litros",
+      "descripcion": "Milanesas crocantes sin una gota de aceite. Regalo grande para la casa.",
+      "ocasiones": [
+        "parece-caro"
+      ],
+      "precio_aprox": 140000,
+      "emoji": "🍟",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": true,
+      "envio_gratis": true,
+      "cuotas": "12 cuotas sin interés",
+      "rating": 4.7,
+      "destacado": false,
+      "ml_id": "",
+      "comision_pct": 4,
+      "video": "",
+      "revisado": "",
+      "notas": "EJEMPLO: falta generar link en la Central de Afiliados"
+    },
+    {
+      "slug": "parlante-bluetooth",
+      "estado": "idea",
+      "titulo": "Parlante bluetooth resistente al agua",
+      "descripcion": "Música en la pileta sin miedo a que se moje.",
+      "ocasiones": [
+        "verano"
+      ],
+      "precio_aprox": 45000,
+      "emoji": "🔊",
+      "imagen": "",
+      "link_afiliado": "",
+      "full": false,
+      "envio_gratis": false,
+      "cuotas": "",
+      "rating": null,
+      "destacado": false,
+      "ml_id": "",
+      "comision_pct": 8,
+      "video": "",
+      "revisado": "",
+      "notas": "Buscar uno con buena reputación"
+    }
+  ],
+  "banners": [
+    {
+      "id": "don-noel",
+      "desktop": "/img/banner-don-noel-desktop.webp",
+      "mobile": "/img/banner-don-noel-mobile.webp",
+      "alt": "Los regalos que no fallan, elegidos por Don Noel. En Mercado Libre, con envío FULL.",
+      "href": null
+    },
+    {
+      "id": "reyes",
+      "desktop": "/img/banner-reyes-desktop.webp",
+      "mobile": "/img/banner-reyes-mobile.webp",
+      "alt": "La cartita de Reyes, resuelta. Ver la cartita.",
+      "href": "/ocasion/reyes"
+    },
+    {
+      "id": "verano",
+      "desktop": "/img/banner-verano-desktop.webp",
+      "mobile": "/img/banner-verano-mobile.webp",
+      "alt": "Verano y pileta, para toda la familia. Ver ideas de verano.",
+      "href": "/ocasion/verano"
+    }
+  ],
+  "ocasiones": [
+    {
+      "slug": "amigo-invisible",
+      "emoji": "🎁",
+      "imagen": "/img/gift-icon.png",
+      "nombre": "Amigo invisible",
+      "bajada": "Gastás poco y quedás como un rey."
+    },
+    {
+      "slug": "reyes",
+      "emoji": "👑",
+      "imagen": "/img/crown-icon.png",
+      "nombre": "Cartita de Reyes",
+      "bajada": "Juguetes virales que no fallan."
+    },
+    {
+      "slug": "verano",
+      "emoji": "🏖️",
+      "imagen": "/img/beach-icon.png",
+      "nombre": "Verano y pileta",
+      "bajada": "Diversión asegurada para enero."
+    },
+    {
+      "slug": "parrillero",
+      "emoji": "🥩",
+      "imagen": "/img/steak-icon.png",
+      "nombre": "Para el parrillero",
+      "bajada": "Para el que prende el fuego y el que trae la birra."
+    },
+    {
+      "slug": "parece-caro",
+      "emoji": "✨",
+      "imagen": "/img/stars-icon.png",
+      "nombre": "Parece caro",
+      "bajada": "Pero vale dos mangos."
+    }
+  ],
+  "presupuestos": [
+    {
+      "slug": "hasta-15000",
+      "nombre": "Hasta $15.000",
+      "hasta": 15000
+    },
+    {
+      "slug": "hasta-30000",
+      "nombre": "Hasta $30.000",
+      "hasta": 30000
+    },
+    {
+      "slug": "hasta-60000",
+      "nombre": "Hasta $60.000",
+      "hasta": 60000
+    },
+    {
+      "slug": "mas-60000",
+      "nombre": "Más de $60.000",
+      "hasta": null
+    }
+  ]
+}

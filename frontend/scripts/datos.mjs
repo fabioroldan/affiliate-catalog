@@ -1,17 +1,18 @@
 #!/usr/bin/env node
 /**
- * Planilla → catálogo público + reporte de organización.
+ * Fuente de productos (JSON generado por el Admin o CSV) → catálogo público + reporte de organización.
  *
- *     node scripts/datos.mjs [--csv data/productos.csv] [--dias 7]
+ *     node scripts/datos.mjs [--json data/tienda.json] [--csv data/productos.csv] [--dias 7]
  *
- * 1. Lee `data/productos.csv` (exportado de Google Sheets: Archivo → Descargar → CSV).
+ * 1. Si existe `data/tienda.json` (generado por el Admin, salvo que se pase `--csv`), lee `productos` de ahí;
+ *    si no, lee `data/productos.csv`.
  * 2. Valida (slugs duplicados, ocasiones desconocidas, precios inválidos) y corta el build si hay errores.
  * 3. Escribe `data/catalogo.js` sólo con los productos en estado `publicado` y sólo con las columnas públicas:
  *    estado, ml_id, comision_pct, video y notas NUNCA llegan al sitio.
  * 4. Imprime el reporte: cuántos hay por estado, qué falta (link, imagen) y qué precios conviene revisar.
  */
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { OCASIONES, PRESUPUESTOS } from '../data/ocasiones.js';
@@ -23,7 +24,13 @@ const opcion = (nombre, defecto) => {
     return i === -1 ? defecto : args[i + 1];
 };
 
-const CSV_PATH = resolve(RAIZ, opcion('--csv', 'data/productos.csv'));
+const CSV_ARG = opcion('--csv', null);
+const JSON_ARG = opcion('--json', null);
+const JSON_DEFAULT = resolve(RAIZ, 'data/tienda.json');
+const USA_JSON = !CSV_ARG && (Boolean(JSON_ARG) || existsSync(JSON_DEFAULT));
+const FUENTE_PATH = USA_JSON
+    ? resolve(RAIZ, JSON_ARG ?? 'data/tienda.json')
+    : resolve(RAIZ, CSV_ARG ?? 'data/productos.csv');
 const SALIDA = resolve(RAIZ, 'data/catalogo.js');
 const DIAS_REVISION = Number(opcion('--dias', '7'));
 
@@ -79,10 +86,38 @@ function diasDesde(fechaIso, hoy) {
     return Number.isNaN(fecha.getTime()) ? Infinity : Math.floor((hoy - fecha) / 86_400_000);
 }
 
-function main() {
-    const filas = parseCsv(readFileSync(CSV_PATH, 'utf8'));
+function leerRegistrosDesdeJson(ruta) {
+    const contenido = JSON.parse(readFileSync(ruta, 'utf8'));
+    const lista = Array.isArray(contenido) ? contenido : (contenido.productos ?? []);
+    if (!Array.isArray(lista)) {
+        console.error(`[datos] ${ruta} no contiene una lista de productos.`);
+        process.exit(1);
+    }
+    return lista.map((item, i) => ({
+        _linea: i + 1,
+        slug: String(item.slug ?? '').trim(),
+        estado: String(item.estado ?? 'publicado').trim().toLowerCase(),
+        titulo: String(item.titulo ?? '').trim(),
+        descripcion: String(item.descripcion ?? '').trim(),
+        ocasiones: Array.isArray(item.ocasiones) ? item.ocasiones.join('|') : String(item.ocasiones ?? '').trim(),
+        precio_aprox: item.precio_aprox ?? '',
+        emoji: String(item.emoji ?? '').trim(),
+        imagen: String(item.imagen ?? '').trim(),
+        link_afiliado: String(item.link_afiliado ?? '').trim(),
+        full: item.full === true ? 'si' : item.full === false ? 'no' : String(item.full ?? ''),
+        envio_gratis: item.envio_gratis === true ? 'si' : item.envio_gratis === false ? 'no' : String(item.envio_gratis ?? ''),
+        cuotas: String(item.cuotas ?? '').trim(),
+        rating: item.rating ?? '',
+        destacado: item.destacado === true ? 'si' : item.destacado === false ? 'no' : String(item.destacado ?? ''),
+        comision_pct: item.comision_pct ?? '',
+        revisado: String(item.revisado ?? '').trim(),
+    }));
+}
+
+function leerRegistrosDesdeCsv(ruta) {
+    const filas = parseCsv(readFileSync(ruta, 'utf8'));
     if (filas.length < 2) {
-        console.error(`[datos] ${CSV_PATH} no tiene productos.`);
+        console.error(`[datos] ${ruta} no tiene productos.`);
         process.exit(1);
     }
     const cabecera = filas[0].map((columna) => columna.trim().toLowerCase());
@@ -91,12 +126,15 @@ function main() {
         console.error(`[datos] faltan columnas en la planilla: ${faltan.join(', ')}`);
         process.exit(1);
     }
-
-    const registros = filas.slice(1).map((fila, i) => {
+    return filas.slice(1).map((fila, i) => {
         const registro = { _linea: i + 2 };
         cabecera.forEach((columna, j) => { registro[columna] = (fila[j] ?? '').trim(); });
         return registro;
     });
+}
+
+function main() {
+    const registros = USA_JSON ? leerRegistrosDesdeJson(FUENTE_PATH) : leerRegistrosDesdeCsv(FUENTE_PATH);
 
     const errores = [];
     const avisos = [];
@@ -163,8 +201,9 @@ function main() {
         process.exit(1);
     }
 
+    const etiquetaFuente = USA_JSON ? (JSON_ARG ?? 'data/tienda.json') : (CSV_ARG ?? 'data/productos.csv');
     writeFileSync(SALIDA, [
-        '/* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/productos.csv — no editar a mano. */',
+        `/* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde ${etiquetaFuente} — no editar a mano. */`,
         `export const GENERADO = ${JSON.stringify(new Date().toISOString().slice(0, 10))};`,
         `export const CATALOGO = ${JSON.stringify(publicados, null, 4)};`,
         '',

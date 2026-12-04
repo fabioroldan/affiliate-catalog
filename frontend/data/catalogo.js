@@ -1,4 +1,4 @@
-/* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/productos.csv — no editar a mano. */
+/* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/tienda.json — no editar a mano. */
 export const GENERADO = "2026-12-04";
 export const CATALOGO = [
     {
