@@ -1,5 +1,6 @@
 import { View } from 'omni-engine/framework/view/View.js';
 import { Compiler } from 'omni-engine/framework/compiler/Compiler.js';
+import { store } from '../store.js';
 import { ocasionPorSlug } from '../data/ocasiones.js';
 import { CatalogoLista } from '../components/catalogo-lista.component.js';
 import { exponerDerivados } from '../lib/derivados.js';
@@ -10,9 +11,12 @@ Compiler.register('catalogo-lista', CatalogoLista);
 export class OcasionPage extends View {
     constructor() {
         super('OcasionPage');
+        this.store = store;
         this.$('params', {});   // lo escribe el router (o el SSR) antes de montar
         this.computed$('ocasion', () => ocasionPorSlug(this.params.slug));
         exponerDerivados(this, 'ocasion');
+        store.limpiarFiltros();
+        this.watch('params', () => store.limpiarFiltros());
     }
 
     /** Metadata para el SSR/prerender (título, descripción y vista previa al compartir). */
@@ -32,7 +36,7 @@ export class OcasionPage extends View {
                 @if (ocasion) {
                     <nav aria-label="Ruta">
                         <ol class="breadcrumb">
-                            <li class="breadcrumb-item"><a href="/" data-link>Inicio</a></li>
+                            <li class="breadcrumb-item"><a href="/" data-link @on-click="store.limpiarFiltros()">Inicio</a></li>
                             <li class="breadcrumb-item" aria-current="page">{{ ocasion.nombre }}</li>
                         </ol>
                     </nav>

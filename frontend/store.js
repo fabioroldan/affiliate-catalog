@@ -86,7 +86,7 @@ export const store = createStore({
             const favs = Boolean(this.soloFavoritos);
             const listaFavs = this.favoritos ?? [];
             return this.productos.filter((p) =>
-                (!ocasion || p.ocasiones.includes(ocasion))
+                (favs || !ocasion || p.ocasiones.includes(ocasion))
                 && (!presupuesto || p.presupuesto === presupuesto)
                 && (!nac || Boolean(p.industriaNacional))
                 && (!favs || listaFavs.includes(p.slug))
@@ -107,17 +107,24 @@ export const store = createStore({
                 .slice(0, cantidad);
         },
 
-        /** Elige un presupuesto; elegir el activo lo apaga. */
+        /** Elige un presupuesto; elegir el activo lo apaga y limpia otros chips excluyentes. */
         elegirPresupuesto(slug) {
-            this.presupuesto = this.presupuesto === slug ? '' : slug;
+            const activar = this.presupuesto !== slug;
+            this.soloIndustriaNacional = false;
+            this.soloFavoritos = false;
+            this.presupuesto = activar ? slug : '';
         },
 
         alternarIndustriaNacional() {
-            this.soloIndustriaNacional = !this.soloIndustriaNacional;
+            const activar = !this.soloIndustriaNacional;
+            this.limpiarFiltros();
+            this.soloIndustriaNacional = activar;
         },
 
         alternarSoloFavoritos() {
-            this.soloFavoritos = !this.soloFavoritos;
+            const activar = !this.soloFavoritos;
+            this.limpiarFiltros();
+            this.soloFavoritos = activar;
         },
 
         esFavorito(slug) {

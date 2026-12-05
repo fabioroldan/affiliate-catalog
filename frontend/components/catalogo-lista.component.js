@@ -151,7 +151,11 @@ export class CatalogoLista extends View {
                         <producto-card @producto="item"></producto-card>
                     } @empty {
                         <div class="catalogo-vacio grid gap_3 p_5 rounded_3">
-                            <p>Don Noel buscó y buscó… y no encontró nada con esos filtros. 🤔</p>
+                            @if (store.soloFavoritos && cantidadFavoritos === 0) {
+                                <p>Todavía no guardaste regalos en favoritos. Tocá el ♡ en cualquier producto para armar tu lista.</p>
+                            } @else {
+                                <p>Don Noel buscó y buscó… y no encontró nada con esos filtros. 🤔</p>
+                            }
                             @if (hayFiltros) {
                                 <button class="btn btn-outline" type="button" @on-click="limpiar()">Ver todo</button>
                             }

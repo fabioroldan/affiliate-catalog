@@ -180,5 +180,39 @@ assert(tarjetas() === visibles(nacionales), `filtrar Industria nacional deja ${v
 await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Ver todos')));
 assert(tarjetas() === visibles() && !store.soloIndustriaNacional, 'Ver todos limpia Industria nacional y restaura todo');
 
+console.log('\n▶ Cambio limpio entre filtros y ocasiones');
+const ajenoReyes = CATALOGO.find((p) => !p.ocasiones.includes('reyes')) ?? CATALOGO[0];
+store.alternarFavorito(ajenoReyes.slug);
+await tick();
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('15.000')));
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Favoritos')));
+assert(store.presupuesto === '' && store.soloFavoritos && tarjetas() === 1, 'Favoritos limpia presupuesto y muestra todos los guardados');
+
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Industria nacional')));
+assert(!store.soloFavoritos && store.soloIndustriaNacional && tarjetas() === visibles(nacionales), 'Industria nacional limpia Favoritos');
+
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('15.000')));
+assert(!store.soloIndustriaNacional && store.presupuesto === 'hasta-15000' && tarjetas() === visibles(baratos), 'Presupuesto limpia Industria nacional');
+
+await click($('#page-outlet a[href="/ocasion/reyes"]'));
+assert(window.location.pathname === '/ocasion/reyes' && store.presupuesto === '' && tarjetas() === visibles(deReyes), 'entrar a una ocasión resetea filtros previos');
+
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Favoritos')));
+assert(tarjetas() === 1, 'Favoritos desde una ocasión muestra todos los guardados');
+
+await click($('#page-outlet .breadcrumb a[href="/"]'));
+assert(window.location.pathname === '/' && !store.soloFavoritos && tarjetas() === visibles(), 'volver a Inicio desde una ocasión limpia los filtros');
+
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Favoritos')));
+await escribir('pileta');
+assert(!store.soloFavoritos && tarjetas() === visibles(coinciden('pileta')), 'una búsqueda nueva limpia Favoritos y busca en todo el catálogo');
+
+await click($('.tienda-header .tienda-marca'));
+assert(store.busqueda === '' && tarjetas() === visibles(), 'tocar el logo limpia filtros y vuelve a mostrar todo');
+
+store.limpiarFavoritos();
+store.limpiarFiltros();
+await tick();
+
 console.log(`\n${failed === 0 ? '✅' : '❌'} ${passed} ok · ${failed} fallas\n`);
 process.exit(failed === 0 ? 0 : 1);

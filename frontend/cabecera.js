@@ -3,6 +3,7 @@
  */
 
 import { mountView } from 'omni-engine/framework/compiler/mounting.js';
+import { store } from './store.js';
 import { BuscadorRegalos } from './components/buscador.component.js';
 import { TemaToggle } from './components/tema-toggle.component.js';
 
@@ -17,6 +18,9 @@ export function montarCabecera(
     raiz = document.getElementById('buscador-raiz'),
     raizEsquema = document.getElementById('esquema-raiz'),
 ) {
+    if (typeof document !== 'undefined') {
+        document.querySelector('.tienda-marca')?.addEventListener('click', () => store.limpiarFiltros());
+    }
     if (raizEsquema) {
         raizEsquema.innerHTML = '';
         mountView(new TemaToggle(), raizEsquema);

@@ -20,6 +20,12 @@ export class BuscadorRegalos extends View {
         this.$('busqueda', store.busqueda);
 
         this.watch('busqueda', () => {
+            const teniaBusqueda = Boolean(store.busqueda);
+            if (this.busqueda && !teniaBusqueda) {
+                store.presupuesto = '';
+                store.soloIndustriaNacional = false;
+                store.soloFavoritos = false;
+            }
             if (store.busqueda !== this.busqueda) store.busqueda = this.busqueda;
             if (this.busqueda) this.#llevarAlCatalogo();
             programarLogBusqueda(this.busqueda, store.filtrar('').length, '');
