@@ -1,5 +1,6 @@
 import { createStore } from 'omni-engine/core/reactivity/Store.js';
 import { CATALOGO } from './data/catalogo.js';
+import { enviarLogFavorito } from './lib/busquedas.js';
 
 const STORAGE_FAVS = 'don-noel-favoritos';
 const STORAGE_SCHEME = 'don-noel-scheme';
@@ -126,11 +127,14 @@ export const store = createStore({
         alternarFavorito(slug) {
             if (!slug) return;
             const actual = this.favoritos ?? [];
-            const siguiente = actual.includes(slug)
+            const yaEstaba = actual.includes(slug);
+            const siguiente = yaEstaba
                 ? actual.filter((s) => s !== slug)
                 : [...actual, slug];
             this.favoritos = siguiente;
             guardarFavoritos(siguiente);
+            const prod = this.producto(slug);
+            enviarLogFavorito(slug, prod?.titulo ?? slug, yaEstaba ? 'quitar' : 'agregar');
         },
 
         limpiarFavoritos() {

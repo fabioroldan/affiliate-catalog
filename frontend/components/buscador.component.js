@@ -1,5 +1,6 @@
 import { View } from 'omni-engine/framework/view/View.js';
 import { store } from '../store.js';
+import { enviarLogBusqueda, programarLogBusqueda } from '../lib/busquedas.js';
 
 /**
  * Buscador de la cabecera (fuera del outlet del Router: se monta una sola vez y no pierde el foco al navegar).
@@ -21,6 +22,7 @@ export class BuscadorRegalos extends View {
         this.watch('busqueda', () => {
             if (store.busqueda !== this.busqueda) store.busqueda = this.busqueda;
             if (this.busqueda) this.#llevarAlCatalogo();
+            programarLogBusqueda(this.busqueda, store.filtrar('').length, '');
         });
         store.watch('busqueda', () => {
             if (this.busqueda !== store.busqueda) this.busqueda = store.busqueda;
@@ -29,6 +31,7 @@ export class BuscadorRegalos extends View {
 
     /** Enter: muestra los resultados (en el celular, además, baja el teclado). */
     buscar() {
+        enviarLogBusqueda(this.busqueda, store.filtrar('').length, '');
         this.#llevarAlCatalogo();
         if (typeof document === 'undefined') return;
         document.querySelector('#page-outlet .catalogo')?.scrollIntoView?.({ block: 'start' });

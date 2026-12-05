@@ -249,6 +249,18 @@ html {
   border: var(--border-width) solid var(--color-border);
 }
 
+.catalogo-contador {
+  opacity: 0.8;
+}
+
+.catalogo-mas {
+  text-align: center;
+}
+
+.catalogo-centinela {
+  block-size: 1px;
+}
+
 .producto-media {
   display: grid;
   place-items: center;

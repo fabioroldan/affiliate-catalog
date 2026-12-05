@@ -40,11 +40,13 @@ const escribir = async (texto) => {
 const { CATALOGO } = await import('../data/catalogo.js');
 const { Router } = await import('omni-engine/framework/view/Router.js');
 const { routesTree } = await import('../routes.js');
-const { router: _r } = {};
 const { normalizar, store } = await import('../store.js');
+const { LOTE } = await import('../components/catalogo-lista.component.js');
+
+const visibles = (total = CATALOGO.length) => Math.min(LOTE, total);
 
 console.log('\n▶ Arranque sobre el HTML prerenderizado');
-assert(tarjetas() === CATALOGO.length, `el prerender ya trae ${CATALOGO.length} tarjetas antes del JS (hay ${tarjetas()})`);
+assert(tarjetas() === visibles(), `el prerender ya trae el primer lote (${tarjetas()} de ${CATALOGO.length})`);
 const router = new Router('page-outlet');
 router.use(routesTree);
 router.start();
@@ -52,8 +54,18 @@ const { montarCabecera } = await import('../cabecera.js');
 montarCabecera(router);
 await tick();
 assert($$('#page-outlet .pagina').length === 1, 'el Router reemplaza el prerender (no lo duplica)');
-assert(tarjetas() === CATALOGO.length, `catálogo completo montado por el cliente (${tarjetas()})`);
+assert(tarjetas() === visibles(), `primer lote montado por el cliente (${tarjetas()})`);
 assert($$('.tienda-header input[type="search"]').length === 1, 'el buscador de la cabecera se monta una sola vez');
+
+console.log('\n▶ Scroll infinito y contador');
+assert(Boolean($('#page-outlet .catalogo-contador')?.textContent.includes(String(CATALOGO.length))), 'el contador muestra el total de regalos');
+if (CATALOGO.length > LOTE) {
+    assert(Boolean($('#page-outlet .catalogo-ver-mas')), 'muestra el botón/aviso de restantes');
+    await click($('#page-outlet .catalogo-ver-mas'));
+    assert(tarjetas() === Math.min(LOTE * 2, CATALOGO.length), `al cargar más pasa a ${tarjetas()} tarjetas`);
+    await click($$('#page-outlet .chip').find((c) => c.textContent.includes('Ver todos')));
+    assert(tarjetas() === visibles(), 'tocar "Ver todos" vuelve al lote inicial');
+}
 
 console.log('\n▶ Carrusel');
 const { BANNERS } = await import('../data/banners.js');
@@ -85,32 +97,32 @@ assert(document.activeElement === detalle.querySelector('summary'), 'y devuelve 
 console.log('\n▶ Buscador');
 const coinciden = (q) => CATALOGO.filter((p) => normalizar(`${p.titulo} ${p.descripcion}`).includes(normalizar(q))).length;
 await escribir('auto');
-assert(tarjetas() === coinciden('auto'), `"auto" deja ${coinciden('auto')} tarjeta(s) (hay ${tarjetas()})`);
+assert(tarjetas() === visibles(coinciden('auto')), `"auto" deja ${visibles(coinciden('auto'))} tarjeta(s) (hay ${tarjetas()})`);
 assert($('#page-outlet .hero-carrusel') === null, 'buscando, el carrusel se oculta para mostrar los resultados');
 assert(Boolean($('#page-outlet .catalogo-resultados')?.textContent.includes('auto')), 'dice "Resultados para …"');
 assert(store.busqueda === 'auto', 'la búsqueda se copia al store');
 await escribir('CAMION inexistente');
 assert($('#page-outlet .catalogo-vacio') !== null, 'sin resultados aparece el mensaje vacío');
 await escribir('pileta');
-assert(tarjetas() === coinciden('pileta'), `"pileta" (sin tildes/mayúsculas) deja ${coinciden('pileta')} (hay ${tarjetas()})`);
+assert(tarjetas() === visibles(coinciden('pileta')), `"pileta" (sin tildes/mayúsculas) deja ${visibles(coinciden('pileta'))} (hay ${tarjetas()})`);
 await escribir('');
-assert(tarjetas() === CATALOGO.length, 'borrar la búsqueda vuelve a todo');
+assert(tarjetas() === visibles(), 'borrar la búsqueda vuelve al catálogo');
 assert($('#page-outlet .hero-carrusel') !== null, 'y vuelve el carrusel');
 
 console.log('\n▶ Presupuesto');
 const chip15 = $$('#page-outlet .chip').find((chip) => chip.textContent.includes('15.000'));
 await click(chip15);
 const baratos = CATALOGO.filter((p) => p.presupuesto === 'hasta-15000').length;
-assert(tarjetas() === baratos, `"Hasta $15.000" deja ${baratos} (hay ${tarjetas()})`);
+assert(tarjetas() === visibles(baratos), `"Hasta $15.000" deja ${visibles(baratos)} (hay ${tarjetas()})`);
 assert(chip15.classList.contains('chip-activo'), 'el chip elegido queda activo');
-await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('15.000')));
-assert(tarjetas() === CATALOGO.length, 'tocar el chip activo lo apaga');
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Ver todos')));
+assert(tarjetas() === visibles() && store.presupuesto === '', 'tocar "Ver todos" apaga los filtros');
 
 console.log('\n▶ Ocasión');
 await click($('#page-outlet a[href="/ocasion/reyes"]'));
 const deReyes = CATALOGO.filter((p) => p.ocasiones.includes('reyes')).length;
 assert(window.location.pathname === '/ocasion/reyes', 'la URL cambia a /ocasion/reyes');
-assert(tarjetas() === deReyes, `muestra los ${deReyes} de Reyes (hay ${tarjetas()})`);
+assert(tarjetas() === visibles(deReyes), `muestra lote de Reyes (${tarjetas()} de ${visibles(deReyes)})`);
 assert(document.title.includes('Reyes'), `título dinámico: "${document.title}"`);
 
 console.log('\n▶ Ficha');
@@ -126,7 +138,7 @@ await escribir('vaso');
 await click($('#page-outlet a.producto-media[href="/p/vaso-termico-cervecero"]'));
 await click($('#page-outlet a[href="/"]'));
 assert($('.tienda-header input[type="search"]').value === 'vaso', 'el buscador conserva "vaso" al volver');
-assert(tarjetas() === coinciden('vaso'), `y sigue filtrado (hay ${tarjetas()})`);
+assert(tarjetas() === visibles(coinciden('vaso')), `y sigue filtrado (hay ${tarjetas()})`);
 
 console.log('\n▶ Buscar desde una ficha');
 await click($('#page-outlet a.producto-media[href="/p/vaso-termico-cervecero"]'));
@@ -134,10 +146,10 @@ const campo = $('.tienda-header input[type="search"]');
 campo.focus();
 await escribir('pileta');
 assert(window.location.pathname === '/', 'escribir en una ficha lleva a la portada');
-assert(tarjetas() === coinciden('pileta'), `con los resultados (hay ${tarjetas()})`);
+assert(tarjetas() === visibles(coinciden('pileta')), `con los resultados (hay ${tarjetas()})`);
 assert(document.activeElement === campo, 'sin sacarle el foco al buscador');
 await click($('#page-outlet .catalogo-resultados button'));
-assert(campo.value === '' && tarjetas() === CATALOGO.length, '"Borrar búsqueda" vacía el campo de la cabecera y vuelve a todo');
+assert(campo.value === '' && tarjetas() === visibles(), '"Borrar búsqueda" vacía el campo de la cabecera y vuelve a todo');
 
 console.log('\n▶ Enlaces de afiliado');
 const externos = $$('#page-outlet a[target="_blank"]');
@@ -159,14 +171,14 @@ await click(chipFavs);
 assert(tarjetas() === 1, 'filtrar por Favoritos deja 1 tarjeta');
 assert($('#page-outlet .favoritos-resumen') !== null, 'muestra el resumen con total aproximado');
 await click($('#page-outlet .favoritos-resumen button:last-child'));
-assert(store.favoritos.length === 0 && tarjetas() === CATALOGO.length, 'vaciar favoritos vuelve a mostrar todo');
+assert(store.favoritos.length === 0 && tarjetas() === visibles(), 'vaciar favoritos vuelve a mostrar todo');
 
 const chipNac = $$('#page-outlet .chip').find((chip) => chip.textContent.includes('Industria nacional'));
 await click(chipNac);
 const nacionales = CATALOGO.filter((p) => p.industriaNacional).length;
-assert(tarjetas() === nacionales, `filtrar Industria nacional deja ${nacionales} (hay ${tarjetas()})`);
-await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Industria nacional')));
-assert(tarjetas() === CATALOGO.length, 'apagar Industria nacional restaura todo');
+assert(tarjetas() === visibles(nacionales), `filtrar Industria nacional deja ${visibles(nacionales)} (hay ${tarjetas()})`);
+await click($$('#page-outlet .chip').find((chip) => chip.textContent.includes('Ver todos')));
+assert(tarjetas() === visibles() && !store.soloIndustriaNacional, 'Ver todos limpia Industria nacional y restaura todo');
 
 console.log(`\n${failed === 0 ? '✅' : '❌'} ${passed} ok · ${failed} fallas\n`);
 process.exit(failed === 0 ? 0 : 1);

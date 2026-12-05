@@ -62,10 +62,26 @@ export const adminStore = createStore({
         resumen: { total: 0, porEstado: {}, avisos: [] },
 
         esquema: esquemaInicial,
-        tab: 'productos',      // 'productos' | 'banners' | 'ocasiones'
+        tab: 'productos',      // 'productos' | 'banners' | 'ocasiones' | 'busquedas'
         busqueda: '',
         filtroEstado: '',
         filtroOcasion: '',
+
+        busquedas: {
+            total: 0,
+            unicos: 0,
+            sinResultadosTotal: 0,
+            topTerminos: [],
+            sinResultados: [],
+            recientes: [],
+        },
+        favoritosResumen: {
+            totalAgregados: 0,
+            totalQuitados: 0,
+            productosUnicos: 0,
+            topFavoritos: [],
+            recientes: [],
+        },
 
         mlConfigurado: false,
         mlAbierto: false,
@@ -92,7 +108,7 @@ export const adminStore = createStore({
                 this.presupuestos = data.presupuestos ?? [];
                 this.actualizado = data.actualizado ?? '';
                 this.resumen = data.resumen ?? { total: this.productos.length, porEstado: {}, avisos: [] };
-                await this.consultarEstadoMl();
+                await Promise.all([this.consultarEstadoMl(), this.cargarBusquedas()]);
             } catch (err) {
                 this.mostrarAviso('danger', err.message);
             } finally {
@@ -102,6 +118,20 @@ export const adminStore = createStore({
 
         seleccionarTab(tab) {
             this.tab = tab;
+            if (tab === 'busquedas') this.cargarBusquedas();
+        },
+
+        async cargarBusquedas() {
+            try {
+                const [busq, favs] = await Promise.all([
+                    apiFetch('/api/busquedas'),
+                    apiFetch('/api/favoritos'),
+                ]);
+                this.busquedas = busq;
+                this.favoritosResumen = favs;
+            } catch {
+                // sin errores bloqueantes si no hay búsquedas aún
+            }
         },
 
         alternarEsquema() {

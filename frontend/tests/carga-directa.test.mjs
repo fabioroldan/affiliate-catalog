@@ -13,6 +13,7 @@ import { JSDOM } from 'jsdom';
 
 const { CATALOGO } = await import('../data/catalogo.js');
 const { OCASIONES } = await import('../data/ocasiones.js');
+const { LOTE } = await import('../components/catalogo-lista.component.js');
 
 /* Argumento: `producto` (el primero del catálogo), `ocasion` (la primera con productos) o una ruta (`p/<slug>`). */
 const argumento = process.argv[2] ?? 'producto';
@@ -59,7 +60,8 @@ if (ruta.startsWith('/p/')) {
     assert(document.title.startsWith(producto.titulo), `título de la pestaña: ${JSON.stringify(document.title)}`);
 } else if (ruta.startsWith('/ocasion/')) {
     const ocasion = OCASIONES.find((o) => o.slug === ruta.split('/')[2]);
-    const esperadas = CATALOGO.filter((p) => p.ocasiones.includes(ocasion.slug)).length;
+    const totalOcasion = CATALOGO.filter((p) => p.ocasiones.includes(ocasion.slug)).length;
+    const esperadas = Math.min(LOTE, totalOcasion);
     assert(Boolean(h1?.includes(ocasion.nombre)), `título montado: ${JSON.stringify(h1)}`);
     assert(tarjetas === esperadas, `sólo los de ${ocasion.nombre}: ${tarjetas} de ${esperadas}`);
     assert(document.title.includes(ocasion.nombre), `título de la pestaña: ${JSON.stringify(document.title)}`);

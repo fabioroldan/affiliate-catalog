@@ -16,6 +16,7 @@ import {
     validarProducto,
 } from './repositorio.mjs';
 import { buscarCandidatosMl, estadoCredencialesMl } from './mercadolibre.mjs';
+import { BUSQUEDAS_DB, registrarBusqueda, resumenBusquedas, registrarFavorito, resumenFavoritos } from './busquedas-db.mjs';
 
 const execAsync = promisify(exec);
 
@@ -32,11 +33,18 @@ const MIME = {
     '.json': 'application/json; charset=utf-8',
 };
 
-function enviarJson(res, status, data) {
+const CORS_HEADERS = {
+    'Access-Control-Allow-Origin': '*',
+    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type',
+};
+
+function enviarJson(res, status, data, extraHeaders = {}) {
     const body = JSON.stringify(data, null, 2);
     res.writeHead(status, {
         'Content-Type': 'application/json; charset=utf-8',
         'Cache-Control': 'no-store',
+        ...extraHeaders,
     });
     res.end(body);
 }
@@ -85,6 +93,7 @@ export function crearManejadorApi(opciones = {}) {
     const dataFile = opciones.dataFile ?? DATA_FILE;
     const frontendJson = opciones.frontendJson ?? FRONTEND_JSON;
     const imgDir = opciones.imgDir ?? FRONTEND_IMG_DIR;
+    const busquedasDb = opciones.busquedasDb ?? BUSQUEDAS_DB;
 
     return async function manejarApi(req, res, next) {
         const url = new URL(req.url ?? '/', 'http://localhost');
@@ -109,6 +118,40 @@ export function crearManejadorApi(opciones = {}) {
         }
 
         try {
+            // /api/busquedas (CORS abierto para la tienda pública)
+            if (pathname === '/api/busquedas') {
+                if (method === 'OPTIONS') {
+                    res.writeHead(204, CORS_HEADERS);
+                    res.end();
+                    return;
+                }
+                if (method === 'GET') {
+                    return enviarJson(res, 200, resumenBusquedas(busquedasDb), CORS_HEADERS);
+                }
+                if (method === 'POST') {
+                    const body = await leerJsonBody(req, 16 * 1024);
+                    const resDb = registrarBusqueda(body, busquedasDb);
+                    return enviarJson(res, resDb.ok ? 201 : 200, resDb, CORS_HEADERS);
+                }
+            }
+
+            // /api/favoritos (CORS abierto para la tienda pública)
+            if (pathname === '/api/favoritos') {
+                if (method === 'OPTIONS') {
+                    res.writeHead(204, CORS_HEADERS);
+                    res.end();
+                    return;
+                }
+                if (method === 'GET') {
+                    return enviarJson(res, 200, resumenFavoritos(busquedasDb), CORS_HEADERS);
+                }
+                if (method === 'POST') {
+                    const body = await leerJsonBody(req, 16 * 1024);
+                    const resDb = registrarFavorito(body, busquedasDb);
+                    return enviarJson(res, resDb.ok ? 201 : 400, resDb, CORS_HEADERS);
+                }
+            }
+
             // GET /api/tienda
             if (method === 'GET' && pathname === '/api/tienda') {
                 const datos = await cargarTienda(dataFile);

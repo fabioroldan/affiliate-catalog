@@ -4,11 +4,13 @@ import { adminStore } from './store.js';
 import { ProductoForm } from './components/producto-form.component.js';
 import { ProductosPanel } from './components/productos-panel.component.js';
 import { ProximamentePanel } from './components/proximamente-panel.component.js';
+import { BusquedasPanel } from './components/busquedas-panel.component.js';
 import { exponerDerivados } from './lib/derivados.js';
 
 Compiler.register('producto-form', ProductoForm);
 Compiler.register('productos-panel', ProductosPanel);
 Compiler.register('proximamente-panel', ProximamentePanel);
+Compiler.register('busquedas-panel', BusquedasPanel);
 
 export class AdminApp extends View {
     constructor() {
@@ -55,6 +57,12 @@ export class AdminApp extends View {
                                 @on-click="adminStore.seleccionarTab('ocasiones')">
                             Ocasiones ({{ adminStore.ocasiones.length }})
                         </button>
+                        <button type="button" class="admin-tab py_2 px_4 rounded_full"
+                                @class.bg-accent="adminStore.tab === 'busquedas'"
+                                @class.bg-default="adminStore.tab !== 'busquedas'"
+                                @on-click="adminStore.seleccionarTab('busquedas')">
+                            Búsquedas y Favs
+                        </button>
                     </nav>
 
                     <div class="admin-actions">
@@ -88,7 +96,11 @@ export class AdminApp extends View {
                 @if (adminStore.tab === 'productos') {
                     <productos-panel></productos-panel>
                 } @else {
-                    <proximamente-panel @tipo="adminStore.tab"></proximamente-panel>
+                    @if (adminStore.tab === 'busquedas') {
+                        <busquedas-panel></busquedas-panel>
+                    } @else {
+                        <proximamente-panel @tipo="adminStore.tab"></proximamente-panel>
+                    }
                 }
             </div>
         `;
