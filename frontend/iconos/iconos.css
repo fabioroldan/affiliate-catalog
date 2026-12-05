@@ -28,8 +28,14 @@
 
   .icon-search        { --icon: url("./svg/search.svg"); }
   .icon-zap           { --icon: url("./svg/zap.svg"); }
+  .icon-zap-filled    { --icon: url("./svg/zap-filled.svg"); }
   .icon-star          { --icon: url("./svg/star.svg"); }
   .icon-star-filled   { --icon: url("./svg/star-filled.svg"); }
+  .icon-heart         { --icon: url("./svg/heart.svg"); }
+  .icon-heart-filled  { --icon: url("./svg/heart-filled.svg"); }
+  .icon-sun           { --icon: url("./svg/sun.svg"); }
+  .icon-moon          { --icon: url("./svg/moon.svg"); }
+  .icon-flag          { --icon: url("./svg/flag.svg"); }
   .icon-credit-card   { --icon: url("./svg/credit-card.svg"); }
   .icon-truck         { --icon: url("./svg/truck.svg"); }
   .icon-shopping-bag  { --icon: url("./svg/shopping-bag.svg"); }

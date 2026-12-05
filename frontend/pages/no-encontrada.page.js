@@ -10,7 +10,7 @@ export class NoEncontradaPage extends View {
         return `
             <div class="pagina flex flex-col gap_5">
                 <section class="hero hero-chico">
-                    <h1>Jo jo jo… esta página no existe 🎅</h1>
+                    <h1>Jo jo jo… esta página no existe</h1>
                     <p class="hero-bajada"><a href="/" data-link>Volver a los regalos</a></p>
                 </section>
             </div>

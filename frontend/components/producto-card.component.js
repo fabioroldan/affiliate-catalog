@@ -66,16 +66,16 @@ export class ProductoCard extends View {
                             @aria-label="favLabel"
                             @on-click="alternarFav()">
                         @if (esFav) {
-                            <span aria-hidden="true">❤️</span>
+                            <span class="icon icon-heart-filled" aria-hidden="true"></span>
                         } @else {
-                            <span aria-hidden="true">🤍</span>
+                            <span class="icon icon-heart" aria-hidden="true"></span>
                         }
                     </button>
                 </div>
 
                 <p class="producto-meta flex items-center justify-between gap_2 px_2">
                     @if (producto.full) {
-                        <span class="badge bg-success text-on-dark"><span class="icon icon-zap" aria-hidden="true"></span> FULL Llega rápido</span>
+                        <span class="producto-full"><span class="icon icon-zap-filled" aria-hidden="true"></span> FULL</span>
                     } @else {
                         @if (producto.destacado) {
                             <span class="badge bg-accent_-2"><span class="icon icon-star" aria-hidden="true"></span> Más elegido</span>
@@ -108,10 +108,10 @@ export class ProductoCard extends View {
                         <div class="producto-detalle-scroll grid gap_3">
                         <p class="producto-detalle-titulo font-size_1"><a href="/p/{{ producto.slug }}" data-link>{{ producto.titulo }}</a></p>
                         <p class="producto-desc">{{ producto.descripcion }}</p>
-                        <p class="producto-badges flex flex-wrap gap_1">
-                            @if (producto.full) { <span class="badge bg-success text-on-dark"><span class="icon icon-zap" aria-hidden="true"></span> FULL</span> }
+                        <p class="producto-badges flex flex-wrap items-center gap_2">
+                            @if (producto.full) { <span class="producto-full"><span class="icon icon-zap-filled" aria-hidden="true"></span> FULL</span> }
                             @if (producto.envioGratis) { <span class="badge bg-default"><span class="icon icon-truck" aria-hidden="true"></span> Envío gratis</span> }
-                            @if (producto.industriaNacional) { <span class="badge bg-info">🇦🇷 Industria nacional</span> }
+                            @if (producto.industriaNacional) { <span class="badge bg-info"><span class="icon icon-flag" aria-hidden="true"></span> Industria nacional</span> }
                             @if (producto.cuotas) { <span class="badge bg-info"><span class="icon icon-credit-card" aria-hidden="true"></span> {{ producto.cuotas }}</span> }
                         </p>
                         <a class="producto-detalle-ficha font-size_-1" href="/p/{{ producto.slug }}" data-link @on-click="prepararTransicion()">Ver la ficha completa <span class="icon icon-chevron-right" aria-hidden="true"></span></a>

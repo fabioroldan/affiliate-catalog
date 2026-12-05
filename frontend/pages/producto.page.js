@@ -61,10 +61,10 @@ export class ProductoPage extends View {
                         </div>
                         <div class="ficha-cuerpo flex flex-col gap_3">
                             <h1 class="ficha-titulo">{{ producto.titulo }}</h1>
-                            <p class="producto-badges flex flex-wrap gap_1">
-                                @if (producto.full) { <span class="badge bg-success text-on-dark"><span class="icon icon-zap" aria-hidden="true"></span> FULL Llega rápido</span> }
+                            <p class="producto-badges flex flex-wrap items-center gap_2">
+                                @if (producto.full) { <span class="producto-full"><span class="icon icon-zap-filled" aria-hidden="true"></span> FULL</span> }
                                 @if (producto.envioGratis) { <span class="badge bg-default"><span class="icon icon-truck" aria-hidden="true"></span> Envío gratis</span> }
-                                @if (producto.industriaNacional) { <span class="badge bg-info">🇦🇷 Industria nacional</span> }
+                                @if (producto.industriaNacional) { <span class="badge bg-info"><span class="icon icon-flag" aria-hidden="true"></span> Industria nacional</span> }
                                 @if (producto.cuotas) { <span class="badge bg-info"><span class="icon icon-credit-card" aria-hidden="true"></span> {{ producto.cuotas }}</span> }
                                 @if (producto.rating) { <span class="badge bg-default"><span class="icon icon-star-filled text-accent" aria-hidden="true"></span> {{ producto.rating }}<span class="sr-only"> de 5</span></span> }
                             </p>
@@ -83,13 +83,16 @@ export class ProductoPage extends View {
                                         @class.bg-accent="esFav"
                                         @aria-pressed="esFav"
                                         @on-click="alternarFav()">
-                                    @if (esFav) { ❤️ En favoritos } @else { 🤍 Guardar en favoritos }
+                                    @if (esFav) { <span class="icon icon-heart-filled" aria-hidden="true"></span> En favoritos } @else { <span class="icon icon-heart" aria-hidden="true"></span> Guardar en favoritos }
                                 </button>
                             </div>
                             <p class="ficha-nota">El precio y el stock los define el vendedor y pueden cambiar.</p>
                             <p class="chips flex flex-wrap gap_2">
                                 @for (ocasion in ocasionesDelProducto) {
-                                    <a class="chip bg-default py_1 px_3 rounded_full font-size_-1" href="/ocasion/{{ ocasion.slug }}" data-link>{{ ocasion.emoji }} {{ ocasion.nombre }}</a>
+                                    <a class="chip bg-default py_1 px_3 rounded_full font-size_-1" href="/ocasion/{{ ocasion.slug }}" data-link>
+                                        @if (ocasion.imagen) { <img class="chip-icono" @src="ocasion.imagen" alt="" width="20" height="20" loading="lazy" decoding="async" /> }
+                                        {{ ocasion.nombre }}
+                                    </a>
                                 }
                             </p>
                         </div>

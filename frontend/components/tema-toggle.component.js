@@ -19,9 +19,9 @@ export class TemaToggle extends View {
             <button class="btn btn-ghost btn-sm tema-toggle" type="button"
                     @aria-label="etiqueta" @on-click="store.alternarEsquema()">
                 @if (esOscuro) {
-                    <span aria-hidden="true">☀️</span> <span>Claro</span>
+                    <span class="icon icon-sun" aria-hidden="true"></span> <span>Claro</span>
                 } @else {
-                    <span aria-hidden="true">🌙</span> <span>Oscuro</span>
+                    <span class="icon icon-moon" aria-hidden="true"></span> <span>Oscuro</span>
                 }
             </button>
         `;

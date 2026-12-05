@@ -24,7 +24,7 @@ export class OcasionPage extends View {
         const ocasion = this.$ocasion;
         if (!ocasion) return { title: 'No encontrada — Don Noel', robots: 'noindex' };
         return {
-            title: `${ocasion.emoji} ${ocasion.nombre}: regalos elegidos por Don Noel`,
+            title: `${ocasion.nombre}: regalos elegidos por Don Noel`,
             description: `${ocasion.bajada} Regalos para ${ocasion.nombre.toLowerCase()} en Mercado Libre, elegidos uno por uno.`,
         };
     }
@@ -41,7 +41,12 @@ export class OcasionPage extends View {
                         </ol>
                     </nav>
                     <section class="hero hero-chico">
-                        <h1><span aria-hidden="true">{{ ocasion.emoji }}</span> {{ ocasion.nombre }}</h1>
+                        <h1>
+                            @if (ocasion.imagen) {
+                                <img class="hero-ocasion-imagen" @src="ocasion.imagen" alt="" width="44" height="44" decoding="async" />
+                            }
+                            <span>{{ ocasion.nombre }}</span>
+                        </h1>
                         <p class="hero-bajada">{{ ocasion.bajada }}</p>
                     </section>
                     <catalogo-lista @ocasion="ocasion.slug"></catalogo-lista>

@@ -121,12 +121,16 @@ export class CatalogoLista extends View {
                                 @class.chip-activo="store.soloIndustriaNacional"
                                 @class.bg-accent="store.soloIndustriaNacional"
                                 @class.bg-default="!store.soloIndustriaNacional"
-                                @on-click="store.alternarIndustriaNacional()">🇦🇷 Industria nacional</button>
+                                @on-click="store.alternarIndustriaNacional()">
+                            <span class="icon icon-flag" aria-hidden="true"></span> Industria nacional
+                        </button>
                         <button class="chip py_1 px_3 rounded_full font-size_-1" type="button"
                                 @class.chip-activo="store.soloFavoritos"
                                 @class.bg-accent="store.soloFavoritos"
                                 @class.bg-default="!store.soloFavoritos"
-                                @on-click="store.alternarSoloFavoritos()">❤️ Favoritos ({{ cantidadFavoritos }})</button>
+                                @on-click="store.alternarSoloFavoritos()">
+                            @if (store.soloFavoritos) { <span class="icon icon-heart-filled" aria-hidden="true"></span> } @else { <span class="icon icon-heart" aria-hidden="true"></span> } Favoritos ({{ cantidadFavoritos }})
+                        </button>
                     </div>
                     @if (store.soloFavoritos && cantidadFavoritos > 0) {
                         <div class="favoritos-resumen card p_3 flex flex-wrap items-center justify-between gap_3">
@@ -152,9 +156,9 @@ export class CatalogoLista extends View {
                     } @empty {
                         <div class="catalogo-vacio grid gap_3 p_5 rounded_3">
                             @if (store.soloFavoritos && cantidadFavoritos === 0) {
-                                <p>Todavía no guardaste regalos en favoritos. Tocá el ♡ en cualquier producto para armar tu lista.</p>
+                                <p>Todavía no guardaste regalos en favoritos. Tocá el ícono <span class="icon icon-heart" aria-hidden="true"></span> en cualquier producto para armar tu lista.</p>
                             } @else {
-                                <p>Don Noel buscó y buscó… y no encontró nada con esos filtros. 🤔</p>
+                                <p>Don Noel buscó y buscó… y no encontró nada con esos filtros.</p>
                             }
                             @if (hayFiltros) {
                                 <button class="btn btn-outline" type="button" @on-click="limpiar()">Ver todo</button>

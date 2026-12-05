@@ -66,6 +66,9 @@ html {
 }
 
 .tema-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
   white-space: nowrap;
 }
 
@@ -203,9 +206,18 @@ html {
 
 /* ── Filtros ──────────────────────────────────────────────────────── */
 .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
   font-weight: 700;
   text-decoration: none;
   cursor: pointer;
+}
+
+.chip-icono {
+  inline-size: 1.25em;
+  block-size: 1.25em;
+  object-fit: contain;
 }
 
 /* ── Tarjetas de producto: compactas, se despliegan con el acordeón ─ */
@@ -218,31 +230,42 @@ html {
   position: relative;
 }
 
+.icon-heart-filled {
+  color: #e11d48;
+}
+
 .producto-fav {
   position: absolute;
   inset-block-start: var(--space_2);
   inset-inline-end: var(--space_2);
   z-index: 1;
-  inline-size: 2.25rem;
-  block-size: 2.25rem;
   display: grid;
   place-items: center;
-  border-radius: var(--radius_full);
-  border: var(--border-width) solid var(--color-border);
-  background: rgb(255 255 255 / 0.88);
-  box-shadow: var(--shadow_1);
+  padding: var(--space_1);
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: rgb(60 50 45 / 0.55);
+  filter: drop-shadow(0 1px 2px rgb(255 255 255 / 0.85));
   cursor: pointer;
-  font-size: 1rem;
+  font-size: 1.15rem;
   line-height: 1;
-  transition: transform var(--duration-fast) var(--easing), background var(--duration-fast) var(--easing);
+  transition: transform var(--duration-fast) var(--easing), color var(--duration-fast) var(--easing);
 }
 
 .producto-fav:hover {
-  transform: scale(1.06);
+  transform: scale(1.12);
+  color: #e11d48;
+}
+
+.producto-fav:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: var(--radius_1);
 }
 
 .producto-fav-activo {
-  background: color-mix(in oklab, var(--color-accent) 45%, var(--color-default));
+  color: #e11d48;
 }
 
 .favoritos-resumen {
@@ -262,14 +285,17 @@ html {
 }
 
 .producto-media {
+  position: relative;
   display: grid;
   place-items: center;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
-  background: var(--color-background);
+  background: #ffffff;
 }
 
 .producto-media img {
+  position: absolute;
+  inset: 0;
   inline-size: 100%;
   block-size: 100%;
   object-fit: contain;
@@ -280,15 +306,27 @@ html {
   line-height: 1;
 }
 
-/* Etiqueta principal montada sobre el borde inferior de la foto, con el rating a la derecha. */
+/* Etiqueta principal y rating debajo de la foto, sin tapar el producto. */
 .producto-meta {
   position: relative;
   min-block-size: 1.6rem;
-  margin-block-start: calc(-1 * var(--space_5));
+  margin: 0;
 }
 
 .producto-meta .badge {
   box-shadow: var(--shadow_1);
+}
+
+.producto-full {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  color: #00a650;
+  font-size: var(--font-size_-1);
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
 }
 
 .producto-rating {
@@ -443,7 +481,16 @@ html {
 
 /* ── Ocasión y ficha ──────────────────────────────────────────────── */
 .hero-chico h1 {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space_2);
   font-size: clamp(1.4rem, 5vw, 2.2rem);
+}
+
+.hero-ocasion-imagen {
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  object-fit: contain;
 }
 
 .hero-bajada {
@@ -457,14 +504,17 @@ html {
 }
 
 .ficha-media {
+  position: relative;
   display: grid;
   place-items: center;
-  aspect-ratio: 1;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
-  background: var(--color-background);
+  background: #ffffff;
 }
 
 .ficha-media img {
+  position: absolute;
+  inset: 0;
   inline-size: 100%;
   block-size: 100%;
   object-fit: contain;
@@ -497,6 +547,12 @@ html {
   white-space: normal;
 }
 
+.ficha-fav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
 .ficha-nota {
   font-size: var(--font-size_-1);
   opacity: 0.7;
@@ -519,7 +575,7 @@ html {
 }
 
 .esqueleto-tarjeta {
-  block-size: 22rem;
+  block-size: 26rem;
 }
 
 /* ── Pantallas medianas ───────────────────────────────────────────── */
@@ -635,12 +691,8 @@ html {
     0 3px 8px rgb(0 0 0 / 0.35);
 }
 
-:root[data-scheme="dark"] .producto-fav {
-  background: color-mix(in oklab, var(--color-background) 88%, transparent);
-}
-
-:root[data-scheme="dark"] .producto-fav-activo {
-  background: color-mix(in oklab, var(--color-accent) 45%, var(--color-default));
+:root[data-scheme="dark"] .producto-full {
+  color: #2ecc71;
 }
 
 @media (min-width: 64rem) {
