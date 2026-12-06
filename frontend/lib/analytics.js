@@ -1,9 +1,9 @@
 /**
- * Medición liviana con Google Analytics 4 (`VITE_GA_ID=G-XXXXXXXXXX`).
+ * Medición liviana con Google Analytics 4 / Google Tag (`VITE_GA_ID=G-...` o `GTM-...`).
  *
- * - Solo se activa en navegador real fuera de `localhost`/`jsdom` y cuando `VITE_GA_ID` tiene formato `G-...`.
- * - Mide vistas al cambiar de ruta (`page_view`) después de que `lib/titulo.js` actualiza `document.title`,
- *   y clics salientes en enlaces de afiliado (`rel~="sponsored"`) como evento `clic_mercadolibre`.
+ * - Solo se activa en navegador real fuera de `localhost`/`jsdom` y cuando `VITE_GA_ID` tiene formato válido.
+ * - Reutiliza el `<script>` y `window.gtag` ya inyectados en el `<head>` prerenderizado (si existen) sin duplicarlos.
+ * - Mide cambios de ruta (`page_view`) tras `lib/titulo.js` y clics salientes (`clic_mercadolibre`).
  */
 
 import { addViewReadyHook } from 'omni-engine/framework/compiler/mounting.js';
@@ -18,7 +18,7 @@ function puedeMedir() {
     if (typeof navigator !== 'undefined' && /jsdom/i.test(navigator.userAgent ?? '')) return false;
     const host = typeof location !== 'undefined' ? location.hostname : '';
     if (!host || host === 'localhost' || host === '127.0.0.1') return false;
-    return /^G-[A-Z0-9]+$/i.test(GA_ID);
+    return /^(G|GTM)-[A-Z0-9]+$/i.test(GA_ID);
 }
 
 export function eventoAnalytics(nombre, params = {}) {
@@ -46,17 +46,26 @@ export function iniciarAnalytics() {
     if (inicializado || !puedeMedir()) return;
     inicializado = true;
 
+    const esGtm = GA_ID.toUpperCase().startsWith('GTM-');
     window.dataLayer = window.dataLayer || [];
-    window.gtag = function gtag() {
-        window.dataLayer.push(arguments);
-    };
-    window.gtag('js', new Date());
-    window.gtag('config', GA_ID, { send_page_view: false });
+    if (typeof window.gtag !== 'function') {
+        window.gtag = function gtag() {
+            window.dataLayer.push(arguments);
+        };
+        window.gtag('js', new Date());
+        if (!esGtm) {
+            window.gtag('config', GA_ID, { send_page_view: false });
+        }
+    }
 
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
-    document.head.appendChild(script);
+    if (!document.querySelector('script[src*="googletagmanager.com/"]')) {
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = esGtm
+            ? `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(GA_ID)}`
+            : `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
+        document.head.appendChild(script);
+    }
 
     addViewReadyHook(() => {
         queueMicrotask(registrarVistaActual);

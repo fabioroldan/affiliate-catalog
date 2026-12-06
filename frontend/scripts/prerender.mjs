@@ -44,6 +44,23 @@ function leerEnvOpcional(nombre) {
 }
 
 const GOOGLE_SITE_VERIFICATION = leerEnvOpcional('GOOGLE_SITE_VERIFICATION');
+const GA_ID = leerEnvOpcional('VITE_GA_ID');
+
+function tagsAnalytics() {
+    if (!BASE_URL || !/^(G|GTM)-[A-Z0-9]+$/i.test(GA_ID)) return [];
+    const idSeguro = escapar(GA_ID);
+    const esGtm = GA_ID.toUpperCase().startsWith('GTM-');
+    if (esGtm) {
+        return [
+            `<script async src="https://www.googletagmanager.com/gtm.js?id=${idSeguro}"></script>`,
+            '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());</script>',
+        ];
+    }
+    return [
+        `<script async src="https://www.googletagmanager.com/gtag/js?id=${idSeguro}"></script>`,
+        `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${idSeguro}',{send_page_view:false});</script>`,
+    ];
+}
 
 function datosEstructuradosDe(ruta) {
     if (!BASE_URL || ruta === RUTA_404) return null;
@@ -206,6 +223,7 @@ async function main() {
             etiquetas.push(`<link rel="canonical" href="${escapar(url)}">`, `<meta property="og:url" content="${escapar(url)}">`);
         }
         etiquetas.push('<meta property="og:site_name" content="La Tienda de Don Noel">', '<meta property="og:locale" content="es_AR">');
+        etiquetas.push(...tagsAnalytics());
         if (GOOGLE_SITE_VERIFICATION && ruta !== RUTA_404) {
             etiquetas.push(`<meta name="google-site-verification" content="${escapar(GOOGLE_SITE_VERIFICATION)}">`);
         }
