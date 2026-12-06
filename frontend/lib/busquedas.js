@@ -1,7 +1,9 @@
 /**
- * Registro no bloqueante de analítica en la API / SQLite del backend (`/api/busquedas` y `/api/favoritos`).
- * En dev Vite redirige `/api` a `http://127.0.0.1:5174`. En producción estática puede configurarse `VITE_API_URL`.
+ * Registro no bloqueante de analítica en la API / SQLite del backend (`/api/busquedas` y `/api/favoritos`)
+ * y eventos personalizados en Google Analytics 4.
  */
+import { eventoAnalytics } from './analytics.js';
+
 let timer = null;
 let ultimoEnviado = '';
 
@@ -48,6 +50,11 @@ export function enviarLogBusqueda(termino, resultados, ocasion = '') {
         resultados: Number(resultados) || 0,
         ocasion: String(ocasion ?? ''),
     });
+    eventoAnalytics('search', {
+        search_term: limpio,
+        resultados: Number(resultados) || 0,
+        sin_resultados: Number(resultados) === 0 ? 1 : 0,
+    });
 }
 
 export function programarLogBusqueda(termino, resultados, ocasion = '') {
@@ -61,9 +68,21 @@ export function enviarLogFavorito(slug, titulo = '', accion = 'agregar') {
     const slugLimpio = String(slug ?? '').trim();
     if (!slugLimpio) return;
     if (accion !== 'agregar' && accion !== 'quitar') return;
+    const tituloLimpio = String(titulo ?? '').trim() || slugLimpio;
     postSilencioso('/api/favoritos', {
         slug: slugLimpio,
-        titulo: String(titulo ?? '').trim() || slugLimpio,
+        titulo: tituloLimpio,
         accion,
     });
+    if (accion === 'agregar') {
+        eventoAnalytics('add_to_wishlist', {
+            currency: 'ARS',
+            items: [{ item_id: slugLimpio, item_name: tituloLimpio }],
+        });
+    } else {
+        eventoAnalytics('favorito_quitado', {
+            item_id: slugLimpio,
+            item_name: tituloLimpio,
+        });
+    }
 }

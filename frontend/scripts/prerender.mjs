@@ -14,19 +14,123 @@
  * Con `--base-url` además emite `canonical`, `og:url`, `sitemap.xml` y `robots.txt` (necesitan URL absoluta).
  */
 
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHandler } from 'omni-engine/framework/server/handler.js';
 import { routesTree } from '../routes.js';
 import { CATALOGO } from '../data/catalogo.js';
-import { OCASIONES } from '../data/ocasiones.js';
+import { OCASIONES, ocasionPorSlug } from '../data/ocasiones.js';
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(RAIZ, 'dist');
 const args = process.argv.slice(2);
 const baseArg = args.indexOf('--base-url') === -1 ? '' : args[args.indexOf('--base-url') + 1];
 const BASE_URL = String(baseArg || process.env.SITE_URL || '').replace(/\/+$/, '');
+
+function leerEnvOpcional(nombre) {
+    if (process.env[nombre]) return String(process.env[nombre]).trim();
+    for (const archivo of ['.env.production.local', '.env.production', '.env.local', '.env']) {
+        const ruta = join(RAIZ, archivo);
+        if (!existsSync(ruta)) continue;
+        for (const linea of readFileSync(ruta, 'utf8').split(/\r?\n/)) {
+            const match = linea.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
+            if (match && match[1] === nombre) {
+                return match[2].replace(/^['"]|['"]$/g, '').trim();
+            }
+        }
+    }
+    return '';
+}
+
+const GOOGLE_SITE_VERIFICATION = leerEnvOpcional('GOOGLE_SITE_VERIFICATION');
+
+function datosEstructuradosDe(ruta) {
+    if (!BASE_URL || ruta === RUTA_404) return null;
+    if (ruta === '/') {
+        return {
+            '@context': 'https://schema.org',
+            '@graph': [
+                {
+                    '@type': 'Organization',
+                    name: 'Don Noel',
+                    url: `${BASE_URL}/`,
+                    logo: `${BASE_URL}/img/logo.webp`,
+                    sameAs: [
+                        'https://www.instagram.com/soydonnoel',
+                        'https://www.tiktok.com/@soydonnoel',
+                        'https://www.youtube.com/@soydonnoel',
+                    ],
+                },
+                {
+                    '@type': 'WebSite',
+                    name: 'La Tienda de Don Noel',
+                    url: `${BASE_URL}/`,
+                    inLanguage: 'es-AR',
+                },
+            ],
+        };
+    }
+    if (ruta.startsWith('/p/')) {
+        const slug = ruta.slice(3);
+        const prod = CATALOGO.find((p) => p.slug === slug);
+        if (!prod) return null;
+        const url = `${BASE_URL}${ruta}`;
+        const imagen = prod.imagen ? `${BASE_URL}${prod.imagen}` : `${BASE_URL}/img/banner-don-noel-desktop.webp`;
+        return {
+            '@context': 'https://schema.org',
+            '@graph': [
+                {
+                    '@type': 'Product',
+                    name: prod.titulo,
+                    description: prod.descripcion,
+                    image: imagen,
+                    url,
+                    offers: {
+                        '@type': 'Offer',
+                        priceCurrency: 'ARS',
+                        price: Number(prod.precio) || 0,
+                        availability: 'https://schema.org/InStock',
+                        url: prod.link || url,
+                    },
+                },
+                {
+                    '@type': 'BreadcrumbList',
+                    itemListElement: [
+                        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${BASE_URL}/` },
+                        { '@type': 'ListItem', position: 2, name: prod.titulo, item: url },
+                    ],
+                },
+            ],
+        };
+    }
+    if (ruta.startsWith('/ocasion/')) {
+        const slug = ruta.slice(9);
+        const ocasion = ocasionPorSlug(slug);
+        if (!ocasion) return null;
+        const url = `${BASE_URL}${ruta}`;
+        return {
+            '@context': 'https://schema.org',
+            '@graph': [
+                {
+                    '@type': 'CollectionPage',
+                    name: `${ocasion.nombre} — Don Noel`,
+                    description: ocasion.bajada,
+                    url,
+                    inLanguage: 'es-AR',
+                },
+                {
+                    '@type': 'BreadcrumbList',
+                    itemListElement: [
+                        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${BASE_URL}/` },
+                        { '@type': 'ListItem', position: 2, name: ocasion.nombre, item: url },
+                    ],
+                },
+            ],
+        };
+    }
+    return null;
+}
 
 const RUTA_404 = '/__404';
 const escapar = (texto) => String(texto).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -102,6 +206,13 @@ async function main() {
             etiquetas.push(`<link rel="canonical" href="${escapar(url)}">`, `<meta property="og:url" content="${escapar(url)}">`);
         }
         etiquetas.push('<meta property="og:site_name" content="La Tienda de Don Noel">', '<meta property="og:locale" content="es_AR">');
+        if (GOOGLE_SITE_VERIFICATION && ruta !== RUTA_404) {
+            etiquetas.push(`<meta name="google-site-verification" content="${escapar(GOOGLE_SITE_VERIFICATION)}">`);
+        }
+        const jsonLd = datosEstructuradosDe(ruta);
+        if (jsonLd) {
+            etiquetas.push(`<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`);
+        }
 
         /* Reemplazos con FUNCIÓN: con un string, un precio como "$27.000" se leería como el patrón `$2`. */
         const html = shell

@@ -4,6 +4,7 @@ import { store } from '../store.js';
 import { PRESUPUESTOS } from '../data/ocasiones.js';
 import { ProductoCard } from './producto-card.component.js';
 import { exponerDerivados } from '../lib/derivados.js';
+import { eventoAnalytics } from '../lib/analytics.js';
 
 Compiler.register('producto-card', ProductoCard);
 
@@ -91,6 +92,13 @@ export class CatalogoLista extends View {
             : '';
         const lineas = items.map((p) => `- ${p.titulo} (${p.precioTexto})${origin ? ` - ${origin}/p/${p.slug}` : ''}`);
         const msg = `*Mi lista de regalos de Don Noel* (aprox. ${this.totalFavoritosTexto}):\n${lineas.join('\n')}`;
+        eventoAnalytics('share', {
+            method: 'whatsapp',
+            content_type: 'favoritos',
+            cantidad_items: items.length,
+            value: store.totalFavoritos(),
+            currency: 'ARS',
+        });
         window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
     }
 

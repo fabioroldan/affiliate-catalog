@@ -75,7 +75,10 @@ export class ProductoPage extends View {
                             </p>
                             <div class="ficha-acciones flex flex-wrap items-center gap_3">
                                 @if (producto.link) {
-                                    <a class="btn btn-glow ficha-cta" @href="producto.link" target="_blank" rel="sponsored noopener noreferrer">Ver precio final en Mercado Libre</a>
+                                    <a class="btn btn-glow ficha-cta" @href="producto.link"
+                                       data-slug="{{ producto.slug }}" data-titulo="{{ producto.titulo }}"
+                                       data-precio="{{ producto.precio }}" data-origen="ficha"
+                                       target="_blank" rel="sponsored noopener noreferrer">Ver precio final en Mercado Libre</a>
                                 } @else {
                                     <span class="btn btn-glow ficha-cta" aria-disabled="true">Link próximamente</span>
                                 }
