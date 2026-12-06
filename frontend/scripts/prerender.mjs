@@ -85,6 +85,19 @@ async function main() {
         }
         const { titulo, etiquetas, cuerpo } = partesDe(documento);
         if (BASE_URL && ruta !== RUTA_404) {
+            for (let i = 0; i < etiquetas.length; i++) {
+                if (/(property="og:image"|name="twitter:image")/i.test(etiquetas[i])) {
+                    etiquetas[i] = etiquetas[i].replace(/content="\/([^"]*)"/i, (_, p) => `content="${escapar(`${BASE_URL}/${p}`)}"`);
+                }
+            }
+            if (!etiquetas.some((tag) => /property="og:image"/i.test(tag))) {
+                const imgDefault = escapar(`${BASE_URL}/img/banner-don-noel-desktop.webp`);
+                etiquetas.push(
+                    `<meta property="og:image" content="${imgDefault}">`,
+                    '<meta name="twitter:card" content="summary_large_image">',
+                    `<meta name="twitter:image" content="${imgDefault}">`,
+                );
+            }
             const url = `${BASE_URL}${ruta === '/' ? '/' : ruta}`;
             etiquetas.push(`<link rel="canonical" href="${escapar(url)}">`, `<meta property="og:url" content="${escapar(url)}">`);
         }

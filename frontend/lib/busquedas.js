@@ -11,7 +11,10 @@ function normalizarTexto(texto) {
 
 function endpointApi(ruta) {
     const base = String(import.meta.env?.VITE_API_URL ?? '').trim().replace(/\/+$/, '');
-    return base ? `${base}${ruta}` : ruta;
+    if (base) return `${base}${ruta}`;
+    const host = typeof location !== 'undefined' ? location.hostname : '';
+    if (import.meta.env?.DEV || host === 'localhost' || host === '127.0.0.1') return ruta;
+    return '';
 }
 
 function entornoNavegadorOk() {
@@ -22,7 +25,9 @@ function entornoNavegadorOk() {
 
 function postSilencioso(ruta, payload) {
     if (!entornoNavegadorOk()) return;
-    fetch(endpointApi(ruta), {
+    const url = endpointApi(ruta);
+    if (!url) return;
+    fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),

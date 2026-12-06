@@ -6,6 +6,11 @@
     "datos": "node scripts/datos.mjs",
     "dev": "npm run datos && vite",
     "build": "npm run datos && vite build && node scripts/prerender.mjs",
+    "build:prod": "npm run datos && vite build && node scripts/prerender.mjs --base-url https://donnoel.com.ar",
+    "cf:login": "wrangler login",
+    "deploy": "npm run build:prod && wrangler pages deploy dist --project-name don-noel --branch main --commit-dirty=true",
+    "deploy:lento": "node scripts/deploy-lento.mjs",
+    "deploy:rapido": "wrangler pages deploy dist --project-name don-noel --branch main --commit-dirty=true",
     "preview": "vite preview",
     "test": "node tests/cliente.test.mjs && node --import ./tests/compilado.loader.mjs tests/cliente.test.mjs && node --import ./tests/compilado.loader.mjs tests/carga-directa.test.mjs producto && node --import ./tests/compilado.loader.mjs tests/carga-directa.test.mjs ocasion"
   },
@@ -14,6 +19,7 @@
   },
   "devDependencies": {
     "jsdom": "^24.1.3",
-    "vite": "^8.3.5"
+    "vite": "^8.3.5",
+    "wrangler": "^4.171.0"
   }
 }
