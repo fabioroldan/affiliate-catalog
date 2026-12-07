@@ -50,7 +50,7 @@ html {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: var(--space_3);
-  padding: var(--space_4) var(--space_4) 0;
+  padding: var(--space_4);
 }
 
 .tienda-marca {
@@ -68,8 +68,10 @@ html {
 .tema-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 0.35em;
-  white-space: nowrap;
+  justify-content: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding: 0;
 }
 
 .tienda-marca img {
@@ -99,6 +101,10 @@ html {
   inline-size: 100%;
   padding: var(--space_3) var(--space_5) var(--space_3) calc(var(--space_4) + 1.75rem);
   font-size: 1rem;   /* 16px: evita el zoom automático de iOS al enfocar */
+}
+
+.buscador-campo::-webkit-search-cancel-button {
+  cursor: pointer;
 }
 
 /* ── Banners (carrusel de la portada: imagen pura desktop + mobile) ── */
@@ -584,7 +590,7 @@ html {
     grid-template-columns: auto minmax(0, 1fr) auto;
     align-items: center;
     gap: var(--space_4);
-    padding: var(--space_5) var(--space_6) 0;
+    padding: var(--space_5) var(--space_6) var(--space_4);
   }
 
   .tienda-marca {
@@ -655,9 +661,13 @@ html {
     inline-size: 18rem;
   }
 
-  /* En la portada el cartel se apoya sobre el banner (a propósito); en las demás páginas taparía la ruta. */
+  /* En la portada el cartel se apoya sobre el banner (a propósito); en las demás páginas o buscando sin carrusel taparía lo primero que aparece. */
   .breadcrumb {
     margin-block-start: var(--space_8);
+  }
+
+  .catalogo-buscando {
+    margin-block-start: var(--space_10);
   }
 
   .hero-carrusel,

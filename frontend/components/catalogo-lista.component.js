@@ -35,6 +35,7 @@ export class CatalogoLista extends View {
         this.computed$('restantes', () => Math.max(0, this.$filtrados.length - this.limite));
         this.computed$('hayFiltros', () =>
             Boolean(store.busqueda) || Boolean(store.presupuesto) || Boolean(store.soloIndustriaNacional) || Boolean(store.soloFavoritos));
+        this.computed$('esBusquedaPortada', () => Boolean(store.busqueda) && !this.ocasion);
         this.computed$('cantidadFavoritos', () => (store.favoritos ?? []).length);
         this.computed$('totalFavoritosTexto', () => formatoPesos.format(store.totalFavoritos()).replace(/\s/g, ''));
 
@@ -46,6 +47,7 @@ export class CatalogoLista extends View {
             'mostrados',
             'restantes',
             'hayFiltros',
+            'esBusquedaPortada',
             'cantidadFavoritos',
             'totalFavoritosTexto',
         );
@@ -104,14 +106,8 @@ export class CatalogoLista extends View {
 
     onRender() {
         return `
-            <section class="catalogo flex flex-col gap_5">
+            <section class="catalogo flex flex-col gap_5" @class.catalogo-buscando="esBusquedaPortada">
                 <div class="catalogo-filtros grid gap_3">
-                    @if (store.busqueda) {
-                        <p class="catalogo-resultados flex flex-wrap items-center gap_2">
-                            Resultados para <strong>“{{ store.busqueda }}”</strong>
-                            <button class="btn btn-ghost btn-sm" type="button" @on-click="limpiar()">Borrar búsqueda</button>
-                        </p>
-                    }
                     <div class="chips flex flex-wrap gap_2" role="group" aria-label="Presupuesto y filtros">
                         <button class="chip py_1 px_3 rounded_full font-size_-1" type="button"
                                 @class.chip-activo="!hayFiltros"
@@ -151,28 +147,42 @@ export class CatalogoLista extends View {
                             </div>
                         </div>
                     }
-                    @if (totalFiltrados > 0) {
-                        <p class="catalogo-contador m_0 font-size_-1 fade_1">
-                            Mostrando <strong>{{ mostrados }}</strong> de <strong>{{ totalFiltrados }}</strong> regalos@if (restantes > 0) { · faltan <strong>{{ restantes }}</strong> por ver}
-                        </p>
-                    }
                 </div>
 
-                <div class="producto-grid grid grid-auto-fill grid-cols_3_at-lg gap_5">
-                    @for (item in visibles key item.slug) {
-                        <producto-card @producto="item"></producto-card>
-                    } @empty {
-                        <div class="catalogo-vacio grid gap_3 p_5 rounded_3">
-                            @if (store.soloFavoritos && cantidadFavoritos === 0) {
-                                <p>Todavía no guardaste regalos en favoritos. Tocá el ícono <span class="icon icon-heart" aria-hidden="true"></span> en cualquier producto para armar tu lista.</p>
-                            } @else {
-                                <p>Don Noel buscó y buscó… y no encontró nada con esos filtros.</p>
+                <div class="catalogo-productos grid gap_3">
+                    @if (store.busqueda || totalFiltrados > 0) {
+                        <div class="catalogo-estado flex flex-wrap items-baseline justify-between gap_2">
+                            @if (store.busqueda) {
+                                <p class="catalogo-resultados m_0">
+                                    Resultados para <strong>“{{ store.busqueda }}”</strong>
+                                </p>
                             }
-                            @if (hayFiltros) {
-                                <button class="btn btn-outline" type="button" @on-click="limpiar()">Ver todo</button>
+                            @if (totalFiltrados > 0) {
+                                <p class="catalogo-contador m_0 font-size_-1 fade_1">
+                                    Mostrando <strong>{{ mostrados }}</strong> de <strong>{{ totalFiltrados }}</strong> regalos@if (restantes > 0) { · faltan <strong>{{ restantes }}</strong> por ver}
+                                </p>
                             }
                         </div>
                     }
+
+                    <div class="producto-grid grid grid-auto-fill grid-cols_3_at-lg gap_5">
+                        @for (item in visibles key item.slug) {
+                            <producto-card @producto="item"></producto-card>
+                        } @empty {
+                            <div class="catalogo-vacio grid gap_3 p_5 rounded_3">
+                                @if (store.soloFavoritos && cantidadFavoritos === 0) {
+                                    <p>Todavía no guardaste regalos en favoritos. Tocá el ícono <span class="icon icon-heart" aria-hidden="true"></span> en cualquier producto para armar tu lista.</p>
+                                } @else {
+                                    <p>Don Noel buscó y buscó… y no encontró nada con esos filtros.</p>
+                                }
+                                @if (hayFiltros) {
+                                    <button class="btn btn-outline catalogo-volver" type="button" @on-click="limpiar()">Volver al catálogo</button>
+                                } @else {
+                                    <a class="btn btn-outline catalogo-volver" href="/" data-link>Volver al catálogo</a>
+                                }
+                            </div>
+                        }
+                    </div>
                 </div>
 
                 @if (restantes > 0) {

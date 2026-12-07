@@ -99,7 +99,7 @@ const coinciden = (q) => CATALOGO.filter((p) => normalizar(`${p.titulo} ${p.desc
 await escribir('auto');
 assert(tarjetas() === visibles(coinciden('auto')), `"auto" deja ${visibles(coinciden('auto'))} tarjeta(s) (hay ${tarjetas()})`);
 assert($('#page-outlet .hero-carrusel') === null, 'buscando, el carrusel se oculta para mostrar los resultados');
-assert(Boolean($('#page-outlet .catalogo-resultados')?.textContent.includes('auto')), 'dice "Resultados para …"');
+assert(Boolean($('#page-outlet .catalogo-productos .catalogo-resultados')?.textContent.includes('auto')), 'dice "Resultados para …" dentro de los productos filtrados');
 assert(store.busqueda === 'auto', 'la búsqueda se copia al store');
 await escribir('CAMION inexistente');
 assert($('#page-outlet .catalogo-vacio') !== null, 'sin resultados aparece el mensaje vacío');
@@ -148,8 +148,10 @@ await escribir('pileta');
 assert(window.location.pathname === '/', 'escribir en una ficha lleva a la portada');
 assert(tarjetas() === visibles(coinciden('pileta')), `con los resultados (hay ${tarjetas()})`);
 assert(document.activeElement === campo, 'sin sacarle el foco al buscador');
-await click($('#page-outlet .catalogo-resultados button'));
-assert(campo.value === '' && tarjetas() === visibles(), '"Borrar búsqueda" vacía el campo de la cabecera y vuelve a todo');
+assert($('#page-outlet .catalogo-resultados button') === null, 'no muestra botón redundante "Borrar búsqueda"');
+await escribir('CAMION inexistente');
+await click($('#page-outlet .catalogo-vacio .catalogo-volver'));
+assert(campo.value === '' && tarjetas() === visibles(), '"Volver al catálogo" vacía el campo de la cabecera y vuelve a todo');
 
 console.log('\n▶ Enlaces de afiliado');
 const externos = $$('#page-outlet a[target="_blank"]');

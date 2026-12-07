@@ -1,52 +1,6 @@
 /* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/tienda.json — no editar a mano. */
-export const GENERADO = "2026-12-06";
+export const GENERADO = "2026-12-07";
 export const CATALOGO = [
-    {
-        "slug": "juego-uno-cartas",
-        "titulo": "Juego de Cartas Con Eso No Se Jode Poppular para Adultos en Español",
-        "descripcion": "Clásico argentino de humor ácido para reírse sin filtro en la previa, el asado o las vacaciones con amigos.",
-        "ocasiones": [
-            "amigo-invisible",
-            "verano"
-        ],
-        "precio": 17550,
-        "precioTexto": "$17.550",
-        "presupuesto": "hasta-30000",
-        "emoji": "🃏",
-        "imagen": "/img/productos/juego-uno-cartas.webp",
-        "link": "https://meli.la/2ZuEXJC",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.6,
-        "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "juego-cartas-previa",
-        "titulo": "Amigos De Mierda Buró Juego Cartas Para Previas Español",
-        "descripcion": "El clásico infaltable para prender cualquier previa de verano y ver quién se anima a decir la verdad.",
-        "ocasiones": [
-            "amigo-invisible",
-            "verano"
-        ],
-        "precio": 17991,
-        "precioTexto": "$17.991",
-        "presupuesto": "hasta-30000",
-        "emoji": "🃏",
-        "imagen": "/img/productos/juego-cartas-previa.webp",
-        "link": "https://meli.la/13e8K4e",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.7,
-        "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
     {
         "slug": "vaso-termico-cervecero",
         "titulo": "Vaso Térmico Cervecero 500ml Dakota Acero Inoxidable Con Tapa Y Destapador Color Gris Oscuro",
@@ -999,6 +953,52 @@ export const CATALOGO = [
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-04",
+        "revisadoTexto": "04/12"
+    },
+    {
+        "slug": "juego-uno-cartas",
+        "titulo": "Juego de Cartas Con Eso No Se Jode Poppular para Adultos en Español",
+        "descripcion": "Clásico argentino de humor ácido para reírse sin filtro en la previa, el asado o las vacaciones con amigos.",
+        "ocasiones": [
+            "amigo-invisible",
+            "verano"
+        ],
+        "precio": 17550,
+        "precioTexto": "$17.550",
+        "presupuesto": "hasta-30000",
+        "emoji": "🃏",
+        "imagen": "/img/productos/juego-uno-cartas.webp",
+        "link": "https://meli.la/2ZuEXJC",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.6,
+        "destacado": false,
+        "revisado": "2026-12-04",
+        "revisadoTexto": "04/12"
+    },
+    {
+        "slug": "juego-cartas-previa",
+        "titulo": "Amigos De Mierda Buró Juego Cartas Para Previas Español",
+        "descripcion": "El clásico infaltable para prender cualquier previa de verano y ver quién se anima a decir la verdad.",
+        "ocasiones": [
+            "amigo-invisible",
+            "verano"
+        ],
+        "precio": 17991,
+        "precioTexto": "$17.991",
+        "presupuesto": "hasta-30000",
+        "emoji": "🃏",
+        "imagen": "/img/productos/juego-cartas-previa.webp",
+        "link": "https://meli.la/13e8K4e",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.7,
         "destacado": false,
         "revisado": "2026-12-04",
         "revisadoTexto": "04/12"
