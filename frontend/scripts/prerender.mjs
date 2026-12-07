@@ -74,9 +74,11 @@ function datosEstructuradosDe(ruta) {
                     url: `${BASE_URL}/`,
                     logo: `${BASE_URL}/img/logo.webp`,
                     sameAs: [
-                        'https://www.instagram.com/soydonnoel',
                         'https://www.tiktok.com/@soydonnoel',
+                        'https://www.instagram.com/soydonnoel/',
                         'https://www.youtube.com/@soydonnoel',
+                        'https://x.com/soydonnoel',
+                        'https://www.threads.com/@soydonnoel',
                     ],
                 },
                 {

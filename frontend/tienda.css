@@ -42,6 +42,33 @@ html {
   border-block-start: var(--border-width) solid var(--color-border);
 }
 
+.tienda-footer-redes {
+  padding-block-end: var(--space_3);
+  border-block-end: var(--border-width) solid var(--color-border);
+}
+
+.tienda-red {
+  display: grid;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border-radius: var(--radius_full);
+  border: var(--border-width) solid var(--color-border);
+  background: var(--color-default);
+  text-decoration: none;
+  box-shadow: var(--shadow_1);
+  transition: translate var(--duration-fast) var(--easing), border-color var(--duration-fast) var(--easing),
+    background var(--duration-fast) var(--easing);
+}
+
+.tienda-red:hover,
+.tienda-red:focus-visible {
+  translate: 0 -2px;
+  background: var(--color-accent);
+  color: #1f2937;
+  border-color: transparent;
+}
+
 /* ── Cabecera: logo + buscador ────────────────────────────────────── */
 .tienda-header {
   position: relative;
