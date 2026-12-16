@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generado": "2026-12-05",
+    "generado": "2026-12-16",
     "productos": [
         {
             "slug": "vaso-termico-cervecero",
@@ -10,7 +10,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 19138,
+            "precio_aprox": 19137,
             "emoji": "🍺",
             "imagen": "/img/productos/vaso-termico-cervecero.webp",
             "link_afiliado": "https://meli.la/2JLG2rg",
@@ -20,7 +20,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "juego-cartas-previa",
@@ -40,7 +40,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "espumador-leche-regalo",
@@ -50,7 +50,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 12199,
+            "precio_aprox": 9759,
             "emoji": "☕",
             "imagen": "/img/productos/espumador-leche-regalo.webp",
             "link_afiliado": "https://meli.la/21FyXX6",
@@ -60,26 +60,26 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "auto-control-remoto",
-            "titulo": "Auto A Radio Control Remoto Libercam RAUT-50 Todo Terreno 4x4 Ruedas Intercambiables Luz Led Batería Recargable",
-            "descripcion": "Un 4x4 recargable con luces LED y ruedas intercambiables para que se vuelvan locos en Reyes desde el minuto uno.",
+            "titulo": "Auto Buggy A Control Remoto Todo Terreno 1:16 Batería Recargable Y Luces Led",
+            "descripcion": "Buggy todo terreno recargable con luces LED que llega a 20 km/h, para que se vuelvan locos en Reyes desde el minuto uno. El control usa 2 pilas AA que no vienen incluidas.",
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 69999,
+            "precio_aprox": 50864,
             "emoji": "🚙",
-            "imagen": "/img/productos/auto-control-remoto.webp",
-            "link_afiliado": "https://meli.la/2ecYTHf",
+            "imagen": "/img/productos/auto-control-remoto-2.webp",
+            "link_afiliado": "https://meli.la/2TwwaBC",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "2 cuotas sin interés de $34.999",
-            "rating": 4.5,
+            "cuotas": "2 cuotas sin interés",
+            "rating": 4.6,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "bloques-magneticos",
@@ -89,17 +89,17 @@
                 "reyes",
                 "parece-caro"
             ],
-            "precio_aprox": 53900,
+            "precio_aprox": 63049,
             "emoji": "🧲",
             "imagen": "/img/productos/bloques-magneticos.webp",
             "link_afiliado": "https://meli.la/28UWWnV",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "2 cuotas sin interés de $26.950",
+            "cuotas": "2 cuotas sin interés",
             "rating": 5,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "pistola-agua-electrica",
@@ -109,7 +109,7 @@
                 "verano",
                 "reyes"
             ],
-            "precio_aprox": 32999,
+            "precio_aprox": 29499,
             "emoji": "💦",
             "imagen": "/img/productos/pistola-agua-electrica.webp",
             "link_afiliado": "https://meli.la/16fPoKT",
@@ -119,7 +119,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "inflable-gigante",
@@ -128,7 +128,7 @@
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 42990,
+            "precio_aprox": 32900,
             "emoji": "🛟",
             "imagen": "/img/productos/inflable-gigante.webp",
             "link_afiliado": "https://meli.la/2kkNrDG",
@@ -138,7 +138,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "tabla-asado-teca",
@@ -147,7 +147,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 32999,
+            "precio_aprox": 28049,
             "emoji": "🥩",
             "imagen": "/img/productos/tabla-asado-teca.webp",
             "link_afiliado": "https://meli.la/28sR2Lt",
@@ -157,7 +157,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "termometro-digital-cocina",
@@ -167,7 +167,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 6699,
+            "precio_aprox": 6796,
             "emoji": "🌡️",
             "imagen": "/img/productos/termometro-digital-cocina.webp",
             "link_afiliado": "https://meli.la/1ipiVeS",
@@ -177,7 +177,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "velador-galaxia-luna",
@@ -186,7 +186,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 33835,
+            "precio_aprox": 24997,
             "emoji": "✨",
             "imagen": "/img/productos/velador-galaxia-luna.webp",
             "link_afiliado": "https://meli.la/1TNMSF5",
@@ -196,7 +196,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "mate-acero-termico",
@@ -216,7 +216,7 @@
             "cuotas": "6 cuotas sin interés",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "juego-cartas-hdp",
@@ -226,7 +226,7 @@
                 "amigo-invisible",
                 "verano"
             ],
-            "precio_aprox": 40491,
+            "precio_aprox": 38871,
             "emoji": "🎲",
             "imagen": "/img/productos/juego-cartas-hdp.webp",
             "link_afiliado": "https://meli.la/2w2CTBU",
@@ -236,7 +236,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "molde-hielo-esferico",
@@ -246,7 +246,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 6649,
+            "precio_aprox": 6999,
             "emoji": "🧊",
             "imagen": "/img/productos/molde-hielo-esferico.webp",
             "link_afiliado": "https://meli.la/2paU4Yr",
@@ -256,7 +256,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "taza-termica-acero",
@@ -265,7 +265,7 @@
             "ocasiones": [
                 "amigo-invisible"
             ],
-            "precio_aprox": 34990,
+            "precio_aprox": 40352,
             "emoji": "☕",
             "imagen": "/img/productos/taza-termica-acero.webp",
             "link_afiliado": "https://meli.la/1mL7A9B",
@@ -275,7 +275,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "pizarra-magica-lcd",
@@ -285,7 +285,7 @@
                 "reyes",
                 "amigo-invisible"
             ],
-            "precio_aprox": 4749,
+            "precio_aprox": 4999,
             "emoji": "🎨",
             "imagen": "/img/productos/pizarra-magica-lcd.webp",
             "link_afiliado": "https://meli.la/2jikfdx",
@@ -295,27 +295,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
-        },
-        {
-            "slug": "consola-retro-portatil",
-            "titulo": "Consola De Juegos Retro Portatil X6 Pantalla 3.5 Negra Rtos Blanco",
-            "descripcion": "Consola de bolsillo con pantalla de 3,5 pulgadas cargada de clásicos retro para viciar en vacaciones o en cualquier viaje.",
-            "ocasiones": [
-                "reyes",
-                "parece-caro"
-            ],
-            "precio_aprox": 96554,
-            "emoji": "🎮",
-            "imagen": "/img/productos/consola-retro-portatil.webp",
-            "link_afiliado": "https://meli.la/11kpWhX",
-            "full": true,
-            "envio_gratis": true,
-            "industria_nacional": false,
-            "cuotas": "2 cuotas sin interés",
-            "rating": 4.6,
-            "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "juego-mesa-teg-clasico",
@@ -325,7 +305,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 44550,
+            "precio_aprox": 41550,
             "emoji": "♟️",
             "imagen": "/img/productos/juego-mesa-teg-clasico.webp",
             "link_afiliado": "https://meli.la/2VB7nCq",
@@ -335,7 +315,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "pista-autos-infantil",
@@ -344,7 +324,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 69412,
+            "precio_aprox": 65359,
             "emoji": "🏎️",
             "imagen": "/img/productos/pista-autos-infantil.webp",
             "link_afiliado": "https://meli.la/23pmEew",
@@ -354,7 +334,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "parlante-bluetooth-agua",
@@ -364,7 +344,7 @@
                 "verano",
                 "parece-caro"
             ],
-            "precio_aprox": 64999,
+            "precio_aprox": 72999,
             "emoji": "🔊",
             "imagen": "/img/productos/parlante-bluetooth-agua.webp",
             "link_afiliado": "https://meli.la/1SRYHhY",
@@ -374,7 +354,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.9,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "conservadora-termica",
@@ -394,27 +374,27 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "juego-playa-tejo",
-            "titulo": "Juego Tejo Reglamentario Mdf 18mm Playa 13 Pz + Bolso",
-            "descripcion": "Set completo de tejo reglamentario en madera con bolso incluido para armar torneo al instante en la arena o el parque.",
+            "titulo": "Juego De Tejo De Goma Para Cualquier Superficie Premium",
+            "descripcion": "Tejos de goma con soporte para transportarlos: se juega en la arena, el pasto o el patio, y arman torneo al instante.",
             "ocasiones": [
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 37600,
+            "precio_aprox": 23844,
             "emoji": "🏖️",
-            "imagen": "/img/productos/juego-playa-tejo.webp",
-            "link_afiliado": "https://meli.la/1xgtipZ",
+            "imagen": "/img/productos/juego-playa-tejo-2.webp",
+            "link_afiliado": "https://meli.la/23KyS4F",
             "full": true,
-            "envio_gratis": true,
+            "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "reposera-plegable",
@@ -433,7 +413,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.8,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "provoletara-hierro",
@@ -453,7 +433,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "delantal-parrillero",
@@ -473,7 +453,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "set-cuchillo-asado",
@@ -493,7 +473,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "brasero-mesa-parrilla",
@@ -502,7 +482,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 13153,
+            "precio_aprox": 13582,
             "emoji": "🥩",
             "imagen": "/img/productos/brasero-mesa-parrilla.webp",
             "link_afiliado": "https://meli.la/2waACfK",
@@ -512,7 +492,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "sacacorchos-electrico",
@@ -522,7 +502,7 @@
                 "parece-caro",
                 "parrillero"
             ],
-            "precio_aprox": 16699,
+            "precio_aprox": 16129,
             "emoji": "🍷",
             "imagen": "/img/productos/sacacorchos-electrico.webp",
             "link_afiliado": "https://meli.la/2kJjWmW",
@@ -532,7 +512,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "balanza-digital-cocina",
@@ -552,7 +532,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "lampara-velador-tactil",
@@ -562,7 +542,7 @@
                 "parece-caro",
                 "amigo-invisible"
             ],
-            "precio_aprox": 11000,
+            "precio_aprox": 10988,
             "emoji": "💡",
             "imagen": "/img/productos/lampara-velador-tactil.webp",
             "link_afiliado": "https://meli.la/1H316VG",
@@ -572,7 +552,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "difusor-aromatico-led",
@@ -581,7 +561,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 48849,
+            "precio_aprox": 31347,
             "emoji": "🌿",
             "imagen": "/img/productos/difusor-aromatico-led.webp",
             "link_afiliado": "https://meli.la/23zWtKJ",
@@ -591,7 +571,7 @@
             "cuotas": "12 cuotas sin interés",
             "rating": 4.7,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "set-coctelera-bartender",
@@ -601,7 +581,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 42990,
+            "precio_aprox": 49989,
             "emoji": "🍸",
             "imagen": "/img/productos/set-coctelera-bartender.webp",
             "link_afiliado": "https://meli.la/2eJ4LjR",
@@ -611,7 +591,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "juego-uno-cartas",
@@ -631,7 +611,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "multiherramienta-navaja",
@@ -641,7 +621,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 53268,
+            "precio_aprox": 53530,
             "emoji": "🛠️",
             "imagen": "/img/productos/multiherramienta-navaja.webp",
             "link_afiliado": "https://meli.la/1kGP3Dy",
@@ -651,7 +631,7 @@
             "cuotas": "3 cuotas sin interés",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "taza-magica-termo",
@@ -670,7 +650,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "valija-arte-pintura",
@@ -679,7 +659,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 22999,
+            "precio_aprox": 22199,
             "emoji": "🖍️",
             "imagen": "/img/productos/valija-arte-pintura.webp",
             "link_afiliado": "https://meli.la/1zEKEEx",
@@ -689,7 +669,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "drone-mini-infantil",
@@ -699,7 +679,7 @@
                 "reyes",
                 "parece-caro"
             ],
-            "precio_aprox": 44843,
+            "precio_aprox": 51992,
             "emoji": "🛸",
             "imagen": "/img/productos/drone-mini-infantil.webp",
             "link_afiliado": "https://meli.la/2HZEE4N",
@@ -709,7 +689,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "slime-fabrica-kit",
@@ -728,27 +708,27 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "pelota-futbol-oficial",
-            "titulo": "Pelota De Futbol N5 420gr Costura Reforzada Estrella",
-            "descripcion": "Pelota N°5 reglamentaria de 420 g con costura reforzada, lista para estrenar en la plaza, la cancha o la playa.",
+            "titulo": "Pelota De Futbol N5 Drb Mundial 2026 Cosida A Mano",
+            "descripcion": "Pelota N°5 con los colores del Mundial 2026 y paneles cosidos a mano, lista para estrenar en la plaza, la cancha o la playa.",
             "ocasiones": [
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 16000,
+            "precio_aprox": 24000,
             "emoji": "⚽",
-            "imagen": "/img/productos/pelota-futbol-oficial.webp",
-            "link_afiliado": "https://meli.la/2jwN4yZ",
+            "imagen": "/img/productos/pelota-futbol-oficial-2.webp",
+            "link_afiliado": "https://meli.la/1RVVpRG",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "sombrilla-playa-uv",
@@ -757,7 +737,7 @@
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 68155,
+            "precio_aprox": 104854,
             "emoji": "⛱️",
             "imagen": "/img/productos/sombrilla-playa-uv.webp",
             "link_afiliado": "https://meli.la/1gHqBtW",
@@ -767,7 +747,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "antiparras-snorkel-kit",
@@ -777,7 +757,7 @@
                 "verano",
                 "reyes"
             ],
-            "precio_aprox": 28397,
+            "precio_aprox": 26799,
             "emoji": "🤿",
             "imagen": "/img/productos/antiparras-snorkel-kit.webp",
             "link_afiliado": "https://meli.la/1TtzJFS",
@@ -787,7 +767,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "botella-termica-1l",
@@ -797,7 +777,7 @@
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 24990,
+            "precio_aprox": 22990,
             "emoji": "💧",
             "imagen": "/img/productos/botella-termica-1l.webp",
             "link_afiliado": "https://meli.la/1C38dj5",
@@ -807,26 +787,26 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "toallon-microfibra-playa",
-            "titulo": "Toallon De Secado Rapido Grande Microfibra Gamuzada Playero 80x130cm Con Bolsita De Viaje",
-            "descripcion": "Toallón liviano de microfibra 80x130 cm que seca rapidísimo y entra en su bolsita compacta para mochila o bolso de playa.",
+            "titulo": "Toallón Microfibra Secado Rápido Playero 80x160 Gigante",
+            "descripcion": "Toallón liviano de microfibra de 80x160 cm que seca rapidísimo y entra en su bolsita compacta para la mochila o el bolso de playa.",
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 8043,
+            "precio_aprox": 9437,
             "emoji": "🏖️",
-            "imagen": "/img/productos/toallon-microfibra-playa.webp",
-            "link_afiliado": "https://meli.la/2miP6QF",
+            "imagen": "/img/productos/toallon-microfibra-playa-2.webp",
+            "link_afiliado": "https://meli.la/13rGBsi",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "encendedor-soplete-cocina",
@@ -846,7 +826,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "molinillo-sal-pimienta",
@@ -866,7 +846,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "plancheta-dos-hornallas",
@@ -876,7 +856,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 42000,
+            "precio_aprox": 30849,
             "emoji": "🍳",
             "imagen": "/img/productos/plancheta-dos-hornallas.webp",
             "link_afiliado": "https://meli.la/2TkxKCe",
@@ -886,7 +866,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "brasero-enlozado-chico",
@@ -895,7 +875,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 83195,
+            "precio_aprox": 82650,
             "emoji": "🥩",
             "imagen": "/img/productos/brasero-enlozado-chico.webp",
             "link_afiliado": "https://meli.la/1vrg7mn",
@@ -905,7 +885,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "prensa-francesa-cafe",
@@ -925,7 +905,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.9,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "tira-led-rgb-smart",
@@ -935,7 +915,7 @@
                 "parece-caro",
                 "reyes"
             ],
-            "precio_aprox": 18899,
+            "precio_aprox": 19799,
             "emoji": "🌈",
             "imagen": "/img/productos/tira-led-rgb-smart.webp",
             "link_afiliado": "https://meli.la/16wrRTM",
@@ -945,7 +925,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "reloj-despertador-espejo",
@@ -964,7 +944,7 @@
             "cuotas": "",
             "rating": 4.5,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "organizador-relojes-alhajero",
@@ -983,7 +963,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "soporte-celular-escritorio",
@@ -993,7 +973,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 9608,
+            "precio_aprox": 9866,
             "emoji": "📱",
             "imagen": "/img/productos/soporte-celular-escritorio.webp",
             "link_afiliado": "https://meli.la/1H11A93",
@@ -1003,11 +983,11 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "aro-luz-led-selfie",
-            "titulo": "Aro De Luz Led 26 Cm Con Trípode 2 Metros Negro",
+            "titulo": "Aro De Luz Led Bodeltec 26 Cm Con Trípode 2 Metros",
             "descripcion": "Kit completo con aro de 26 cm, soporte para celular y trípode extensible hasta 2 metros. Muy pedido para fotos, videollamadas y redes sin gastar de más.",
             "ocasiones": [
                 "amigo-invisible",
@@ -1016,14 +996,14 @@
             "precio_aprox": 14999,
             "emoji": "📸",
             "imagen": "/img/productos/aro-luz-led-selfie.webp",
-            "link_afiliado": "https://meli.la/114N6LZ",
+            "link_afiliado": "https://meli.la/2brwjGm",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.7,
+            "rating": 4.5,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "destapador-pared-madera",
@@ -1043,7 +1023,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "cartas-poker-lata",
@@ -1063,7 +1043,7 @@
             "cuotas": "",
             "rating": 5,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "monopatin-infantil-led",
@@ -1073,7 +1053,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 53599,
+            "precio_aprox": 89999,
             "emoji": "🛴",
             "imagen": "/img/productos/monopatin-infantil-led.webp",
             "link_afiliado": "https://meli.la/2wRMLKz",
@@ -1083,7 +1063,7 @@
             "cuotas": "Cuotas sin interés",
             "rating": 4.6,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "walkie-talkies-infantiles",
@@ -1092,7 +1072,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 30689,
+            "precio_aprox": 32999,
             "emoji": "📻",
             "imagen": "/img/productos/walkie-talkies-infantiles.webp",
             "link_afiliado": "https://meli.la/2j7wbmp",
@@ -1102,7 +1082,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "cubo-rubik-magnetico",
@@ -1122,7 +1102,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "set-herramientas-juguete",
@@ -1141,7 +1121,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "bolso-matero-playero",
@@ -1151,7 +1131,7 @@
                 "verano",
                 "parrillero"
             ],
-            "precio_aprox": 24089,
+            "precio_aprox": 29699,
             "emoji": "👜",
             "imagen": "/img/productos/bolso-matero-playero.webp",
             "link_afiliado": "https://meli.la/19b9aC9",
@@ -1161,7 +1141,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "lunchera-heladerita-termica",
@@ -1171,7 +1151,7 @@
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 24749,
+            "precio_aprox": 25739,
             "emoji": "🧊",
             "imagen": "/img/productos/lunchera-heladerita-termica.webp",
             "link_afiliado": "https://meli.la/1J4chHK",
@@ -1181,26 +1161,26 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "paletas-playa-madera",
-            "titulo": "Juego De Catch Ball GMP Dos Raquetas Y Pelota Playa",
-            "descripcion": "Dos raquetas con abrojo y pelota para jugar en la arena, la pileta o el parque sin andar corriendo atrás de la pelotita.",
+            "titulo": "Juego De Paletas De Playa De Madera Bel Mormaii Dakota Con Pelota",
+            "descripcion": "Dos paletas de madera con pelota y bolsa, listas para jugar en la arena, la pileta o el parque.",
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 13155,
+            "precio_aprox": 23151,
             "emoji": "🏓",
-            "imagen": "/img/productos/paletas-playa-madera.webp",
-            "link_afiliado": "https://meli.la/1xubTnS",
+            "imagen": "/img/productos/paletas-playa-madera-2.webp",
+            "link_afiliado": "https://meli.la/1RNYzm1",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.6,
+            "rating": 4.4,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "colchoneta-pileta-dona",
@@ -1220,7 +1200,7 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "tabla-picada-giratoria",
@@ -1240,7 +1220,7 @@
             "cuotas": "Cuotas sin interés",
             "rating": 4.8,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "guante-termico-parrilla",
@@ -1249,7 +1229,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 24959,
+            "precio_aprox": 27857,
             "emoji": "🧤",
             "imagen": "/img/productos/guante-termico-parrilla.webp",
             "link_afiliado": "https://meli.la/1DSvRGL",
@@ -1259,27 +1239,27 @@
             "cuotas": "",
             "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "set-copas-fernet-vino",
-            "titulo": "Set x18 Vasos Copón Rigolleau Gourmet Vidrio 380ml",
-            "descripcion": "Pack por 18 mini copones de vidrio argentino Rigolleau (380 ml): los favoritos para fernet, gin, vino o mesa grande de domingo, #1 en ventas.",
+            "titulo": "Set x24 Vasos Mini Copón Rigolleau Gourmet Vidrio 380ml",
+            "descripcion": "Pack por 24 mini copones de vidrio argentino Rigolleau (380 ml): los favoritos para fernet, gin, vino o mesa grande de domingo.",
             "ocasiones": [
                 "parrillero",
                 "amigo-invisible"
             ],
-            "precio_aprox": 29201,
+            "precio_aprox": 40052,
             "emoji": "🥃",
             "imagen": "/img/productos/set-copas-fernet-vino.webp",
-            "link_afiliado": "https://meli.la/27oosN3",
+            "link_afiliado": "https://meli.la/2Rg4jsx",
             "full": true,
-            "envio_gratis": false,
+            "envio_gratis": true,
             "industria_nacional": true,
             "cuotas": "",
             "rating": 4.8,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "especiero-parrillero-kit",
@@ -1289,7 +1269,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 33045,
+            "precio_aprox": 27998,
             "emoji": "🌶️",
             "imagen": "/img/productos/especiero-parrillero-kit.webp",
             "link_afiliado": "https://meli.la/1oshxs6",
@@ -1299,7 +1279,7 @@
             "cuotas": "",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "cargador-inalambrico-3en1",
@@ -1318,7 +1298,7 @@
             "cuotas": "Cuotas sin interés",
             "rating": 5,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "set-cuchillos-cocina",
@@ -1328,7 +1308,7 @@
                 "parece-caro",
                 "parrillero"
             ],
-            "precio_aprox": 65986,
+            "precio_aprox": 65985,
             "emoji": "🔪",
             "imagen": "/img/productos/set-cuchillos-cocina.webp",
             "link_afiliado": "https://meli.la/1A9jDMs",
@@ -1338,7 +1318,7 @@
             "cuotas": "6 cuotas sin interés",
             "rating": 4.9,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "mini-aspiradora-auto",
@@ -1348,7 +1328,7 @@
                 "parece-caro",
                 "amigo-invisible"
             ],
-            "precio_aprox": 50592,
+            "precio_aprox": 52288,
             "emoji": "🚗",
             "imagen": "/img/productos/mini-aspiradora-auto.webp",
             "link_afiliado": "https://meli.la/1upajA1",
@@ -1358,16 +1338,16 @@
             "cuotas": "Cuotas sin interés",
             "rating": 4.5,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "lampara-atardecer-sunset",
             "titulo": "Lampara Proyector Atardecer C/remoto Usb 16 Colores Efectos",
-            "descripcion": "Velador proyector Sunset USB con control remoto y 16 tonos cálidos/RGB: cambia la onda del cuarto o fondo de fotos al instante por menos de $10 mil.",
+            "descripcion": "Velador proyector Sunset USB con control remoto y 16 tonos cálidos/RGB: cambia la onda del cuarto o fondo de fotos al instante.",
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 9790,
+            "precio_aprox": 15281,
             "emoji": "🌅",
             "imagen": "/img/productos/lampara-atardecer-sunset.webp",
             "link_afiliado": "https://meli.la/2V6RE56",
@@ -1377,7 +1357,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "power-bank-10000",
@@ -1387,7 +1367,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 31849,
+            "precio_aprox": 37899,
             "emoji": "🔋",
             "imagen": "/img/productos/power-bank-10000.webp",
             "link_afiliado": "https://meli.la/2owDzBi",
@@ -1397,7 +1377,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "auriculares-bt-inear",
@@ -1407,7 +1387,7 @@
                 "amigo-invisible",
                 "verano"
             ],
-            "precio_aprox": 24999,
+            "precio_aprox": 26885,
             "emoji": "🎧",
             "imagen": "/img/productos/auriculares-bt-inear.webp",
             "link_afiliado": "https://meli.la/2KMWvps",
@@ -1417,7 +1397,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "yerbera-azucarera-set",
@@ -1427,7 +1407,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 26949,
+            "precio_aprox": 25899,
             "emoji": "🧉",
             "imagen": "/img/productos/yerbera-azucarera-set.webp",
             "link_afiliado": "https://meli.la/1SDLhAX",
@@ -1437,7 +1417,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "jenga-torre-madera",
@@ -1457,7 +1437,7 @@
             "cuotas": "6 cuotas sin interés",
             "rating": 4.9,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "chop-cervecero-esmerilado",
@@ -1467,7 +1447,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 33950,
+            "precio_aprox": 31750,
             "emoji": "🍻",
             "imagen": "/img/productos/chop-cervecero-esmerilado.webp",
             "link_afiliado": "https://meli.la/1ANfdmP",
@@ -1477,7 +1457,7 @@
             "cuotas": "6 cuotas sin interés",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "microfono-karaoke-bt",
@@ -1487,7 +1467,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 21999,
+            "precio_aprox": 23999,
             "emoji": "🎤",
             "imagen": "/img/productos/microfono-karaoke-bt.webp",
             "link_afiliado": "https://meli.la/2YWqvn2",
@@ -1497,27 +1477,27 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "telescopio-infantil",
-            "titulo": "Telescopio Astronómico Portátil Daza F36060 Con Trípode",
-            "descripcion": "Telescopio refractor portátil con trípode y oculares intercambiables para observar la Luna y despertar curiosidad astronómica.",
+            "titulo": "Telescopio Catalejo Infantil Galileo F300x30 Con Trípode",
+            "descripcion": "Telescopio Galileo liviano y con trípode, pensado para que los chicos den sus primeros vistazos a la Luna y al paisaje.",
             "ocasiones": [
                 "reyes",
                 "parece-caro"
             ],
-            "precio_aprox": 66891,
+            "precio_aprox": 48699,
             "emoji": "🔭",
-            "imagen": "/img/productos/telescopio-infantil.webp",
-            "link_afiliado": "https://meli.la/2eezqMn",
+            "imagen": "/img/productos/telescopio-infantil-2.webp",
+            "link_afiliado": "https://meli.la/1DcUScz",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "2 cuotas sin interés",
-            "rating": 4.6,
+            "cuotas": "",
+            "rating": 4.4,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "arco-futbol-plegable",
@@ -1527,7 +1507,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 66347,
+            "precio_aprox": 99999,
             "emoji": "🥅",
             "imagen": "/img/productos/arco-futbol-plegable.webp",
             "link_afiliado": "https://meli.la/1yV455L",
@@ -1537,26 +1517,26 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.9,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "camara-fotos-infantil",
-            "titulo": "Cámara Infantil Electroland Y300 Fotos + Impresión Instantánea",
-            "descripcion": "Cámara infantil con video HD e impresión térmica instantánea sin tinta para sacar fotos y llevarse recuerdos en papel al toque.",
+            "titulo": "Cámara De Fotos Infantil Con Impresora Térmica Veoquiero Celeste",
+            "descripcion": "Cámara infantil que graba video e imprime las fotos al instante en papel térmico, sin tinta, para llevarse el recuerdo en el momento.",
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 37799,
+            "precio_aprox": 44999,
             "emoji": "📷",
-            "imagen": "/img/productos/camara-fotos-infantil.webp",
-            "link_afiliado": "https://meli.la/2hE35Fc",
+            "imagen": "/img/productos/camara-fotos-infantil-2.webp",
+            "link_afiliado": "https://meli.la/1PHWQra",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.8,
+            "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "patines-roller-infantil",
@@ -1565,7 +1545,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 51471,
+            "precio_aprox": 98999,
             "emoji": "🛼",
             "imagen": "/img/productos/patines-roller-infantil.webp",
             "link_afiliado": "https://meli.la/2NG2KcS",
@@ -1575,7 +1555,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "inflable-flamenco-pileta",
@@ -1594,7 +1574,7 @@
             "cuotas": "",
             "rating": 5,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "lona-playera-impermeable",
@@ -1614,27 +1594,27 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "ventilador-portatil-usb",
-            "titulo": "Ventilador Portátil USB Dehuka Recargable 3 Velocidades",
-            "descripcion": "Ventilador de mano recargable por USB con 3 velocidades y gancho plegable para llevar en la mochila, playa o escritorio.",
+            "titulo": "Mini Ventilador Portátil Recargable 3 Velocidades Blanco",
+            "descripcion": "Ventilador de mesa recargable por USB con 3 velocidades y hasta 4 horas de autonomía, para el escritorio, la carpa o la mesa de luz.",
             "ocasiones": [
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 12453,
+            "precio_aprox": 22523,
             "emoji": "🌬️",
-            "imagen": "/img/productos/ventilador-portatil-usb.webp",
-            "link_afiliado": "https://meli.la/322c6we",
+            "imagen": "/img/productos/ventilador-portatil-usb-2.webp",
+            "link_afiliado": "https://meli.la/1BgTPpJ",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.8,
+            "rating": 4.7,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "aro-basquet-pileta",
@@ -1654,7 +1634,7 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "gorra-sombrero-uv",
@@ -1673,7 +1653,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "afilador-cuchillos-pro",
@@ -1693,7 +1673,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "cubiertos-asado-tramontina",
@@ -1703,7 +1683,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 84136,
+            "precio_aprox": 72891,
             "emoji": "🍴",
             "imagen": "/img/productos/cubiertos-asado-tramontina.webp",
             "link_afiliado": "https://meli.la/2kM3pDe",
@@ -1713,7 +1693,7 @@
             "cuotas": "3 cuotas sin interés",
             "rating": 4.9,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "disco-arado-chapa",
@@ -1732,7 +1712,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "set-utensilios-asador",
@@ -1752,7 +1732,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "tabla-pizza-madera",
@@ -1772,7 +1752,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "pava-electrica-corte",
@@ -1781,7 +1761,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 69999,
+            "precio_aprox": 69399,
             "emoji": "🫖",
             "imagen": "/img/productos/pava-electrica-corte.webp",
             "link_afiliado": "https://meli.la/1yFEeWv",
@@ -1791,7 +1771,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.7,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "waflera-mini-electrica",
@@ -1801,7 +1781,7 @@
                 "parece-caro",
                 "reyes"
             ],
-            "precio_aprox": 25307,
+            "precio_aprox": 32999,
             "emoji": "🧇",
             "imagen": "/img/productos/waflera-mini-electrica.webp",
             "link_afiliado": "https://meli.la/1MoZm2D",
@@ -1811,7 +1791,7 @@
             "cuotas": "",
             "rating": 4.6,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "pistola-masajeadora",
@@ -1820,7 +1800,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 61149,
+            "precio_aprox": 61249,
             "emoji": "💆",
             "imagen": "/img/productos/pistola-masajeadora.webp",
             "link_afiliado": "https://meli.la/1wwFYFN",
@@ -1830,7 +1810,7 @@
             "cuotas": "2 cuotas sin interés",
             "rating": 4.8,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "enfriador-botellas-vino",
@@ -1840,7 +1820,7 @@
                 "parece-caro",
                 "parrillero"
             ],
-            "precio_aprox": 17999,
+            "precio_aprox": 19363,
             "emoji": "🍾",
             "imagen": "/img/productos/enfriador-botellas-vino.webp",
             "link_afiliado": "https://meli.la/2UKmMrB",
@@ -1850,27 +1830,47 @@
             "cuotas": "",
             "rating": 4.8,
             "destacado": false,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
         },
         {
             "slug": "proyector-led-portatil",
-            "titulo": "Mini Proyector Fika P8 HD Android Wi-Fi 8000 Lúmenes",
+            "titulo": "Proyector Smart Portátil Netmak HD Hasta 150 Pulgadas NM-PR300",
             "descripcion": "Proyector smart portátil con Android, Wi-Fi, Bluetooth, HDMI y USB para armar cine en casa o en el patio con pantalla gigante.",
             "ocasiones": [
                 "parece-caro",
                 "reyes"
             ],
-            "precio_aprox": 153999,
+            "precio_aprox": 95454,
             "emoji": "📽️",
-            "imagen": "/img/productos/proyector-led-portatil.webp",
-            "link_afiliado": "https://meli.la/19pb6jq",
+            "imagen": "/img/productos/proyector-led-portatil-2.webp",
+            "link_afiliado": "https://meli.la/2USZLRL",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "3 cuotas sin interés",
-            "rating": 4.6,
+            "cuotas": "6 cuotas sin interés",
+            "rating": 4.4,
             "destacado": true,
-            "revisado": "2026-12-04"
+            "revisado": "2026-12-16"
+        },
+        {
+            "slug": "tostadora-electrica",
+            "titulo": "Tostadora Hamilton Beach Plateada 2 Rebanadas 750W",
+            "descripcion": "Tostadora Hamilton Beach con ranuras extra anchas, 7 niveles de tostado y bandeja recoge migas para arrancar la mañana con el pan a punto.",
+            "ocasiones": [
+                "parece-caro",
+                "amigo-invisible"
+            ],
+            "precio_aprox": 32648,
+            "emoji": "🍞",
+            "imagen": "/img/productos/tostadora-electrica.webp",
+            "link_afiliado": "https://meli.la/2AmDVCd",
+            "full": true,
+            "envio_gratis": false,
+            "industria_nacional": false,
+            "cuotas": "",
+            "rating": 4.8,
+            "destacado": false,
+            "revisado": "2026-12-16"
         }
     ],
     "banners": [

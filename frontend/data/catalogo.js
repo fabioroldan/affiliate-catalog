@@ -1,5 +1,5 @@
 /* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/tienda.json — no editar a mano. */
-export const GENERADO = "2026-12-07";
+export const GENERADO = "2026-12-16";
 export const CATALOGO = [
     {
         "slug": "vaso-termico-cervecero",
@@ -9,8 +9,8 @@ export const CATALOGO = [
             "amigo-invisible",
             "parrillero"
         ],
-        "precio": 19138,
-        "precioTexto": "$19.138",
+        "precio": 19137,
+        "precioTexto": "$19.137",
         "presupuesto": "hasta-30000",
         "emoji": "🍺",
         "imagen": "/img/productos/vaso-termico-cervecero.webp",
@@ -21,8 +21,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "valija-arte-pintura",
@@ -31,8 +31,8 @@ export const CATALOGO = [
         "ocasiones": [
             "reyes"
         ],
-        "precio": 22999,
-        "precioTexto": "$22.999",
+        "precio": 22199,
+        "precioTexto": "$22.199",
         "presupuesto": "hasta-30000",
         "emoji": "🖍️",
         "imagen": "/img/productos/valija-arte-pintura.webp",
@@ -43,31 +43,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.7,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "bolso-matero-playero",
-        "titulo": "Morral Matero Madu Ombú Impermeable Porta Termo 1.9L",
-        "descripcion": "Morral matero impermeable con lugar cómodo para termo grande, mate, yerbera y azucarera. Práctico y liviano para la playa, el río o la ruta.",
-        "ocasiones": [
-            "verano",
-            "parrillero"
-        ],
-        "precio": 24089,
-        "precioTexto": "$24.089",
-        "presupuesto": "hasta-30000",
-        "emoji": "👜",
-        "imagen": "/img/productos/bolso-matero-playero.webp",
-        "link": "https://meli.la/19b9aC9",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.7,
-        "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "auriculares-bt-inear",
@@ -77,8 +54,8 @@ export const CATALOGO = [
             "amigo-invisible",
             "verano"
         ],
-        "precio": 24999,
-        "precioTexto": "$24.999",
+        "precio": 26885,
+        "precioTexto": "$26.885",
         "presupuesto": "hasta-30000",
         "emoji": "🎧",
         "imagen": "/img/productos/auriculares-bt-inear.webp",
@@ -89,31 +66,31 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "set-copas-fernet-vino",
-        "titulo": "Set x18 Vasos Copón Rigolleau Gourmet Vidrio 380ml",
-        "descripcion": "Pack por 18 mini copones de vidrio argentino Rigolleau (380 ml): los favoritos para fernet, gin, vino o mesa grande de domingo, #1 en ventas.",
+        "slug": "bolso-matero-playero",
+        "titulo": "Morral Matero Madu Ombú Impermeable Porta Termo 1.9L",
+        "descripcion": "Morral matero impermeable con lugar cómodo para termo grande, mate, yerbera y azucarera. Práctico y liviano para la playa, el río o la ruta.",
         "ocasiones": [
-            "parrillero",
-            "amigo-invisible"
+            "verano",
+            "parrillero"
         ],
-        "precio": 29201,
-        "precioTexto": "$29.201",
+        "precio": 29699,
+        "precioTexto": "$29.699",
         "presupuesto": "hasta-30000",
-        "emoji": "🥃",
-        "imagen": "/img/productos/set-copas-fernet-vino.webp",
-        "link": "https://meli.la/27oosN3",
+        "emoji": "👜",
+        "imagen": "/img/productos/bolso-matero-playero.webp",
+        "link": "https://meli.la/19b9aC9",
         "full": true,
         "envioGratis": false,
-        "industriaNacional": true,
+        "industriaNacional": false,
         "cuotas": "",
-        "rating": 4.8,
+        "rating": 4.7,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "plancheta-dos-hornallas",
@@ -123,8 +100,8 @@ export const CATALOGO = [
             "parrillero",
             "parece-caro"
         ],
-        "precio": 42000,
-        "precioTexto": "$42.000",
+        "precio": 30849,
+        "precioTexto": "$30.849",
         "presupuesto": "hasta-60000",
         "emoji": "🍳",
         "imagen": "/img/productos/plancheta-dos-hornallas.webp",
@@ -135,8 +112,53 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "difusor-aromatico-led",
+        "titulo": "Difusor Aromaterapia Ultrasónico Gadnic Base Símil Bamboo 300ml Autonomía 18 Horas 7 Luces LED Temporizador Niebla Regulable Apagado Automático Control Remoto",
+        "descripcion": "Humidificador Gadnic símil bambú con control remoto y 7 luces LED que perfuma y ambienta cualquier living como de spa.",
+        "ocasiones": [
+            "parece-caro"
+        ],
+        "precio": 31347,
+        "precioTexto": "$31.347",
+        "presupuesto": "hasta-60000",
+        "emoji": "🌿",
+        "imagen": "/img/productos/difusor-aromatico-led.webp",
+        "link": "https://meli.la/23zWtKJ",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "12 cuotas sin interés",
+        "rating": 4.7,
+        "destacado": true,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "set-copas-fernet-vino",
+        "titulo": "Set x24 Vasos Mini Copón Rigolleau Gourmet Vidrio 380ml",
+        "descripcion": "Pack por 24 mini copones de vidrio argentino Rigolleau (380 ml): los favoritos para fernet, gin, vino o mesa grande de domingo.",
+        "ocasiones": [
+            "parrillero",
+            "amigo-invisible"
+        ],
+        "precio": 40052,
+        "precioTexto": "$40.052",
+        "presupuesto": "hasta-60000",
+        "emoji": "🥃",
+        "imagen": "/img/productos/set-copas-fernet-vino.webp",
+        "link": "https://meli.la/2Rg4jsx",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": true,
+        "cuotas": "",
+        "rating": 4.8,
+        "destacado": true,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "juego-mesa-teg-clasico",
@@ -146,8 +168,8 @@ export const CATALOGO = [
             "reyes",
             "verano"
         ],
-        "precio": 44550,
-        "precioTexto": "$44.550",
+        "precio": 41550,
+        "precioTexto": "$41.550",
         "presupuesto": "hasta-60000",
         "emoji": "♟️",
         "imagen": "/img/productos/juego-mesa-teg-clasico.webp",
@@ -158,8 +180,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.9,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "jenga-torre-madera",
@@ -181,53 +203,30 @@ export const CATALOGO = [
         "cuotas": "6 cuotas sin interés",
         "rating": 4.9,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "difusor-aromatico-led",
-        "titulo": "Difusor Aromaterapia Ultrasónico Gadnic Base Símil Bamboo 300ml Autonomía 18 Horas 7 Luces LED Temporizador Niebla Regulable Apagado Automático Control Remoto",
-        "descripcion": "Humidificador Gadnic símil bambú con control remoto y 7 luces LED que perfuma y ambienta cualquier living como de spa.",
+        "slug": "auto-control-remoto",
+        "titulo": "Auto Buggy A Control Remoto Todo Terreno 1:16 Batería Recargable Y Luces Led",
+        "descripcion": "Buggy todo terreno recargable con luces LED que llega a 20 km/h, para que se vuelvan locos en Reyes desde el minuto uno. El control usa 2 pilas AA que no vienen incluidas.",
         "ocasiones": [
-            "parece-caro"
+            "reyes"
         ],
-        "precio": 48849,
-        "precioTexto": "$48.849",
+        "precio": 50864,
+        "precioTexto": "$50.864",
         "presupuesto": "hasta-60000",
-        "emoji": "🌿",
-        "imagen": "/img/productos/difusor-aromatico-led.webp",
-        "link": "https://meli.la/23zWtKJ",
+        "emoji": "🚙",
+        "imagen": "/img/productos/auto-control-remoto-2.webp",
+        "link": "https://meli.la/2TwwaBC",
         "full": true,
         "envioGratis": true,
         "industriaNacional": false,
-        "cuotas": "12 cuotas sin interés",
-        "rating": 4.7,
+        "cuotas": "2 cuotas sin interés",
+        "rating": 4.6,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "mini-aspiradora-auto",
-        "titulo": "Aspiradora De Mano Gadnic Inalámbrica 120W USB Auto y Hogar",
-        "descripcion": "Inalámbrica recargable por USB con filtro HEPA lavable, 9000Pa de succión y boquillas incluidas: un golazo práctico para el auto, sillones y teclados.",
-        "ocasiones": [
-            "parece-caro",
-            "amigo-invisible"
-        ],
-        "precio": 50592,
-        "precioTexto": "$50.592",
-        "presupuesto": "hasta-60000",
-        "emoji": "🚗",
-        "imagen": "/img/productos/mini-aspiradora-auto.webp",
-        "link": "https://meli.la/1upajA1",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "Cuotas sin interés",
-        "rating": 4.5,
-        "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "tabla-picada-giratoria",
@@ -249,54 +248,31 @@ export const CATALOGO = [
         "cuotas": "Cuotas sin interés",
         "rating": 4.8,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "monopatin-infantil-led",
-        "titulo": "Monopatín Infantil Gadnic 3 Ruedas Con Luces LED Regulable",
-        "descripcion": "Clásico infalible de Reyes: tres ruedas estables con luces LED, manubrio regulable en altura y freno trasero para salir a rodar todo el verano.",
+        "slug": "mini-aspiradora-auto",
+        "titulo": "Aspiradora De Mano Gadnic Inalámbrica 120W USB Auto y Hogar",
+        "descripcion": "Inalámbrica recargable por USB con filtro HEPA lavable, 9000Pa de succión y boquillas incluidas: un golazo práctico para el auto, sillones y teclados.",
         "ocasiones": [
-            "reyes",
-            "verano"
+            "parece-caro",
+            "amigo-invisible"
         ],
-        "precio": 53599,
-        "precioTexto": "$53.599",
+        "precio": 52288,
+        "precioTexto": "$52.288",
         "presupuesto": "hasta-60000",
-        "emoji": "🛴",
-        "imagen": "/img/productos/monopatin-infantil-led.webp",
-        "link": "https://meli.la/2wRMLKz",
+        "emoji": "🚗",
+        "imagen": "/img/productos/mini-aspiradora-auto.webp",
+        "link": "https://meli.la/1upajA1",
         "full": true,
         "envioGratis": true,
         "industriaNacional": false,
         "cuotas": "Cuotas sin interés",
-        "rating": 4.6,
+        "rating": 4.5,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "bloques-magneticos",
-        "titulo": "Bloques Magnéticos Para Armar 100 Piezas Construcción Tiles 100",
-        "descripcion": "Cien piezas imantadas traslúcidas que enganchan a grandes y chicos armando castillos y pistas sin pantallas.",
-        "ocasiones": [
-            "reyes",
-            "parece-caro"
-        ],
-        "precio": 53900,
-        "precioTexto": "$53.900",
-        "presupuesto": "hasta-60000",
-        "emoji": "🧲",
-        "imagen": "/img/productos/bloques-magneticos.webp",
-        "link": "https://meli.la/28UWWnV",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "2 cuotas sin interés de $26.950",
-        "rating": 5,
-        "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "prensa-francesa-cafe",
@@ -318,8 +294,8 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.9,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "pistola-masajeadora",
@@ -328,8 +304,8 @@ export const CATALOGO = [
         "ocasiones": [
             "parece-caro"
         ],
-        "precio": 61149,
-        "precioTexto": "$61.149",
+        "precio": 61249,
+        "precioTexto": "$61.249",
         "presupuesto": "mas-60000",
         "emoji": "💆",
         "imagen": "/img/productos/pistola-masajeadora.webp",
@@ -340,31 +316,31 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.8,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "parlante-bluetooth-agua",
-        "titulo": "Parlante Portátil Anker Soundcore Select 3 Bluetooth 16W BassUp IPX7 Resistente al Agua y Polvo Batería Hasta 20 Horas USB-C PartyCast, Negro",
-        "descripcion": "Parlante Anker sumergible con 20 horas de batería y graves potentes para musicalizar la pileta o la playa sin miedo.",
+        "slug": "bloques-magneticos",
+        "titulo": "Bloques Magnéticos Para Armar 100 Piezas Construcción Tiles 100",
+        "descripcion": "Cien piezas imantadas traslúcidas que enganchan a grandes y chicos armando castillos y pistas sin pantallas.",
         "ocasiones": [
-            "verano",
+            "reyes",
             "parece-caro"
         ],
-        "precio": 64999,
-        "precioTexto": "$64.999",
+        "precio": 63049,
+        "precioTexto": "$63.049",
         "presupuesto": "mas-60000",
-        "emoji": "🔊",
-        "imagen": "/img/productos/parlante-bluetooth-agua.webp",
-        "link": "https://meli.la/1SRYHhY",
+        "emoji": "🧲",
+        "imagen": "/img/productos/bloques-magneticos.webp",
+        "link": "https://meli.la/28UWWnV",
         "full": true,
         "envioGratis": true,
         "industriaNacional": false,
         "cuotas": "2 cuotas sin interés",
-        "rating": 4.9,
+        "rating": 5,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "set-cuchillos-cocina",
@@ -374,8 +350,8 @@ export const CATALOGO = [
             "parece-caro",
             "parrillero"
         ],
-        "precio": 65986,
-        "precioTexto": "$65.986",
+        "precio": 65985,
+        "precioTexto": "$65.985",
         "presupuesto": "mas-60000",
         "emoji": "🔪",
         "imagen": "/img/productos/set-cuchillos-cocina.webp",
@@ -386,30 +362,8 @@ export const CATALOGO = [
         "cuotas": "6 cuotas sin interés",
         "rating": 4.9,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "auto-control-remoto",
-        "titulo": "Auto A Radio Control Remoto Libercam RAUT-50 Todo Terreno 4x4 Ruedas Intercambiables Luz Led Batería Recargable",
-        "descripcion": "Un 4x4 recargable con luces LED y ruedas intercambiables para que se vuelvan locos en Reyes desde el minuto uno.",
-        "ocasiones": [
-            "reyes"
-        ],
-        "precio": 69999,
-        "precioTexto": "$69.999",
-        "presupuesto": "mas-60000",
-        "emoji": "🚙",
-        "imagen": "/img/productos/auto-control-remoto.webp",
-        "link": "https://meli.la/2ecYTHf",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "2 cuotas sin interés de $34.999",
-        "rating": 4.5,
-        "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "pava-electrica-corte",
@@ -418,8 +372,8 @@ export const CATALOGO = [
         "ocasiones": [
             "parece-caro"
         ],
-        "precio": 69999,
-        "precioTexto": "$69.999",
+        "precio": 69399,
+        "precioTexto": "$69.399",
         "presupuesto": "mas-60000",
         "emoji": "🫖",
         "imagen": "/img/productos/pava-electrica-corte.webp",
@@ -430,8 +384,8 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.7,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "cubiertos-asado-tramontina",
@@ -441,8 +395,8 @@ export const CATALOGO = [
             "parrillero",
             "parece-caro"
         ],
-        "precio": 84136,
-        "precioTexto": "$84.136",
+        "precio": 72891,
+        "precioTexto": "$72.891",
         "presupuesto": "mas-60000",
         "emoji": "🍴",
         "imagen": "/img/productos/cubiertos-asado-tramontina.webp",
@@ -453,8 +407,77 @@ export const CATALOGO = [
         "cuotas": "3 cuotas sin interés",
         "rating": 4.9,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "parlante-bluetooth-agua",
+        "titulo": "Parlante Portátil Anker Soundcore Select 3 Bluetooth 16W BassUp IPX7 Resistente al Agua y Polvo Batería Hasta 20 Horas USB-C PartyCast, Negro",
+        "descripcion": "Parlante Anker sumergible con 20 horas de batería y graves potentes para musicalizar la pileta o la playa sin miedo.",
+        "ocasiones": [
+            "verano",
+            "parece-caro"
+        ],
+        "precio": 72999,
+        "precioTexto": "$72.999",
+        "presupuesto": "mas-60000",
+        "emoji": "🔊",
+        "imagen": "/img/productos/parlante-bluetooth-agua.webp",
+        "link": "https://meli.la/1SRYHhY",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "2 cuotas sin interés",
+        "rating": 4.9,
+        "destacado": true,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "monopatin-infantil-led",
+        "titulo": "Monopatín Infantil Gadnic 3 Ruedas Con Luces LED Regulable",
+        "descripcion": "Clásico infalible de Reyes: tres ruedas estables con luces LED, manubrio regulable en altura y freno trasero para salir a rodar todo el verano.",
+        "ocasiones": [
+            "reyes",
+            "verano"
+        ],
+        "precio": 89999,
+        "precioTexto": "$89.999",
+        "presupuesto": "mas-60000",
+        "emoji": "🛴",
+        "imagen": "/img/productos/monopatin-infantil-led.webp",
+        "link": "https://meli.la/2wRMLKz",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "Cuotas sin interés",
+        "rating": 4.6,
+        "destacado": true,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "proyector-led-portatil",
+        "titulo": "Proyector Smart Portátil Netmak HD Hasta 150 Pulgadas NM-PR300",
+        "descripcion": "Proyector smart portátil con Android, Wi-Fi, Bluetooth, HDMI y USB para armar cine en casa o en el patio con pantalla gigante.",
+        "ocasiones": [
+            "parece-caro",
+            "reyes"
+        ],
+        "precio": 95454,
+        "precioTexto": "$95.454",
+        "presupuesto": "mas-60000",
+        "emoji": "📽️",
+        "imagen": "/img/productos/proyector-led-portatil-2.webp",
+        "link": "https://meli.la/2USZLRL",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "6 cuotas sin interés",
+        "rating": 4.4,
+        "destacado": true,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "reposera-plegable",
@@ -475,31 +498,8 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.8,
         "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "proyector-led-portatil",
-        "titulo": "Mini Proyector Fika P8 HD Android Wi-Fi 8000 Lúmenes",
-        "descripcion": "Proyector smart portátil con Android, Wi-Fi, Bluetooth, HDMI y USB para armar cine en casa o en el patio con pantalla gigante.",
-        "ocasiones": [
-            "parece-caro",
-            "reyes"
-        ],
-        "precio": 153999,
-        "precioTexto": "$153.999",
-        "presupuesto": "mas-60000",
-        "emoji": "📽️",
-        "imagen": "/img/productos/proyector-led-portatil.webp",
-        "link": "https://meli.la/19pb6jq",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "3 cuotas sin interés",
-        "rating": 4.6,
-        "destacado": true,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "pizarra-magica-lcd",
@@ -509,8 +509,8 @@ export const CATALOGO = [
             "reyes",
             "amigo-invisible"
         ],
-        "precio": 4749,
-        "precioTexto": "$4.749",
+        "precio": 4999,
+        "precioTexto": "$4.999",
         "presupuesto": "hasta-15000",
         "emoji": "🎨",
         "imagen": "/img/productos/pizarra-magica-lcd.webp",
@@ -521,31 +521,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "molde-hielo-esferico",
-        "titulo": "Cubetera Newtek Silicona Apto Freezer Hielera Hielo 24 Cubitos Ideal Fiestas Verano Repuestos Apilables Moldes Bandejas Contenedor Libre Bpa Resistentes Flexibles",
-        "descripcion": "Cubetera flexible de silicona con 24 hielos que se desmoldan al toque para no quedarte nunca corto en los brindis.",
-        "ocasiones": [
-            "amigo-invisible",
-            "parece-caro"
-        ],
-        "precio": 6649,
-        "precioTexto": "$6.649",
-        "presupuesto": "hasta-15000",
-        "emoji": "🧊",
-        "imagen": "/img/productos/molde-hielo-esferico.webp",
-        "link": "https://meli.la/2paU4Yr",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.7,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "termometro-digital-cocina",
@@ -555,8 +532,8 @@ export const CATALOGO = [
             "parrillero",
             "parece-caro"
         ],
-        "precio": 6699,
-        "precioTexto": "$6.699",
+        "precio": 6796,
+        "precioTexto": "$6.796",
         "presupuesto": "hasta-15000",
         "emoji": "🌡️",
         "imagen": "/img/productos/termometro-digital-cocina.webp",
@@ -567,8 +544,31 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "molde-hielo-esferico",
+        "titulo": "Cubetera Newtek Silicona Apto Freezer Hielera Hielo 24 Cubitos Ideal Fiestas Verano Repuestos Apilables Moldes Bandejas Contenedor Libre Bpa Resistentes Flexibles",
+        "descripcion": "Cubetera flexible de silicona con 24 hielos que se desmoldan al toque para no quedarte nunca corto en los brindis.",
+        "ocasiones": [
+            "amigo-invisible",
+            "parece-caro"
+        ],
+        "precio": 6999,
+        "precioTexto": "$6.999",
+        "presupuesto": "hasta-15000",
+        "emoji": "🧊",
+        "imagen": "/img/productos/molde-hielo-esferico.webp",
+        "link": "https://meli.la/2paU4Yr",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.7,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "cubo-rubik-magnetico",
@@ -590,30 +590,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "toallon-microfibra-playa",
-        "titulo": "Toallon De Secado Rapido Grande Microfibra Gamuzada Playero 80x130cm Con Bolsita De Viaje",
-        "descripcion": "Toallón liviano de microfibra 80x130 cm que seca rapidísimo y entra en su bolsita compacta para mochila o bolso de playa.",
-        "ocasiones": [
-            "verano"
-        ],
-        "precio": 8043,
-        "precioTexto": "$8.043",
-        "presupuesto": "hasta-15000",
-        "emoji": "🏖️",
-        "imagen": "/img/productos/toallon-microfibra-playa.webp",
-        "link": "https://meli.la/2miP6QF",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.8,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "balanza-digital-cocina",
@@ -635,76 +613,30 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "soporte-celular-escritorio",
-        "titulo": "Soporte Celular Escritorio Aluminio Plegable Baires4",
-        "descripcion": "Soporte regulable y plegable con terminación metálica sobria: queda prolijo en cualquier escritorio y resuelve videollamadas o series por poca plata.",
+        "slug": "toallon-microfibra-playa",
+        "titulo": "Toallón Microfibra Secado Rápido Playero 80x160 Gigante",
+        "descripcion": "Toallón liviano de microfibra de 80x160 cm que seca rapidísimo y entra en su bolsita compacta para la mochila o el bolso de playa.",
         "ocasiones": [
-            "amigo-invisible",
-            "parece-caro"
+            "verano"
         ],
-        "precio": 9608,
-        "precioTexto": "$9.608",
+        "precio": 9437,
+        "precioTexto": "$9.437",
         "presupuesto": "hasta-15000",
-        "emoji": "📱",
-        "imagen": "/img/productos/soporte-celular-escritorio.webp",
-        "link": "https://meli.la/1H11A93",
+        "emoji": "🏖️",
+        "imagen": "/img/productos/toallon-microfibra-playa-2.webp",
+        "link": "https://meli.la/13rGBsi",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "lampara-atardecer-sunset",
-        "titulo": "Lampara Proyector Atardecer C/remoto Usb 16 Colores Efectos",
-        "descripcion": "Velador proyector Sunset USB con control remoto y 16 tonos cálidos/RGB: cambia la onda del cuarto o fondo de fotos al instante por menos de $10 mil.",
-        "ocasiones": [
-            "parece-caro"
-        ],
-        "precio": 9790,
-        "precioTexto": "$9.790",
-        "presupuesto": "hasta-15000",
-        "emoji": "🌅",
-        "imagen": "/img/productos/lampara-atardecer-sunset.webp",
-        "link": "https://meli.la/2V6RE56",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "lampara-velador-tactil",
-        "titulo": "Lámpara Velador Diamond Recta Led Recargable Táctil Rgb Cristal",
-        "descripcion": "Velador cristal táctil inalámbrico con reflejos LED que transforma la mesa de luz por una fracción de lo que parece salir.",
-        "ocasiones": [
-            "parece-caro",
-            "amigo-invisible"
-        ],
-        "precio": 11000,
-        "precioTexto": "$11.000",
-        "presupuesto": "hasta-15000",
-        "emoji": "💡",
-        "imagen": "/img/productos/lampara-velador-tactil.webp",
-        "link": "https://meli.la/1H316VG",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "espumador-leche-regalo",
@@ -714,8 +646,8 @@ export const CATALOGO = [
             "amigo-invisible",
             "parece-caro"
         ],
-        "precio": 12199,
-        "precioTexto": "$12.199",
+        "precio": 9759,
+        "precioTexto": "$9.759",
         "presupuesto": "hasta-15000",
         "emoji": "☕",
         "imagen": "/img/productos/espumador-leche-regalo.webp",
@@ -726,75 +658,54 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "ventilador-portatil-usb",
-        "titulo": "Ventilador Portátil USB Dehuka Recargable 3 Velocidades",
-        "descripcion": "Ventilador de mano recargable por USB con 3 velocidades y gancho plegable para llevar en la mochila, playa o escritorio.",
+        "slug": "soporte-celular-escritorio",
+        "titulo": "Soporte Celular Escritorio Aluminio Plegable Baires4",
+        "descripcion": "Soporte regulable y plegable con terminación metálica sobria: queda prolijo en cualquier escritorio y resuelve videollamadas o series por poca plata.",
         "ocasiones": [
-            "verano",
-            "amigo-invisible"
+            "amigo-invisible",
+            "parece-caro"
         ],
-        "precio": 12453,
-        "precioTexto": "$12.453",
+        "precio": 9866,
+        "precioTexto": "$9.866",
         "presupuesto": "hasta-15000",
-        "emoji": "🌬️",
-        "imagen": "/img/productos/ventilador-portatil-usb.webp",
-        "link": "https://meli.la/322c6we",
+        "emoji": "📱",
+        "imagen": "/img/productos/soporte-celular-escritorio.webp",
+        "link": "https://meli.la/1H11A93",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "brasero-mesa-parrilla",
-        "titulo": "Kit Parrillero Fierro 100% Argento Mango Reforzado 2 Piezas",
-        "descripcion": "Pala y atizador bien criollos con mango reforzado para dominar las brasas sin quemarse ni un pelo.",
+        "slug": "lampara-velador-tactil",
+        "titulo": "Lámpara Velador Diamond Recta Led Recargable Táctil Rgb Cristal",
+        "descripcion": "Velador cristal táctil inalámbrico con reflejos LED que transforma la mesa de luz por una fracción de lo que parece salir.",
         "ocasiones": [
-            "parrillero"
+            "parece-caro",
+            "amigo-invisible"
         ],
-        "precio": 13153,
-        "precioTexto": "$13.153",
+        "precio": 10988,
+        "precioTexto": "$10.988",
         "presupuesto": "hasta-15000",
-        "emoji": "🥩",
-        "imagen": "/img/productos/brasero-mesa-parrilla.webp",
-        "link": "https://meli.la/2waACfK",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": true,
-        "cuotas": "",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "paletas-playa-madera",
-        "titulo": "Juego De Catch Ball GMP Dos Raquetas Y Pelota Playa",
-        "descripcion": "Dos raquetas con abrojo y pelota para jugar en la arena, la pileta o el parque sin andar corriendo atrás de la pelotita.",
-        "ocasiones": [
-            "verano"
-        ],
-        "precio": 13155,
-        "precioTexto": "$13.155",
-        "presupuesto": "hasta-15000",
-        "emoji": "🏓",
-        "imagen": "/img/productos/paletas-playa-madera.webp",
-        "link": "https://meli.la/1xubTnS",
+        "emoji": "💡",
+        "imagen": "/img/productos/lampara-velador-tactil.webp",
+        "link": "https://meli.la/1H316VG",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "colchoneta-pileta-dona",
@@ -816,8 +727,30 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "brasero-mesa-parrilla",
+        "titulo": "Kit Parrillero Fierro 100% Argento Mango Reforzado 2 Piezas",
+        "descripcion": "Pala y atizador bien criollos con mango reforzado para dominar las brasas sin quemarse ni un pelo.",
+        "ocasiones": [
+            "parrillero"
+        ],
+        "precio": 13582,
+        "precioTexto": "$13.582",
+        "presupuesto": "hasta-15000",
+        "emoji": "🥩",
+        "imagen": "/img/productos/brasero-mesa-parrilla.webp",
+        "link": "https://meli.la/2waACfK",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": true,
+        "cuotas": "",
+        "rating": 4.6,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "encendedor-soplete-cocina",
@@ -839,12 +772,12 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "aro-luz-led-selfie",
-        "titulo": "Aro De Luz Led 26 Cm Con Trípode 2 Metros Negro",
+        "titulo": "Aro De Luz Led Bodeltec 26 Cm Con Trípode 2 Metros",
         "descripcion": "Kit completo con aro de 26 cm, soporte para celular y trípode extensible hasta 2 metros. Muy pedido para fotos, videollamadas y redes sin gastar de más.",
         "ocasiones": [
             "amigo-invisible",
@@ -855,15 +788,15 @@ export const CATALOGO = [
         "presupuesto": "hasta-15000",
         "emoji": "📸",
         "imagen": "/img/productos/aro-luz-led-selfie.webp",
-        "link": "https://meli.la/114N6LZ",
+        "link": "https://meli.la/2brwjGm",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
-        "rating": 4.7,
+        "rating": 4.5,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "provoletara-hierro",
@@ -885,8 +818,30 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "lampara-atardecer-sunset",
+        "titulo": "Lampara Proyector Atardecer C/remoto Usb 16 Colores Efectos",
+        "descripcion": "Velador proyector Sunset USB con control remoto y 16 tonos cálidos/RGB: cambia la onda del cuarto o fondo de fotos al instante.",
+        "ocasiones": [
+            "parece-caro"
+        ],
+        "precio": 15281,
+        "precioTexto": "$15.281",
+        "presupuesto": "hasta-30000",
+        "emoji": "🌅",
+        "imagen": "/img/productos/lampara-atardecer-sunset.webp",
+        "link": "https://meli.la/2V6RE56",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.6,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "destapador-pared-madera",
@@ -908,31 +863,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "pelota-futbol-oficial",
-        "titulo": "Pelota De Futbol N5 420gr Costura Reforzada Estrella",
-        "descripcion": "Pelota N°5 reglamentaria de 420 g con costura reforzada, lista para estrenar en la plaza, la cancha o la playa.",
-        "ocasiones": [
-            "reyes",
-            "verano"
-        ],
-        "precio": 16000,
-        "precioTexto": "$16.000",
-        "presupuesto": "hasta-30000",
-        "emoji": "⚽",
-        "imagen": "/img/productos/pelota-futbol-oficial.webp",
-        "link": "https://meli.la/2jwN4yZ",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.8,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "sacacorchos-electrico",
@@ -942,8 +874,8 @@ export const CATALOGO = [
             "parece-caro",
             "parrillero"
         ],
-        "precio": 16699,
-        "precioTexto": "$16.699",
+        "precio": 16129,
+        "precioTexto": "$16.129",
         "presupuesto": "hasta-30000",
         "emoji": "🍷",
         "imagen": "/img/productos/sacacorchos-electrico.webp",
@@ -954,8 +886,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "juego-uno-cartas",
@@ -977,8 +909,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "juego-cartas-previa",
@@ -1000,31 +932,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "enfriador-botellas-vino",
-        "titulo": "Frapera Hielera Crystal Rock Acero Inoxidable 4L Con Aro",
-        "descripcion": "Frapera de 4 litros terminación plateada con aros decorativos para mantener vinos y espumantes bien fríos en la mesa.",
-        "ocasiones": [
-            "parece-caro",
-            "parrillero"
-        ],
-        "precio": 17999,
-        "precioTexto": "$17.999",
-        "presupuesto": "hasta-30000",
-        "emoji": "🍾",
-        "imagen": "/img/productos/enfriador-botellas-vino.webp",
-        "link": "https://meli.la/2UKmMrB",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.8,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "cartas-poker-lata",
@@ -1046,8 +955,31 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 5,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "enfriador-botellas-vino",
+        "titulo": "Frapera Hielera Crystal Rock Acero Inoxidable 4L Con Aro",
+        "descripcion": "Frapera de 4 litros terminación plateada con aros decorativos para mantener vinos y espumantes bien fríos en la mesa.",
+        "ocasiones": [
+            "parece-caro",
+            "parrillero"
+        ],
+        "precio": 19363,
+        "precioTexto": "$19.363",
+        "presupuesto": "hasta-30000",
+        "emoji": "🍾",
+        "imagen": "/img/productos/enfriador-botellas-vino.webp",
+        "link": "https://meli.la/2UKmMrB",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "tira-led-rgb-smart",
@@ -1057,8 +989,8 @@ export const CATALOGO = [
             "parece-caro",
             "reyes"
         ],
-        "precio": 18899,
-        "precioTexto": "$18.899",
+        "precio": 19799,
+        "precioTexto": "$19.799",
         "presupuesto": "hasta-30000",
         "emoji": "🌈",
         "imagen": "/img/productos/tira-led-rgb-smart.webp",
@@ -1069,8 +1001,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "set-herramientas-juguete",
@@ -1091,8 +1023,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.9,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "tabla-pizza-madera",
@@ -1114,8 +1046,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "aro-basquet-pileta",
@@ -1137,31 +1069,76 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "microfono-karaoke-bt",
-        "titulo": "Máquina Karaoke Portátil Veoquiero Parlante RGB + 2 Micrófonos",
-        "descripcion": "Mini parlante Bluetooth con luces RGB y dos micrófonos inalámbricos recargables para armar karaoke en segundos.",
+        "slug": "ventilador-portatil-usb",
+        "titulo": "Mini Ventilador Portátil Recargable 3 Velocidades Blanco",
+        "descripcion": "Ventilador de mesa recargable por USB con 3 velocidades y hasta 4 horas de autonomía, para el escritorio, la carpa o la mesa de luz.",
         "ocasiones": [
-            "reyes",
-            "verano"
+            "verano",
+            "amigo-invisible"
         ],
-        "precio": 21999,
-        "precioTexto": "$21.999",
+        "precio": 22523,
+        "precioTexto": "$22.523",
         "presupuesto": "hasta-30000",
-        "emoji": "🎤",
-        "imagen": "/img/productos/microfono-karaoke-bt.webp",
-        "link": "https://meli.la/2YWqvn2",
+        "emoji": "🌬️",
+        "imagen": "/img/productos/ventilador-portatil-usb-2.webp",
+        "link": "https://meli.la/1BgTPpJ",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
-        "rating": 4.6,
+        "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "botella-termica-1l",
+        "titulo": "Botella Acero Inoxidable Mtl 1 Litro Termica Doble Pared Conserva Frio Calor",
+        "descripcion": "Botella térmica de acero 304 doble pared de 1 litro con tapa hermética y manija para llevar agua helada a todos lados.",
+        "ocasiones": [
+            "verano",
+            "amigo-invisible"
+        ],
+        "precio": 22990,
+        "precioTexto": "$22.990",
+        "presupuesto": "hasta-30000",
+        "emoji": "💧",
+        "imagen": "/img/productos/botella-termica-1l.webp",
+        "link": "https://meli.la/1C38dj5",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.7,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "paletas-playa-madera",
+        "titulo": "Juego De Paletas De Playa De Madera Bel Mormaii Dakota Con Pelota",
+        "descripcion": "Dos paletas de madera con pelota y bolsa, listas para jugar en la arena, la pileta o el parque.",
+        "ocasiones": [
+            "verano"
+        ],
+        "precio": 23151,
+        "precioTexto": "$23.151",
+        "presupuesto": "hasta-30000",
+        "emoji": "🏓",
+        "imagen": "/img/productos/paletas-playa-madera-2.webp",
+        "link": "https://meli.la/1RNYzm1",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.4,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "lona-playera-impermeable",
@@ -1183,8 +1160,99 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "juego-playa-tejo",
+        "titulo": "Juego De Tejo De Goma Para Cualquier Superficie Premium",
+        "descripcion": "Tejos de goma con soporte para transportarlos: se juega en la arena, el pasto o el patio, y arman torneo al instante.",
+        "ocasiones": [
+            "verano",
+            "amigo-invisible"
+        ],
+        "precio": 23844,
+        "precioTexto": "$23.844",
+        "presupuesto": "hasta-30000",
+        "emoji": "🏖️",
+        "imagen": "/img/productos/juego-playa-tejo-2.webp",
+        "link": "https://meli.la/23KyS4F",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.6,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "microfono-karaoke-bt",
+        "titulo": "Máquina Karaoke Portátil Veoquiero Parlante RGB + 2 Micrófonos",
+        "descripcion": "Mini parlante Bluetooth con luces RGB y dos micrófonos inalámbricos recargables para armar karaoke en segundos.",
+        "ocasiones": [
+            "reyes",
+            "verano"
+        ],
+        "precio": 23999,
+        "precioTexto": "$23.999",
+        "presupuesto": "hasta-30000",
+        "emoji": "🎤",
+        "imagen": "/img/productos/microfono-karaoke-bt.webp",
+        "link": "https://meli.la/2YWqvn2",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.6,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "pelota-futbol-oficial",
+        "titulo": "Pelota De Futbol N5 Drb Mundial 2026 Cosida A Mano",
+        "descripcion": "Pelota N°5 con los colores del Mundial 2026 y paneles cosidos a mano, lista para estrenar en la plaza, la cancha o la playa.",
+        "ocasiones": [
+            "reyes",
+            "verano"
+        ],
+        "precio": 24000,
+        "precioTexto": "$24.000",
+        "presupuesto": "hasta-30000",
+        "emoji": "⚽",
+        "imagen": "/img/productos/pelota-futbol-oficial-2.webp",
+        "link": "https://meli.la/1RVVpRG",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "velador-galaxia-luna",
+        "titulo": "Proyector Lámpara Astronauta Galaxia Gadnic 7 Colores Led 5w Blanco",
+        "descripcion": "Astronauta con cabeza articulada y control remoto que llena todo el techo de nebulosas y estrellas al instante.",
+        "ocasiones": [
+            "parece-caro"
+        ],
+        "precio": 24997,
+        "precioTexto": "$24.997",
+        "presupuesto": "hasta-30000",
+        "emoji": "✨",
+        "imagen": "/img/productos/velador-galaxia-luna.webp",
+        "link": "https://meli.la/1TNMSF5",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "lunchera-heladerita-termica",
@@ -1194,8 +1262,8 @@ export const CATALOGO = [
             "verano",
             "amigo-invisible"
         ],
-        "precio": 24749,
-        "precioTexto": "$24.749",
+        "precio": 25739,
+        "precioTexto": "$25.739",
         "presupuesto": "hasta-30000",
         "emoji": "🧊",
         "imagen": "/img/productos/lunchera-heladerita-termica.webp",
@@ -1206,76 +1274,31 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "guante-termico-parrilla",
-        "titulo": "Guantes Térmicos Parrilla Energeneration BGR-1 (Hasta 800°C)",
-        "descripcion": "Par de guantes ignífugos antideslizantes para manipular brasas, planchetas, ollas de hierro y horno de barro sin quemarse.",
+        "slug": "yerbera-azucarera-set",
+        "titulo": "Set Matero Canasta Ecocuero + Yerbera y Azucarera SU MATE",
+        "descripcion": "Industria argentina: canasta matera en ecocuero con yerbera y azucarera con pico vertedor para armar el equipo completo.",
         "ocasiones": [
+            "amigo-invisible",
             "parrillero"
         ],
-        "precio": 24959,
-        "precioTexto": "$24.959",
+        "precio": 25899,
+        "precioTexto": "$25.899",
         "presupuesto": "hasta-30000",
-        "emoji": "🧤",
-        "imagen": "/img/productos/guante-termico-parrilla.webp",
-        "link": "https://meli.la/1DSvRGL",
+        "emoji": "🧉",
+        "imagen": "/img/productos/yerbera-azucarera-set.webp",
+        "link": "https://meli.la/1SDLhAX",
         "full": true,
         "envioGratis": false,
-        "industriaNacional": false,
+        "industriaNacional": true,
         "cuotas": "",
-        "rating": 4.7,
+        "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "botella-termica-1l",
-        "titulo": "Botella Acero Inoxidable Mtl 1 Litro Termica Doble Pared Conserva Frio Calor",
-        "descripcion": "Botella térmica de acero 304 doble pared de 1 litro con tapa hermética y manija para llevar agua helada a todos lados.",
-        "ocasiones": [
-            "verano",
-            "amigo-invisible"
-        ],
-        "precio": 24990,
-        "precioTexto": "$24.990",
-        "presupuesto": "hasta-30000",
-        "emoji": "💧",
-        "imagen": "/img/productos/botella-termica-1l.webp",
-        "link": "https://meli.la/1C38dj5",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.7,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "waflera-mini-electrica",
-        "titulo": "Mini Waflera Eléctrica Suono Antiadherente Teflón",
-        "descripcion": "Mini waflera compacta con placas antiadherentes de teflón, calentamiento rápido e indicador luminoso para desayunos y meriendas.",
-        "ocasiones": [
-            "parece-caro",
-            "reyes"
-        ],
-        "precio": 25307,
-        "precioTexto": "$25.307",
-        "presupuesto": "hasta-30000",
-        "emoji": "🧇",
-        "imagen": "/img/productos/waflera-mini-electrica.webp",
-        "link": "https://meli.la/1MoZm2D",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "delantal-parrillero",
@@ -1297,31 +1320,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "yerbera-azucarera-set",
-        "titulo": "Set Matero Canasta Ecocuero + Yerbera y Azucarera SU MATE",
-        "descripcion": "Industria argentina: canasta matera en ecocuero con yerbera y azucarera con pico vertedor para armar el equipo completo.",
-        "ocasiones": [
-            "amigo-invisible",
-            "parrillero"
-        ],
-        "precio": 26949,
-        "precioTexto": "$26.949",
-        "presupuesto": "hasta-30000",
-        "emoji": "🧉",
-        "imagen": "/img/productos/yerbera-azucarera-set.webp",
-        "link": "https://meli.la/1SDLhAX",
-        "full": true,
-        "envioGratis": false,
-        "industriaNacional": true,
-        "cuotas": "",
-        "rating": 4.8,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "antiparras-snorkel-kit",
@@ -1331,8 +1331,8 @@ export const CATALOGO = [
             "verano",
             "reyes"
         ],
-        "precio": 28397,
-        "precioTexto": "$28.397",
+        "precio": 26799,
+        "precioTexto": "$26.799",
         "presupuesto": "hasta-30000",
         "emoji": "🤿",
         "imagen": "/img/productos/antiparras-snorkel-kit.webp",
@@ -1343,30 +1343,98 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "walkie-talkies-infantiles",
-        "titulo": "Walkie Talkie Niños Baofeng Handy USB + Linterna (Par)",
-        "descripcion": "Par de handies recargables por USB con linterna integrada para jugar en la plaza, el camping o entre habitaciones sin gastar pilas.",
+        "slug": "guante-termico-parrilla",
+        "titulo": "Guantes Térmicos Parrilla Energeneration BGR-1 (Hasta 800°C)",
+        "descripcion": "Par de guantes ignífugos antideslizantes para manipular brasas, planchetas, ollas de hierro y horno de barro sin quemarse.",
         "ocasiones": [
-            "reyes"
+            "parrillero"
         ],
-        "precio": 30689,
-        "precioTexto": "$30.689",
-        "presupuesto": "hasta-60000",
-        "emoji": "📻",
-        "imagen": "/img/productos/walkie-talkies-infantiles.webp",
-        "link": "https://meli.la/2j7wbmp",
+        "precio": 27857,
+        "precioTexto": "$27.857",
+        "presupuesto": "hasta-30000",
+        "emoji": "🧤",
+        "imagen": "/img/productos/guante-termico-parrilla.webp",
+        "link": "https://meli.la/1DSvRGL",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
+        "rating": 4.7,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "especiero-parrillero-kit",
+        "titulo": "Especiero Giratorio 12 Frascos Vidrio y Acero Inoxidable",
+        "descripcion": "Carrusel giratorio en acero inoxidable con 12 frascos de vidrio y tapa dosificadora: ordena todos los condimentos de la parrilla o mesada con pinta premium.",
+        "ocasiones": [
+            "parrillero",
+            "parece-caro"
+        ],
+        "precio": 27998,
+        "precioTexto": "$27.998",
+        "presupuesto": "hasta-30000",
+        "emoji": "🌶️",
+        "imagen": "/img/productos/especiero-parrillero-kit.webp",
+        "link": "https://meli.la/1oshxs6",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "",
         "rating": 4.9,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "tabla-asado-teca",
+        "titulo": "Tabla de Madera Teca con Canaleta 40 x 26.5 cm para Asado y Picada",
+        "descripcion": "Tabla maciza de madera noble con canaleta profunda para trinchar el asado y servir picadas con facha.",
+        "ocasiones": [
+            "parrillero"
+        ],
+        "precio": 28049,
+        "precioTexto": "$28.049",
+        "presupuesto": "hasta-30000",
+        "emoji": "🥩",
+        "imagen": "/img/productos/tabla-asado-teca.webp",
+        "link": "https://meli.la/28sR2Lt",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.6,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "pistola-agua-electrica",
+        "titulo": "Pistola De Agua Eléctrica Automática Con Mira Y Luces Gris Con Naranja",
+        "descripcion": "Dispara ráfagas automáticas con mira y luces LED para ganar cualquier batalla de pileta este verano.",
+        "ocasiones": [
+            "verano",
+            "reyes"
+        ],
+        "precio": 29499,
+        "precioTexto": "$29.499",
+        "presupuesto": "hasta-30000",
+        "emoji": "💦",
+        "imagen": "/img/productos/pistola-agua-electrica.webp",
+        "link": "https://meli.la/16fPoKT",
+        "full": true,
+        "envioGratis": false,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "gorra-sombrero-uv",
@@ -1387,31 +1455,76 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "power-bank-10000",
-        "titulo": "Cargador Portátil Soul Power Bank 10000mAh Carga Rápida",
-        "descripcion": "Batería portátil de 10.000 mAh con carga rápida y cable integrado. El regalo tecnológico que todo el mundo usa desde el primer día.",
+        "slug": "chop-cervecero-esmerilado",
+        "titulo": "Set x2 Copas Cerveceras Stella Artois Vidrio 500ml",
+        "descripcion": "Par de copas Stella Artois originales de 500 ml con borde dorado. Regalo con presencia que levanta cualquier brindis.",
         "ocasiones": [
             "amigo-invisible",
-            "parece-caro"
+            "parrillero"
         ],
-        "precio": 31849,
-        "precioTexto": "$31.849",
+        "precio": 31750,
+        "precioTexto": "$31.750",
         "presupuesto": "hasta-60000",
-        "emoji": "🔋",
-        "imagen": "/img/productos/power-bank-10000.webp",
-        "link": "https://meli.la/2owDzBi",
+        "emoji": "🍻",
+        "imagen": "/img/productos/chop-cervecero-esmerilado.webp",
+        "link": "https://meli.la/1ANfdmP",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "6 cuotas sin interés",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "tostadora-electrica",
+        "titulo": "Tostadora Hamilton Beach Plateada 2 Rebanadas 750W",
+        "descripcion": "Tostadora Hamilton Beach con ranuras extra anchas, 7 niveles de tostado y bandeja recoge migas para arrancar la mañana con el pan a punto.",
+        "ocasiones": [
+            "parece-caro",
+            "amigo-invisible"
+        ],
+        "precio": 32648,
+        "precioTexto": "$32.648",
+        "presupuesto": "hasta-60000",
+        "emoji": "🍞",
+        "imagen": "/img/productos/tostadora-electrica.webp",
+        "link": "https://meli.la/2AmDVCd",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "inflable-gigante",
+        "titulo": "Colchoneta Flotador Inflable Bestway 43028 Color Gris",
+        "descripcion": "El sillón flotador XL con posavasos para tirarte a tomar sol en la pileta con total comodidad.",
+        "ocasiones": [
+            "verano"
+        ],
+        "precio": 32900,
+        "precioTexto": "$32.900",
+        "presupuesto": "hasta-60000",
+        "emoji": "🛟",
+        "imagen": "/img/productos/inflable-gigante.webp",
+        "link": "https://meli.la/2kkNrDG",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.6,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "set-cuchillo-asado",
@@ -1433,8 +1546,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "reloj-despertador-espejo",
@@ -1455,143 +1568,53 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.5,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "pistola-agua-electrica",
-        "titulo": "Pistola De Agua Eléctrica Automática Con Mira Y Luces Gris Con Naranja",
-        "descripcion": "Dispara ráfagas automáticas con mira y luces LED para ganar cualquier batalla de pileta este verano.",
+        "slug": "walkie-talkies-infantiles",
+        "titulo": "Walkie Talkie Niños Baofeng Handy USB + Linterna (Par)",
+        "descripcion": "Par de handies recargables por USB con linterna integrada para jugar en la plaza, el camping o entre habitaciones sin gastar pilas.",
         "ocasiones": [
-            "verano",
             "reyes"
         ],
         "precio": 32999,
         "precioTexto": "$32.999",
         "presupuesto": "hasta-60000",
-        "emoji": "💦",
-        "imagen": "/img/productos/pistola-agua-electrica.webp",
-        "link": "https://meli.la/16fPoKT",
+        "emoji": "📻",
+        "imagen": "/img/productos/walkie-talkies-infantiles.webp",
+        "link": "https://meli.la/2j7wbmp",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
-        "rating": 4.8,
+        "rating": 4.9,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "tabla-asado-teca",
-        "titulo": "Tabla de Madera Teca con Canaleta 40 x 26.5 cm para Asado y Picada",
-        "descripcion": "Tabla maciza de madera noble con canaleta profunda para trinchar el asado y servir picadas con facha.",
+        "slug": "waflera-mini-electrica",
+        "titulo": "Mini Waflera Eléctrica Suono Antiadherente Teflón",
+        "descripcion": "Mini waflera compacta con placas antiadherentes de teflón, calentamiento rápido e indicador luminoso para desayunos y meriendas.",
         "ocasiones": [
-            "parrillero"
+            "parece-caro",
+            "reyes"
         ],
         "precio": 32999,
         "precioTexto": "$32.999",
         "presupuesto": "hasta-60000",
-        "emoji": "🥩",
-        "imagen": "/img/productos/tabla-asado-teca.webp",
-        "link": "https://meli.la/28sR2Lt",
+        "emoji": "🧇",
+        "imagen": "/img/productos/waflera-mini-electrica.webp",
+        "link": "https://meli.la/1MoZm2D",
         "full": true,
         "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "especiero-parrillero-kit",
-        "titulo": "Especiero Giratorio 12 Frascos Vidrio y Acero Inoxidable",
-        "descripcion": "Carrusel giratorio en acero inoxidable con 12 frascos de vidrio y tapa dosificadora: ordena todos los condimentos de la parrilla o mesada con pinta premium.",
-        "ocasiones": [
-            "parrillero",
-            "parece-caro"
-        ],
-        "precio": 33045,
-        "precioTexto": "$33.045",
-        "presupuesto": "hasta-60000",
-        "emoji": "🌶️",
-        "imagen": "/img/productos/especiero-parrillero-kit.webp",
-        "link": "https://meli.la/1oshxs6",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.9,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "velador-galaxia-luna",
-        "titulo": "Proyector Lámpara Astronauta Galaxia Gadnic 7 Colores Led 5w Blanco",
-        "descripcion": "Astronauta con cabeza articulada y control remoto que llena todo el techo de nebulosas y estrellas al instante.",
-        "ocasiones": [
-            "parece-caro"
-        ],
-        "precio": 33835,
-        "precioTexto": "$33.835",
-        "presupuesto": "hasta-60000",
-        "emoji": "✨",
-        "imagen": "/img/productos/velador-galaxia-luna.webp",
-        "link": "https://meli.la/1TNMSF5",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.8,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "chop-cervecero-esmerilado",
-        "titulo": "Set x2 Copas Cerveceras Stella Artois Vidrio 500ml",
-        "descripcion": "Par de copas Stella Artois originales de 500 ml con borde dorado. Regalo con presencia que levanta cualquier brindis.",
-        "ocasiones": [
-            "amigo-invisible",
-            "parrillero"
-        ],
-        "precio": 33950,
-        "precioTexto": "$33.950",
-        "presupuesto": "hasta-60000",
-        "emoji": "🍻",
-        "imagen": "/img/productos/chop-cervecero-esmerilado.webp",
-        "link": "https://meli.la/1ANfdmP",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "6 cuotas sin interés",
-        "rating": 4.8,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "taza-termica-acero",
-        "titulo": "Vaso Térmico Contigo West Loop 3.0 de Acero Inoxidable para Viaje Beige",
-        "descripcion": "Jarro térmico Contigo antiderrame con botón de cierre automático para llevar el café caliente sin manchar ni una gota.",
-        "ocasiones": [
-            "amigo-invisible"
-        ],
-        "precio": 34990,
-        "precioTexto": "$34.990",
-        "presupuesto": "hasta-60000",
-        "emoji": "☕",
-        "imagen": "/img/productos/taza-termica-acero.webp",
-        "link": "https://meli.la/1mL7A9B",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.9,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "slime-fabrica-kit",
@@ -1612,8 +1635,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "inflable-flamenco-pileta",
@@ -1634,53 +1657,54 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 5,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "juego-playa-tejo",
-        "titulo": "Juego Tejo Reglamentario Mdf 18mm Playa 13 Pz + Bolso",
-        "descripcion": "Set completo de tejo reglamentario en madera con bolso incluido para armar torneo al instante en la arena o el parque.",
+        "slug": "power-bank-10000",
+        "titulo": "Cargador Portátil Soul Power Bank 10000mAh Carga Rápida",
+        "descripcion": "Batería portátil de 10.000 mAh con carga rápida y cable integrado. El regalo tecnológico que todo el mundo usa desde el primer día.",
         "ocasiones": [
-            "verano",
-            "amigo-invisible"
+            "amigo-invisible",
+            "parece-caro"
         ],
-        "precio": 37600,
-        "precioTexto": "$37.600",
+        "precio": 37899,
+        "precioTexto": "$37.899",
         "presupuesto": "hasta-60000",
-        "emoji": "🏖️",
-        "imagen": "/img/productos/juego-playa-tejo.webp",
-        "link": "https://meli.la/1xgtipZ",
+        "emoji": "🔋",
+        "imagen": "/img/productos/power-bank-10000.webp",
+        "link": "https://meli.la/2owDzBi",
         "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "camara-fotos-infantil",
-        "titulo": "Cámara Infantil Electroland Y300 Fotos + Impresión Instantánea",
-        "descripcion": "Cámara infantil con video HD e impresión térmica instantánea sin tinta para sacar fotos y llevarse recuerdos en papel al toque.",
-        "ocasiones": [
-            "reyes"
-        ],
-        "precio": 37799,
-        "precioTexto": "$37.799",
-        "presupuesto": "hasta-60000",
-        "emoji": "📷",
-        "imagen": "/img/productos/camara-fotos-infantil.webp",
-        "link": "https://meli.la/2hE35Fc",
-        "full": true,
-        "envioGratis": true,
+        "envioGratis": false,
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "juego-cartas-hdp",
+        "titulo": "Hdp Hasta Donde Puedas Juego De Mesa Cartas",
+        "descripcion": "El clásico argentino de humor negro en cartas que arranca carcajadas en cualquier previa o sobremesa de verano.",
+        "ocasiones": [
+            "amigo-invisible",
+            "verano"
+        ],
+        "precio": 38871,
+        "precioTexto": "$38.871",
+        "presupuesto": "hasta-60000",
+        "emoji": "🎲",
+        "imagen": "/img/productos/juego-cartas-hdp.webp",
+        "link": "https://meli.la/2w2CTBU",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.9,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "mate-acero-termico",
@@ -1702,76 +1726,30 @@ export const CATALOGO = [
         "cuotas": "6 cuotas sin interés",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "juego-cartas-hdp",
-        "titulo": "Hdp Hasta Donde Puedas Juego De Mesa Cartas",
-        "descripcion": "El clásico argentino de humor negro en cartas que arranca carcajadas en cualquier previa o sobremesa de verano.",
+        "slug": "taza-termica-acero",
+        "titulo": "Vaso Térmico Contigo West Loop 3.0 de Acero Inoxidable para Viaje Beige",
+        "descripcion": "Jarro térmico Contigo antiderrame con botón de cierre automático para llevar el café caliente sin manchar ni una gota.",
         "ocasiones": [
-            "amigo-invisible",
-            "verano"
+            "amigo-invisible"
         ],
-        "precio": 40491,
-        "precioTexto": "$40.491",
+        "precio": 40352,
+        "precioTexto": "$40.352",
         "presupuesto": "hasta-60000",
-        "emoji": "🎲",
-        "imagen": "/img/productos/juego-cartas-hdp.webp",
-        "link": "https://meli.la/2w2CTBU",
+        "emoji": "☕",
+        "imagen": "/img/productos/taza-termica-acero.webp",
+        "link": "https://meli.la/1mL7A9B",
         "full": true,
         "envioGratis": true,
         "industriaNacional": false,
         "cuotas": "",
         "rating": 4.9,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "inflable-gigante",
-        "titulo": "Colchoneta Flotador Inflable Bestway 43028 Color Gris",
-        "descripcion": "El sillón flotador XL con posavasos para tirarte a tomar sol en la pileta con total comodidad.",
-        "ocasiones": [
-            "verano"
-        ],
-        "precio": 42990,
-        "precioTexto": "$42.990",
-        "presupuesto": "hasta-60000",
-        "emoji": "🛟",
-        "imagen": "/img/productos/inflable-gigante.webp",
-        "link": "https://meli.la/2kkNrDG",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "set-coctelera-bartender",
-        "titulo": "Set Coctelería Profesional Completo Acero Inoxidable Bartender Kit Coctelera Boston 750ml",
-        "descripcion": "Kit bartender completo en acero inoxidable con coctelera Boston de 750 ml y todos los accesorios para armar tragos en casa.",
-        "ocasiones": [
-            "amigo-invisible",
-            "parece-caro"
-        ],
-        "precio": 42990,
-        "precioTexto": "$42.990",
-        "presupuesto": "hasta-60000",
-        "emoji": "🍸",
-        "imagen": "/img/productos/set-coctelera-bartender.webp",
-        "link": "https://meli.la/2eJ4LjR",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.8,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "taza-magica-termo",
@@ -1792,31 +1770,8 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "drone-mini-infantil",
-        "titulo": "Dron 998 Pro Recargable Camara Dual 4k Wifi Luces Led",
-        "descripcion": "Drone plegable con luces LED, control por app WiFi y cámara dual para regalar una sorpresa que vuela.",
-        "ocasiones": [
-            "reyes",
-            "parece-caro"
-        ],
-        "precio": 44843,
-        "precioTexto": "$44.843",
-        "presupuesto": "hasta-60000",
-        "emoji": "🛸",
-        "imagen": "/img/productos/drone-mini-infantil.webp",
-        "link": "https://meli.la/2HZEE4N",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "",
-        "rating": 4.9,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "afilador-cuchillos-pro",
@@ -1838,8 +1793,30 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "camara-fotos-infantil",
+        "titulo": "Cámara De Fotos Infantil Con Impresora Térmica Veoquiero Celeste",
+        "descripcion": "Cámara infantil que graba video e imprime las fotos al instante en papel térmico, sin tinta, para llevarse el recuerdo en el momento.",
+        "ocasiones": [
+            "reyes"
+        ],
+        "precio": 44999,
+        "precioTexto": "$44.999",
+        "presupuesto": "hasta-60000",
+        "emoji": "📷",
+        "imagen": "/img/productos/camara-fotos-infantil-2.webp",
+        "link": "https://meli.la/1PHWQra",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.7,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "organizador-relojes-alhajero",
@@ -1860,30 +1837,77 @@ export const CATALOGO = [
         "cuotas": "",
         "rating": 4.9,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "patines-roller-infantil",
-        "titulo": "Rollers Gadnic Ajustables Convertibles 2 en 1 Luces + Bolso",
-        "descripcion": "Rollers extensibles convertibles en línea o patín de 4 ruedas con chasis de aluminio, ruedas con luces y bolso incluido.",
+        "slug": "telescopio-infantil",
+        "titulo": "Telescopio Catalejo Infantil Galileo F300x30 Con Trípode",
+        "descripcion": "Telescopio Galileo liviano y con trípode, pensado para que los chicos den sus primeros vistazos a la Luna y al paisaje.",
         "ocasiones": [
-            "reyes"
+            "reyes",
+            "parece-caro"
         ],
-        "precio": 51471,
-        "precioTexto": "$51.471",
+        "precio": 48699,
+        "precioTexto": "$48.699",
         "presupuesto": "hasta-60000",
-        "emoji": "🛼",
-        "imagen": "/img/productos/patines-roller-infantil.webp",
-        "link": "https://meli.la/2NG2KcS",
+        "emoji": "🔭",
+        "imagen": "/img/productos/telescopio-infantil-2.webp",
+        "link": "https://meli.la/1DcUScz",
         "full": true,
         "envioGratis": true,
         "industriaNacional": false,
-        "cuotas": "2 cuotas sin interés",
+        "cuotas": "",
+        "rating": 4.4,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "set-coctelera-bartender",
+        "titulo": "Set Coctelería Profesional Completo Acero Inoxidable Bartender Kit Coctelera Boston 750ml",
+        "descripcion": "Kit bartender completo en acero inoxidable con coctelera Boston de 750 ml y todos los accesorios para armar tragos en casa.",
+        "ocasiones": [
+            "amigo-invisible",
+            "parece-caro"
+        ],
+        "precio": 49989,
+        "precioTexto": "$49.989",
+        "presupuesto": "hasta-60000",
+        "emoji": "🍸",
+        "imagen": "/img/productos/set-coctelera-bartender.webp",
+        "link": "https://meli.la/2eJ4LjR",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "drone-mini-infantil",
+        "titulo": "Dron 998 Pro Recargable Camara Dual 4k Wifi Luces Led",
+        "descripcion": "Drone plegable con luces LED, control por app WiFi y cámara dual para regalar una sorpresa que vuela.",
+        "ocasiones": [
+            "reyes",
+            "parece-caro"
+        ],
+        "precio": 51992,
+        "precioTexto": "$51.992",
+        "presupuesto": "hasta-60000",
+        "emoji": "🛸",
+        "imagen": "/img/productos/drone-mini-infantil.webp",
+        "link": "https://meli.la/2HZEE4N",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "",
+        "rating": 4.9,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "multiherramienta-navaja",
@@ -1893,8 +1917,8 @@ export const CATALOGO = [
             "amigo-invisible",
             "parrillero"
         ],
-        "precio": 53268,
-        "precioTexto": "$53.268",
+        "precio": 53530,
+        "precioTexto": "$53.530",
         "presupuesto": "hasta-60000",
         "emoji": "🛠️",
         "imagen": "/img/productos/multiherramienta-navaja.webp",
@@ -1905,8 +1929,8 @@ export const CATALOGO = [
         "cuotas": "3 cuotas sin interés",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "set-utensilios-asador",
@@ -1928,8 +1952,30 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "pista-autos-infantil",
+        "titulo": "Hot Wheels City Pista De Juguete Ataque De Murciélago Color Multicolor",
+        "descripcion": "Pista Hot Wheels City con lanzador de acrobacias y un murciélago gigante para derribar a toda velocidad.",
+        "ocasiones": [
+            "reyes"
+        ],
+        "precio": 65359,
+        "precioTexto": "$65.359",
+        "presupuesto": "mas-60000",
+        "emoji": "🏎️",
+        "imagen": "/img/productos/pista-autos-infantil.webp",
+        "link": "https://meli.la/23pmEew",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "2 cuotas sin interés",
+        "rating": 4.9,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "molinillo-sal-pimienta",
@@ -1951,98 +1997,8 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.9,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "arco-futbol-plegable",
-        "titulo": "Arco de Fútbol Plegable Gadnic Infantil Con Red y Estacas",
-        "descripcion": "Arco infantil plegable con red, 4 estacas y bolso de guardado para armar la canchita en el patio, la plaza o la playa.",
-        "ocasiones": [
-            "reyes",
-            "verano"
-        ],
-        "precio": 66347,
-        "precioTexto": "$66.347",
-        "presupuesto": "mas-60000",
-        "emoji": "🥅",
-        "imagen": "/img/productos/arco-futbol-plegable.webp",
-        "link": "https://meli.la/1yV455L",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "2 cuotas sin interés",
-        "rating": 4.9,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "telescopio-infantil",
-        "titulo": "Telescopio Astronómico Portátil Daza F36060 Con Trípode",
-        "descripcion": "Telescopio refractor portátil con trípode y oculares intercambiables para observar la Luna y despertar curiosidad astronómica.",
-        "ocasiones": [
-            "reyes",
-            "parece-caro"
-        ],
-        "precio": 66891,
-        "precioTexto": "$66.891",
-        "presupuesto": "mas-60000",
-        "emoji": "🔭",
-        "imagen": "/img/productos/telescopio-infantil.webp",
-        "link": "https://meli.la/2eezqMn",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "2 cuotas sin interés",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "sombrilla-playa-uv",
-        "titulo": "Sombrilla Playa 1,8m Kaimon Reforzada Deflector Viento Carpa",
-        "descripcion": "Sombrilla playera de 1,8 m con estructura reforzada y deflector para bancar el viento sin volarse en la costa.",
-        "ocasiones": [
-            "verano"
-        ],
-        "precio": 68155,
-        "precioTexto": "$68.155",
-        "presupuesto": "mas-60000",
-        "emoji": "⛱️",
-        "imagen": "/img/productos/sombrilla-playa-uv.webp",
-        "link": "https://meli.la/1gHqBtW",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "2 cuotas sin interés",
-        "rating": 4.6,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
-    },
-    {
-        "slug": "pista-autos-infantil",
-        "titulo": "Hot Wheels City Pista De Juguete Ataque De Murciélago Color Multicolor",
-        "descripcion": "Pista Hot Wheels City con lanzador de acrobacias y un murciélago gigante para derribar a toda velocidad.",
-        "ocasiones": [
-            "reyes"
-        ],
-        "precio": 69412,
-        "precioTexto": "$69.412",
-        "presupuesto": "mas-60000",
-        "emoji": "🏎️",
-        "imagen": "/img/productos/pista-autos-infantil.webp",
-        "link": "https://meli.la/23pmEew",
-        "full": true,
-        "envioGratis": true,
-        "industriaNacional": false,
-        "cuotas": "2 cuotas sin interés",
-        "rating": 4.9,
-        "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "cargador-inalambrico-3en1",
@@ -2063,8 +2019,8 @@ export const CATALOGO = [
         "cuotas": "Cuotas sin interés",
         "rating": 5,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "disco-arado-chapa",
@@ -2085,8 +2041,8 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.8,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "conservadora-termica",
@@ -2108,8 +2064,8 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.7,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
         "slug": "brasero-enlozado-chico",
@@ -2118,8 +2074,8 @@ export const CATALOGO = [
         "ocasiones": [
             "parrillero"
         ],
-        "precio": 83195,
-        "precioTexto": "$83.195",
+        "precio": 82650,
+        "precioTexto": "$82.650",
         "presupuesto": "mas-60000",
         "emoji": "🥩",
         "imagen": "/img/productos/brasero-enlozado-chico.webp",
@@ -2130,30 +2086,74 @@ export const CATALOGO = [
         "cuotas": "2 cuotas sin interés",
         "rating": 4.9,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     },
     {
-        "slug": "consola-retro-portatil",
-        "titulo": "Consola De Juegos Retro Portatil X6 Pantalla 3.5 Negra Rtos Blanco",
-        "descripcion": "Consola de bolsillo con pantalla de 3,5 pulgadas cargada de clásicos retro para viciar en vacaciones o en cualquier viaje.",
+        "slug": "patines-roller-infantil",
+        "titulo": "Rollers Gadnic Ajustables Convertibles 2 en 1 Luces + Bolso",
+        "descripcion": "Rollers extensibles convertibles en línea o patín de 4 ruedas con chasis de aluminio, ruedas con luces y bolso incluido.",
+        "ocasiones": [
+            "reyes"
+        ],
+        "precio": 98999,
+        "precioTexto": "$98.999",
+        "presupuesto": "mas-60000",
+        "emoji": "🛼",
+        "imagen": "/img/productos/patines-roller-infantil.webp",
+        "link": "https://meli.la/2NG2KcS",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "2 cuotas sin interés",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "arco-futbol-plegable",
+        "titulo": "Arco de Fútbol Plegable Gadnic Infantil Con Red y Estacas",
+        "descripcion": "Arco infantil plegable con red, 4 estacas y bolso de guardado para armar la canchita en el patio, la plaza o la playa.",
         "ocasiones": [
             "reyes",
-            "parece-caro"
+            "verano"
         ],
-        "precio": 96554,
-        "precioTexto": "$96.554",
+        "precio": 99999,
+        "precioTexto": "$99.999",
         "presupuesto": "mas-60000",
-        "emoji": "🎮",
-        "imagen": "/img/productos/consola-retro-portatil.webp",
-        "link": "https://meli.la/11kpWhX",
+        "emoji": "🥅",
+        "imagen": "/img/productos/arco-futbol-plegable.webp",
+        "link": "https://meli.la/1yV455L",
+        "full": true,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "2 cuotas sin interés",
+        "rating": 4.9,
+        "destacado": false,
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "sombrilla-playa-uv",
+        "titulo": "Sombrilla Playa 1,8m Kaimon Reforzada Deflector Viento Carpa",
+        "descripcion": "Sombrilla playera de 1,8 m con estructura reforzada y deflector para bancar el viento sin volarse en la costa.",
+        "ocasiones": [
+            "verano"
+        ],
+        "precio": 104854,
+        "precioTexto": "$104.854",
+        "presupuesto": "mas-60000",
+        "emoji": "⛱️",
+        "imagen": "/img/productos/sombrilla-playa-uv.webp",
+        "link": "https://meli.la/1gHqBtW",
         "full": true,
         "envioGratis": true,
         "industriaNacional": false,
         "cuotas": "2 cuotas sin interés",
         "rating": 4.6,
         "destacado": false,
-        "revisado": "2026-12-04",
-        "revisadoTexto": "04/12"
+        "revisado": "2026-12-16",
+        "revisadoTexto": "16/12"
     }
 ];

@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "actualizado": "2026-12-04",
+    "actualizado": "2026-12-16",
     "productos": [
         {
             "slug": "vaso-termico-cervecero",
@@ -11,7 +11,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 19138,
+            "precio_aprox": 19137,
             "emoji": "🍺",
             "imagen": "/img/productos/vaso-termico-cervecero.webp",
             "link_afiliado": "https://meli.la/2JLG2rg",
@@ -26,7 +26,7 @@
             "vendedor": "Dakota (Tienda oficial · MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/vaso-termico-cervecero-500ml-dakota-acero-inoxidable-con-tapa-y-destapador-color-gris-oscuro/p/MLA43431450"
         },
         {
@@ -53,7 +53,7 @@
             "vendedor": "Mundo Manias (Tienda oficial · MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/amigos-de-mierda-buro-juego-cartas-para-previas-espanol/p/MLA16079565"
         },
         {
@@ -65,7 +65,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 12199,
+            "precio_aprox": 9759,
             "emoji": "☕",
             "imagen": "/img/productos/espumador-leche-regalo.webp",
             "link_afiliado": "https://meli.la/21FyXX6",
@@ -80,34 +80,34 @@
             "vendedor": "VOLTIX (MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/espumador-de-leche-electrico-recargable-usb-3-velocidades/up/MLAU4291920865"
         },
         {
             "slug": "auto-control-remoto",
             "estado": "publicado",
-            "titulo": "Auto A Radio Control Remoto Libercam RAUT-50 Todo Terreno 4x4 Ruedas Intercambiables Luz Led Batería Recargable",
-            "descripcion": "Un 4x4 recargable con luces LED y ruedas intercambiables para que se vuelvan locos en Reyes desde el minuto uno.",
+            "titulo": "Auto Buggy A Control Remoto Todo Terreno 1:16 Batería Recargable Y Luces Led",
+            "descripcion": "Buggy todo terreno recargable con luces LED que llega a 20 km/h, para que se vuelvan locos en Reyes desde el minuto uno. El control usa 2 pilas AA que no vienen incluidas.",
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 69999,
+            "precio_aprox": 50864,
             "emoji": "🚙",
-            "imagen": "/img/productos/auto-control-remoto.webp",
-            "link_afiliado": "https://meli.la/2ecYTHf",
+            "imagen": "/img/productos/auto-control-remoto-2.webp",
+            "link_afiliado": "https://meli.la/2TwwaBC",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "2 cuotas sin interés de $34.999",
-            "rating": 4.5,
-            "opiniones": 218,
+            "cuotas": "2 cuotas sin interés",
+            "rating": 4.6,
+            "opiniones": 2710,
             "destacado": true,
-            "ml_id": "MLA1440772260",
-            "vendedor": "LIBERCAM (Tienda oficial · MercadoLíder Platinum)",
+            "ml_id": "MLAU3138683384",
+            "vendedor": "Neo Move",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/auto-a-radio-control-remoto-libercam-raut-50-todo-terreno-4x4-ruedas-intercambiables-luz-led-bateria-recargable/p/MLA24208127"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/auto/up/MLAU3138683384 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "bloques-magneticos",
@@ -118,14 +118,14 @@
                 "reyes",
                 "parece-caro"
             ],
-            "precio_aprox": 53900,
+            "precio_aprox": 63049,
             "emoji": "🧲",
             "imagen": "/img/productos/bloques-magneticos.webp",
             "link_afiliado": "https://meli.la/28UWWnV",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "2 cuotas sin interés de $26.950",
+            "cuotas": "2 cuotas sin interés",
             "rating": 5,
             "opiniones": 3911,
             "destacado": true,
@@ -133,7 +133,7 @@
             "vendedor": "JOULI (Tienda oficial · MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/bloques-magneticos-para-armar-100-piezas-construccion-tiles-100/p/MLA63335049"
         },
         {
@@ -145,7 +145,7 @@
                 "verano",
                 "reyes"
             ],
-            "precio_aprox": 32999,
+            "precio_aprox": 29499,
             "emoji": "💦",
             "imagen": "/img/productos/pistola-agua-electrica.webp",
             "link_afiliado": "https://meli.la/16fPoKT",
@@ -160,7 +160,7 @@
             "vendedor": "Tivoli (Tienda oficial · MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/pistola-de-agua-electrica-automatica-con-mira-y-luces-gris-con-naranja/p/MLA56411470"
         },
         {
@@ -171,7 +171,7 @@
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 42990,
+            "precio_aprox": 32900,
             "emoji": "🛟",
             "imagen": "/img/productos/inflable-gigante.webp",
             "link_afiliado": "https://meli.la/2kkNrDG",
@@ -186,7 +186,7 @@
             "vendedor": "GLOBALMARKETNOW (MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/colchoneta-flotador-inflable-bestway-43028-color-gris/p/MLA27875742"
         },
         {
@@ -197,7 +197,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 32999,
+            "precio_aprox": 28049,
             "emoji": "🥩",
             "imagen": "/img/productos/tabla-asado-teca.webp",
             "link_afiliado": "https://meli.la/28sR2Lt",
@@ -212,7 +212,7 @@
             "vendedor": "Nitron (Tienda oficial · MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/tabla-de-madera-teca-con-canaleta-40-x-265-cm-para-asado-y-picada/p/MLA26210451"
         },
         {
@@ -224,7 +224,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 6699,
+            "precio_aprox": 6796,
             "emoji": "🌡️",
             "imagen": "/img/productos/termometro-digital-cocina.webp",
             "link_afiliado": "https://meli.la/1ipiVeS",
@@ -239,7 +239,7 @@
             "vendedor": "LIBERCAM (Tienda oficial · MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/termometro-digital-libercam-ter-01-cocina-pinchacarne-display-lcd-acero-inoxidable-color-negro/p/MLA24040310"
         },
         {
@@ -250,7 +250,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 33835,
+            "precio_aprox": 24997,
             "emoji": "✨",
             "imagen": "/img/productos/velador-galaxia-luna.webp",
             "link_afiliado": "https://meli.la/1TNMSF5",
@@ -265,7 +265,7 @@
             "vendedor": "Gadnic (Tienda oficial · MercadoLíder Platinum)",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/proyector-lampara-astronauta-galaxia-gadnic-7-colores-led-5w-blanco/p/MLA66328006"
         },
         {
@@ -292,7 +292,7 @@
             "vendedor": "EL SANTO MATE MP",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/equipo-matero-argentina-termo-mate-bombilla-acero-negro/up/MLAU361735429"
         },
         {
@@ -304,7 +304,7 @@
                 "amigo-invisible",
                 "verano"
             ],
-            "precio_aprox": 40491,
+            "precio_aprox": 38871,
             "emoji": "🎲",
             "imagen": "/img/productos/juego-cartas-hdp.webp",
             "link_afiliado": "https://meli.la/2w2CTBU",
@@ -319,7 +319,7 @@
             "vendedor": "Mundo Manias",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/hdp-hasta-donde-puedas-juego-de-mesa-cartas/p/MLA66786697"
         },
         {
@@ -331,7 +331,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 6649,
+            "precio_aprox": 6999,
             "emoji": "🧊",
             "imagen": "/img/productos/molde-hielo-esferico.webp",
             "link_afiliado": "https://meli.la/2paU4Yr",
@@ -346,7 +346,7 @@
             "vendedor": "Newtek",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/cubetera-newtek-silicona-apto-freezer-hielera-hielo-24-cubitos-ideal-fiestas-verano-repuestos-apilables-moldes-bandejas-contenedor-libre-bpa-resistentes-flexibles/p/MLA63541897"
         },
         {
@@ -357,7 +357,7 @@
             "ocasiones": [
                 "amigo-invisible"
             ],
-            "precio_aprox": 34990,
+            "precio_aprox": 40352,
             "emoji": "☕",
             "imagen": "/img/productos/taza-termica-acero.webp",
             "link_afiliado": "https://meli.la/1mL7A9B",
@@ -372,7 +372,7 @@
             "vendedor": "CHARCO",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/vaso-termico-contigo-west-loop-30-de-acero-inoxidable-para-viaje-beige/p/MLA63979901"
         },
         {
@@ -384,7 +384,7 @@
                 "reyes",
                 "amigo-invisible"
             ],
-            "precio_aprox": 4749,
+            "precio_aprox": 4999,
             "emoji": "🎨",
             "imagen": "/img/productos/pizarra-magica-lcd.webp",
             "link_afiliado": "https://meli.la/2jikfdx",
@@ -399,12 +399,12 @@
             "vendedor": "Newtek",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/pizarra-magica-led-de-colores-para-ninos-multicolor-85-pulgadas-tablet-infantil-anotador-lapiz-borrador-a-click-para-dibujar-digital-escritura-facil-lcd/p/MLA52113367"
         },
         {
             "slug": "consola-retro-portatil",
-            "estado": "publicado",
+            "estado": "pausado",
             "titulo": "Consola De Juegos Retro Portatil X6 Pantalla 3.5 Negra Rtos Blanco",
             "descripcion": "Consola de bolsillo con pantalla de 3,5 pulgadas cargada de clásicos retro para viciar en vacaciones o en cualquier viaje.",
             "ocasiones": [
@@ -427,7 +427,7 @@
             "comision_pct": null,
             "video": "",
             "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/consola-de-juegos-retro-portatil-x6-pantalla-35-negra-rtos-blanco/p/MLA67748315"
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/consola-de-juegos-retro-portatil-x6-pantalla-35-negra-rtos-blanco/p/MLA67748315 (pausada el 16/12: sin stock y sin reemplazo con más de 50 opiniones)"
         },
         {
             "slug": "juego-mesa-teg-clasico",
@@ -438,7 +438,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 44550,
+            "precio_aprox": 41550,
             "emoji": "♟️",
             "imagen": "/img/productos/juego-mesa-teg-clasico.webp",
             "link_afiliado": "https://meli.la/2VB7nCq",
@@ -453,7 +453,7 @@
             "vendedor": "Mundo Manias",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/juego-de-mesa-el-camarero-maldon/p/MLA9710179"
         },
         {
@@ -464,7 +464,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 69412,
+            "precio_aprox": 65359,
             "emoji": "🏎️",
             "imagen": "/img/productos/pista-autos-infantil.webp",
             "link_afiliado": "https://meli.la/23pmEew",
@@ -479,7 +479,7 @@
             "vendedor": "Toy Piola",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/hot-wheels-city-pista-de-juguete-ataque-de-murcielago-color-multicolor/p/MLA34017506"
         },
         {
@@ -491,7 +491,7 @@
                 "verano",
                 "parece-caro"
             ],
-            "precio_aprox": 64999,
+            "precio_aprox": 72999,
             "emoji": "🔊",
             "imagen": "/img/productos/parlante-bluetooth-agua.webp",
             "link_afiliado": "https://meli.la/1SRYHhY",
@@ -506,7 +506,7 @@
             "vendedor": "Anker",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/parlante-portatil-anker-soundcore-select-3-bluetooth-16w-bassup-ipx7-resistente-al-agua-y-polvo-bateria-hasta-20-horas-usb-c-partycast-negro/p/MLA69342265"
         },
         {
@@ -533,35 +533,35 @@
             "vendedor": "FERRATO HOGAR",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://articulo.mercadolibre.com.ar/MLA-1324720931-conservadora-plastica-hbh-30lts-inyectada-poliuretano-ref-_JM"
         },
         {
             "slug": "juego-playa-tejo",
             "estado": "publicado",
-            "titulo": "Juego Tejo Reglamentario Mdf 18mm Playa 13 Pz + Bolso",
-            "descripcion": "Set completo de tejo reglamentario en madera con bolso incluido para armar torneo al instante en la arena o el parque.",
+            "titulo": "Juego De Tejo De Goma Para Cualquier Superficie Premium",
+            "descripcion": "Tejos de goma con soporte para transportarlos: se juega en la arena, el pasto o el patio, y arman torneo al instante.",
             "ocasiones": [
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 37600,
+            "precio_aprox": 23844,
             "emoji": "🏖️",
-            "imagen": "/img/productos/juego-playa-tejo.webp",
-            "link_afiliado": "https://meli.la/1xgtipZ",
+            "imagen": "/img/productos/juego-playa-tejo-2.webp",
+            "link_afiliado": "https://meli.la/23KyS4F",
             "full": true,
-            "envio_gratis": true,
+            "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
             "rating": 4.6,
-            "opiniones": 17,
+            "opiniones": 474,
             "destacado": false,
-            "ml_id": "MLAU329478901",
-            "vendedor": "TRIPLIM",
+            "ml_id": "MLA2105594770",
+            "vendedor": "ODRANID",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/juego-tejo-reglamentario-mdf-18mm-playa-13-pz-bolso/up/MLAU329478901"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA2105594770 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "reposera-plegable",
@@ -586,7 +586,7 @@
             "vendedor": "GLOBO ROJO",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://articulo.mercadolibre.com.ar/MLA-856333572-reposera-aluminio-reforzada-silla-sillon-plegable-120kg-_JM"
         },
         {
@@ -613,7 +613,7 @@
             "vendedor": "La Planchetta",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/provoletera-la-planchetta-hierro-16cm-1-cavidad-con-mango/p/MLA42089806"
         },
         {
@@ -640,7 +640,7 @@
             "vendedor": "BERTAN",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://articulo.mercadolibre.com.ar/MLA-1145685350-delantal-cocina-jean-cuero-unisex-gastronomico-multirubro-_JM"
         },
         {
@@ -667,7 +667,7 @@
             "vendedor": "DD-HOGARYDECO",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://articulo.mercadolibre.com.ar/MLA-1427823963-set-de-asado-kit-doble-plato-cubiertos-vaso-estuche-cuero-_JM"
         },
         {
@@ -678,7 +678,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 13153,
+            "precio_aprox": 13582,
             "emoji": "🥩",
             "imagen": "/img/productos/brasero-mesa-parrilla.webp",
             "link_afiliado": "https://meli.la/2waACfK",
@@ -693,7 +693,7 @@
             "vendedor": "FIERRO100X100ARGENTO",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/kit-parrillero-fierro-100-argento-mango-reforzado-2-piezas/p/MLA2124303006"
         },
         {
@@ -705,7 +705,7 @@
                 "parece-caro",
                 "parrillero"
             ],
-            "precio_aprox": 16699,
+            "precio_aprox": 16129,
             "emoji": "🍷",
             "imagen": "/img/productos/sacacorchos-electrico.webp",
             "link_afiliado": "https://meli.la/2kJjWmW",
@@ -720,7 +720,7 @@
             "vendedor": "NOAX",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/sacacorchos-electrico-noax-sc01-recargable-usb-para-botellas/p/MLA48946010"
         },
         {
@@ -747,7 +747,7 @@
             "vendedor": "Levys Bazar",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/balanza-digital-de-cocina-electronica-para-reposteria-precision-desde-1-gramo-hasta-10-kg-ideal-para-alimentos-hogar-y-pasteleria-moderna-portatil-con-pantalla-led-levys-bazar-color-blanco/p/MLA54963652"
         },
         {
@@ -759,7 +759,7 @@
                 "parece-caro",
                 "amigo-invisible"
             ],
-            "precio_aprox": 11000,
+            "precio_aprox": 10988,
             "emoji": "💡",
             "imagen": "/img/productos/lampara-velador-tactil.webp",
             "link_afiliado": "https://meli.la/1H316VG",
@@ -774,7 +774,7 @@
             "vendedor": "Rudolph Tech",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/lampara-velador-diamond-recta-led-recargable-tactil-rgb-cristal/p/MLA66341367"
         },
         {
@@ -785,7 +785,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 48849,
+            "precio_aprox": 31347,
             "emoji": "🌿",
             "imagen": "/img/productos/difusor-aromatico-led.webp",
             "link_afiliado": "https://meli.la/23zWtKJ",
@@ -800,7 +800,7 @@
             "vendedor": "Gadnic",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/difusor-aromaterapia-ultrasonico-gadnic-base-simil-bamboo-300ml-autonomia-18-horas-7-luces-led-temporizador-niebla-regulable-apagado-automatico-control-remoto/p/MLA28529749"
         },
         {
@@ -812,7 +812,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 42990,
+            "precio_aprox": 49989,
             "emoji": "🍸",
             "imagen": "/img/productos/set-coctelera-bartender.webp",
             "link_afiliado": "https://meli.la/2eJ4LjR",
@@ -827,7 +827,7 @@
             "vendedor": "MTL",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/set-coctelera-profesional-completo-acero-inoxidable-bartender-kit-coctelera-boston-750ml-jigger-cuchara-macerador-coladores-dosificadores-tragos-cocteles-calidad-premium-resistente-duradero/p/MLA62550139"
         },
         {
@@ -854,7 +854,7 @@
             "vendedor": "STORELELABSKYLIGHT",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/juego-de-cartas-con-eso-no-se-jode-poppular-para-adultos-en-espanol/p/MLA16132681"
         },
         {
@@ -866,7 +866,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 53268,
+            "precio_aprox": 53530,
             "emoji": "🛠️",
             "imagen": "/img/productos/multiherramienta-navaja.webp",
             "link_afiliado": "https://meli.la/1kGP3Dy",
@@ -881,7 +881,7 @@
             "vendedor": "Mercado Libre",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/bahco-pinza-multi-herramientas-mtt151-18pz-con-estuche-funda/p/MLA26772689"
         },
         {
@@ -907,7 +907,7 @@
             "vendedor": "Waterdog",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/vaso-termico-waterdog-clyde-480ml-ceramica-tapa-hermetica-a-rosca-color-lavanda-pastel/p/MLA47820649"
         },
         {
@@ -918,7 +918,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 22999,
+            "precio_aprox": 22199,
             "emoji": "🖍️",
             "imagen": "/img/productos/valija-arte-pintura.webp",
             "link_afiliado": "https://meli.la/1zEKEEx",
@@ -933,7 +933,7 @@
             "vendedor": "Proshop",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/v-art-by-vicky-set-208-piezas-arte-infantil-dibujo-pintura-fibra-valija-profesional/p/MLA37530965"
         },
         {
@@ -945,7 +945,7 @@
                 "reyes",
                 "parece-caro"
             ],
-            "precio_aprox": 44843,
+            "precio_aprox": 51992,
             "emoji": "🛸",
             "imagen": "/img/productos/drone-mini-infantil.webp",
             "link_afiliado": "https://meli.la/2HZEE4N",
@@ -960,7 +960,7 @@
             "vendedor": "CODISUR TIENDA ONLINE",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/dron-998-pro-recargable-camara-dual-4k-wifi-luces-led/p/MLA67669926"
         },
         {
@@ -986,35 +986,35 @@
             "vendedor": "Jugueteria Ternuritas",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/super-valija-mister-masa-juego-plastilina-infantil-multicolor-8-masas-accesorios/p/MLA58470921"
         },
         {
             "slug": "pelota-futbol-oficial",
             "estado": "publicado",
-            "titulo": "Pelota De Futbol N5 420gr Costura Reforzada Estrella",
-            "descripcion": "Pelota N°5 reglamentaria de 420 g con costura reforzada, lista para estrenar en la plaza, la cancha o la playa.",
+            "titulo": "Pelota De Futbol N5 Drb Mundial 2026 Cosida A Mano",
+            "descripcion": "Pelota N°5 con los colores del Mundial 2026 y paneles cosidos a mano, lista para estrenar en la plaza, la cancha o la playa.",
             "ocasiones": [
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 16000,
+            "precio_aprox": 24000,
             "emoji": "⚽",
-            "imagen": "/img/productos/pelota-futbol-oficial.webp",
-            "link_afiliado": "https://meli.la/2jwN4yZ",
+            "imagen": "/img/productos/pelota-futbol-oficial-2.webp",
+            "link_afiliado": "https://meli.la/1RVVpRG",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
             "rating": 4.8,
-            "opiniones": 313,
+            "opiniones": 1577,
             "destacado": false,
-            "ml_id": "MLAU4382495315",
-            "vendedor": "TOTOHOME1",
+            "ml_id": "MLA46448027",
+            "vendedor": "Pato Tenis",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/pelota-de-futbol-n5-420gr-costura-reforzada-estrella/up/MLAU4382495315"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA46448027 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "sombrilla-playa-uv",
@@ -1024,7 +1024,7 @@
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 68155,
+            "precio_aprox": 104854,
             "emoji": "⛱️",
             "imagen": "/img/productos/sombrilla-playa-uv.webp",
             "link_afiliado": "https://meli.la/1gHqBtW",
@@ -1039,7 +1039,7 @@
             "vendedor": "Kaimon",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://articulo.mercadolibre.com.ar/MLA-1332166446-sombrilla-playa-18m-kaimon-reforzada-deflector-viento-carpa-_JM"
         },
         {
@@ -1051,7 +1051,7 @@
                 "verano",
                 "reyes"
             ],
-            "precio_aprox": 28397,
+            "precio_aprox": 26799,
             "emoji": "🤿",
             "imagen": "/img/productos/antiparras-snorkel-kit.webp",
             "link_afiliado": "https://meli.la/1TtzJFS",
@@ -1066,7 +1066,7 @@
             "vendedor": "Gadnic",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/kit-de-natacion-gadnic-antiparras-gorra-tapones-nadar-pileta/up/MLAU259056853"
         },
         {
@@ -1078,7 +1078,7 @@
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 24990,
+            "precio_aprox": 22990,
             "emoji": "💧",
             "imagen": "/img/productos/botella-termica-1l.webp",
             "link_afiliado": "https://meli.la/1C38dj5",
@@ -1093,34 +1093,34 @@
             "vendedor": "MTL",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/botella-acero-inoxidable-mtl-1-litro-termica-doble-pared-conserva-frio-calor-tapa-hermetica-asa-portatil-antigoteo-resistente-deporte-viaje-oficina-camping-diseno-premium/p/MLA67246235"
         },
         {
             "slug": "toallon-microfibra-playa",
             "estado": "publicado",
-            "titulo": "Toallon De Secado Rapido Grande Microfibra Gamuzada Playero 80x130cm Con Bolsita De Viaje",
-            "descripcion": "Toallón liviano de microfibra 80x130 cm que seca rapidísimo y entra en su bolsita compacta para mochila o bolso de playa.",
+            "titulo": "Toallón Microfibra Secado Rápido Playero 80x160 Gigante",
+            "descripcion": "Toallón liviano de microfibra de 80x160 cm que seca rapidísimo y entra en su bolsita compacta para la mochila o el bolso de playa.",
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 8043,
+            "precio_aprox": 9437,
             "emoji": "🏖️",
-            "imagen": "/img/productos/toallon-microfibra-playa.webp",
-            "link_afiliado": "https://meli.la/2miP6QF",
+            "imagen": "/img/productos/toallon-microfibra-playa-2.webp",
+            "link_afiliado": "https://meli.la/13rGBsi",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
             "rating": 4.8,
-            "opiniones": 3147,
+            "opiniones": 374,
             "destacado": false,
-            "ml_id": "MLA41538698",
-            "vendedor": "blanqueria home",
+            "ml_id": "MLAU3814994843",
+            "vendedor": "JALATEX",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/toallon-de-secado-rapido-grande-microfibra-gamuzada-playero-80x130cm-con-bolsita-de-viaje/p/MLA41538698"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/toallon/up/MLAU3814994843 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "encendedor-soplete-cocina",
@@ -1146,7 +1146,7 @@
             "vendedor": "DULCESSABORES",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/mini-soplete-flambeador-recargable-con-encendido-electronico/up/MLAU3049410935"
         },
         {
@@ -1173,7 +1173,7 @@
             "vendedor": "BRYANXELLA",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/molinillo-sal-pimienta-electrico-usb-110ml-recargable-set-2/up/MLAU3237947584"
         },
         {
@@ -1185,7 +1185,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 42000,
+            "precio_aprox": 30849,
             "emoji": "🍳",
             "imagen": "/img/productos/plancheta-dos-hornallas.webp",
             "link_afiliado": "https://meli.la/2TkxKCe",
@@ -1200,7 +1200,7 @@
             "vendedor": "La Planchetta",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/plancha-bifera-de-hierro-la-planchetta-2-hornallas-coccion-profesional-negro/p/MLA35734489"
         },
         {
@@ -1211,7 +1211,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 83195,
+            "precio_aprox": 82650,
             "emoji": "🥩",
             "imagen": "/img/productos/brasero-enlozado-chico.webp",
             "link_afiliado": "https://meli.la/1vrg7mn",
@@ -1226,7 +1226,7 @@
             "vendedor": "Qunuy",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/brasero-circular-30cm-para-fogonero-parrilla-lenero-qunuy/p/MLA52222930"
         },
         {
@@ -1253,7 +1253,7 @@
             "vendedor": "Interseller",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/cafetera-francesa-termica-acero-inoxidable-waggs-1l-aislante-doble-pared/p/MLA47431595"
         },
         {
@@ -1265,7 +1265,7 @@
                 "parece-caro",
                 "reyes"
             ],
-            "precio_aprox": 18899,
+            "precio_aprox": 19799,
             "emoji": "🌈",
             "imagen": "/img/productos/tira-led-rgb-smart.webp",
             "link_afiliado": "https://meli.la/16wrRTM",
@@ -1280,7 +1280,7 @@
             "vendedor": "ELECTROLAND",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/tira-led-neon-rgb-usb-app-control-remoto-usb-5-metros/p/MLA51397508"
         },
         {
@@ -1306,7 +1306,7 @@
             "vendedor": "TIENDALAESTACIONARG",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/reloj-despertador-digital-led-espejo-temperatura-alarma-usb/up/MLAU4068574603"
         },
         {
@@ -1332,7 +1332,7 @@
             "vendedor": "LIBERCAM",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/caja-organizador-relojes-12-estuche-spica-caj-5-2-niveles-negro/p/MLA72089024"
         },
         {
@@ -1344,7 +1344,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 9608,
+            "precio_aprox": 9866,
             "emoji": "📱",
             "imagen": "/img/productos/soporte-celular-escritorio.webp",
             "link_afiliado": "https://meli.la/1H11A93",
@@ -1359,13 +1359,13 @@
             "vendedor": "Baires4",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/soporte-celular-para-escritorio-mesa-ajustable-plegable/up/MLAU3341394353"
         },
         {
             "slug": "aro-luz-led-selfie",
             "estado": "publicado",
-            "titulo": "Aro De Luz Led 26 Cm Con Trípode 2 Metros Negro",
+            "titulo": "Aro De Luz Led Bodeltec 26 Cm Con Trípode 2 Metros",
             "descripcion": "Kit completo con aro de 26 cm, soporte para celular y trípode extensible hasta 2 metros. Muy pedido para fotos, videollamadas y redes sin gastar de más.",
             "ocasiones": [
                 "amigo-invisible",
@@ -1374,20 +1374,20 @@
             "precio_aprox": 14999,
             "emoji": "📸",
             "imagen": "/img/productos/aro-luz-led-selfie.webp",
-            "link_afiliado": "https://meli.la/114N6LZ",
+            "link_afiliado": "https://meli.la/2brwjGm",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.7,
-            "opiniones": 2460,
+            "rating": 4.5,
+            "opiniones": 20871,
             "destacado": false,
-            "ml_id": "MLA46097882",
+            "ml_id": "MLAU139229861",
             "vendedor": "Bodeltec",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/aro-de-luz-led-26-cm-con-tripode-2-metros-negro/p/MLA46097882"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/aro-de-luz/up/MLAU139229861 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "destapador-pared-madera",
@@ -1413,7 +1413,7 @@
             "vendedor": "Boop",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/destapador-pistola-cap-gun-lanza-tapitas-de-cerveza/up/MLAU3886630437"
         },
         {
@@ -1440,7 +1440,7 @@
             "vendedor": "TIENDACOVER",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/juego-de-poker-set-de-100-fichas-y-cartas-en-lata/up/MLAU3832391789"
         },
         {
@@ -1452,7 +1452,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 53599,
+            "precio_aprox": 89999,
             "emoji": "🛴",
             "imagen": "/img/productos/monopatin-infantil-led.webp",
             "link_afiliado": "https://meli.la/2wRMLKz",
@@ -1467,7 +1467,7 @@
             "vendedor": "Bidcom",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/monopatin-infantil-gadnic-3-ruedas-con-luces-led-direccion-por-inclinacion-manubrio-regulable-en-altura-58-a-72-cm-freno-trasero-y-base-antideslizante-ideal-para-ninos/p/MLA79693644"
         },
         {
@@ -1478,7 +1478,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 30689,
+            "precio_aprox": 32999,
             "emoji": "📻",
             "imagen": "/img/productos/walkie-talkies-infantiles.webp",
             "link_afiliado": "https://meli.la/2j7wbmp",
@@ -1493,7 +1493,7 @@
             "vendedor": "PLANETA ZENOK",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/walkie-talkie-ninos-baofeng-handy-usb-juguete-linterna/up/MLAU3348183768"
         },
         {
@@ -1520,7 +1520,7 @@
             "vendedor": "INSUMOS SANTA FE",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/cubo-rubik-3x3-moyu-meilong-3x3x3-de-velocidad/up/MLAU4557240588"
         },
         {
@@ -1546,7 +1546,7 @@
             "vendedor": "MIBEBE TIENDA MIBEBE",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/valija-de-herramientas-zippy-toys-con-llave-francesa-y-accesorios-de-juguete/p/MLA44700676"
         },
         {
@@ -1558,7 +1558,7 @@
                 "verano",
                 "parrillero"
             ],
-            "precio_aprox": 24089,
+            "precio_aprox": 29699,
             "emoji": "👜",
             "imagen": "/img/productos/bolso-matero-playero.webp",
             "link_afiliado": "https://meli.la/19b9aC9",
@@ -1573,7 +1573,7 @@
             "vendedor": "Madu",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/morral-matero-ombu-matera-porta-mate-termo-bolso-madu-color-negro/p/MLA50472551"
         },
         {
@@ -1585,7 +1585,7 @@
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 24749,
+            "precio_aprox": 25739,
             "emoji": "🧊",
             "imagen": "/img/productos/lunchera-heladerita-termica.webp",
             "link_afiliado": "https://meli.la/1J4chHK",
@@ -1600,34 +1600,34 @@
             "vendedor": "Soprano",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/conservadora-heladerita-12-lts-soprano-playa-camping-rojo-color-azul/p/MLA28528640"
         },
         {
             "slug": "paletas-playa-madera",
             "estado": "publicado",
-            "titulo": "Juego De Catch Ball GMP Dos Raquetas Y Pelota Playa",
-            "descripcion": "Dos raquetas con abrojo y pelota para jugar en la arena, la pileta o el parque sin andar corriendo atrás de la pelotita.",
+            "titulo": "Juego De Paletas De Playa De Madera Bel Mormaii Dakota Con Pelota",
+            "descripcion": "Dos paletas de madera con pelota y bolsa, listas para jugar en la arena, la pileta o el parque.",
             "ocasiones": [
                 "verano"
             ],
-            "precio_aprox": 13155,
+            "precio_aprox": 23151,
             "emoji": "🏓",
-            "imagen": "/img/productos/paletas-playa-madera.webp",
-            "link_afiliado": "https://meli.la/1xubTnS",
+            "imagen": "/img/productos/paletas-playa-madera-2.webp",
+            "link_afiliado": "https://meli.la/1RNYzm1",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.6,
-            "opiniones": 97,
+            "rating": 4.4,
+            "opiniones": 129,
             "destacado": false,
-            "ml_id": "MLA51258546",
-            "vendedor": "GMP",
+            "ml_id": "MLA44813058",
+            "vendedor": "Dakota",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/juego-de-catch-ball-dos-raquetas-y-pelota-gmp-color-verde/p/MLA51258546"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA44813058 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "colchoneta-pileta-dona",
@@ -1653,7 +1653,7 @@
             "vendedor": "El Mundo del Juguete",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/flotador-salvavidas-dona-rosquilla-donut-bestway-color-celeste/p/MLA34237964"
         },
         {
@@ -1680,7 +1680,7 @@
             "vendedor": "FÁBRICA & DISEÑO",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/tabla-de-picada-mapa-argentina-4-dips-en-madera-eucalipto/up/MLAU4055126114"
         },
         {
@@ -1691,7 +1691,7 @@
             "ocasiones": [
                 "parrillero"
             ],
-            "precio_aprox": 24959,
+            "precio_aprox": 27857,
             "emoji": "🧤",
             "imagen": "/img/productos/guante-termico-parrilla.webp",
             "link_afiliado": "https://meli.la/1DSvRGL",
@@ -1706,35 +1706,35 @@
             "vendedor": "Energeneration",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/guantes-parrilla-energeneration-bgr-1-resistentes-al-calor/up/MLAU3435872786"
         },
         {
             "slug": "set-copas-fernet-vino",
             "estado": "publicado",
-            "titulo": "Set x18 Vasos Copón Rigolleau Gourmet Vidrio 380ml",
-            "descripcion": "Pack por 18 mini copones de vidrio argentino Rigolleau (380 ml): los favoritos para fernet, gin, vino o mesa grande de domingo, #1 en ventas.",
+            "titulo": "Set x24 Vasos Mini Copón Rigolleau Gourmet Vidrio 380ml",
+            "descripcion": "Pack por 24 mini copones de vidrio argentino Rigolleau (380 ml): los favoritos para fernet, gin, vino o mesa grande de domingo.",
             "ocasiones": [
                 "parrillero",
                 "amigo-invisible"
             ],
-            "precio_aprox": 29201,
+            "precio_aprox": 40052,
             "emoji": "🥃",
             "imagen": "/img/productos/set-copas-fernet-vino.webp",
-            "link_afiliado": "https://meli.la/27oosN3",
+            "link_afiliado": "https://meli.la/2Rg4jsx",
             "full": true,
-            "envio_gratis": false,
+            "envio_gratis": true,
             "industria_nacional": true,
             "cuotas": "",
             "rating": 4.8,
-            "opiniones": 17258,
+            "opiniones": 17536,
             "destacado": true,
-            "ml_id": "MLA65238728",
-            "vendedor": "Moma especialistas en vidrio",
+            "ml_id": "MLA65238730",
+            "vendedor": "EBAZAR",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/vaso-vidrio-mini-copon-gourmet-rigolleau-vino-agua-380ml-x18-unidades/p/MLA65238728"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA65238730 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "especiero-parrillero-kit",
@@ -1745,7 +1745,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 33045,
+            "precio_aprox": 27998,
             "emoji": "🌶️",
             "imagen": "/img/productos/especiero-parrillero-kit.webp",
             "link_afiliado": "https://meli.la/1oshxs6",
@@ -1760,7 +1760,7 @@
             "vendedor": "AO MARKET",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/especiero-condimentero-giratorio-12-frascos-vidrio-redondo-acero-inoxidable-hogar-actual/p/MLA22653567"
         },
         {
@@ -1786,7 +1786,7 @@
             "vendedor": "IEY",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://articulo.mercadolibre.com.ar/MLA-1490864531-cargador-inalambrico-plegable-3-en-1-iey-iphone-watch-ipods-_JM"
         },
         {
@@ -1798,7 +1798,7 @@
                 "parece-caro",
                 "parrillero"
             ],
-            "precio_aprox": 65986,
+            "precio_aprox": 65985,
             "emoji": "🔪",
             "imagen": "/img/productos/set-cuchillos-cocina.webp",
             "link_afiliado": "https://meli.la/1A9jDMs",
@@ -1813,7 +1813,7 @@
             "vendedor": "NickyHouse",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/set-5-cuchillos-cocina-acero-inoxidable-profesional-con-taco/up/MLAU3773628176"
         },
         {
@@ -1825,7 +1825,7 @@
                 "parece-caro",
                 "amigo-invisible"
             ],
-            "precio_aprox": 50592,
+            "precio_aprox": 52288,
             "emoji": "🚗",
             "imagen": "/img/productos/mini-aspiradora-auto.webp",
             "link_afiliado": "https://meli.la/1upajA1",
@@ -1840,18 +1840,18 @@
             "vendedor": "Bidcom",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/aspiradora-de-mano-gadnic-inalambrica-120w-succion-9000pa-bateria-2000mah-autonomia-25-min-deposito-530ml-filtro-hepa-lavable-carga-usb-5v-auto-hogar/p/MLA38465716"
         },
         {
             "slug": "lampara-atardecer-sunset",
             "estado": "publicado",
             "titulo": "Lampara Proyector Atardecer C/remoto Usb 16 Colores Efectos",
-            "descripcion": "Velador proyector Sunset USB con control remoto y 16 tonos cálidos/RGB: cambia la onda del cuarto o fondo de fotos al instante por menos de $10 mil.",
+            "descripcion": "Velador proyector Sunset USB con control remoto y 16 tonos cálidos/RGB: cambia la onda del cuarto o fondo de fotos al instante.",
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 9790,
+            "precio_aprox": 15281,
             "emoji": "🌅",
             "imagen": "/img/productos/lampara-atardecer-sunset.webp",
             "link_afiliado": "https://meli.la/2V6RE56",
@@ -1866,7 +1866,7 @@
             "vendedor": "IMX Center",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/lampara-proyector-atardecer-cremoto-usb-16-colores-efectos-color-de-la-estructura-negro/p/MLA24847925"
         },
         {
@@ -1878,7 +1878,7 @@
                 "amigo-invisible",
                 "parece-caro"
             ],
-            "precio_aprox": 31849,
+            "precio_aprox": 37899,
             "emoji": "🔋",
             "imagen": "/img/productos/power-bank-10000.webp",
             "link_afiliado": "https://meli.la/2owDzBi",
@@ -1893,7 +1893,7 @@
             "vendedor": "SMARTFULLARG",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/cargador-portatil-power-bank-10000mah-carga-rapida-con-cable/up/MLAU1412778319"
         },
         {
@@ -1905,7 +1905,7 @@
                 "amigo-invisible",
                 "verano"
             ],
-            "precio_aprox": 24999,
+            "precio_aprox": 26885,
             "emoji": "🎧",
             "imagen": "/img/productos/auriculares-bt-inear.webp",
             "link_afiliado": "https://meli.la/2KMWvps",
@@ -1920,7 +1920,7 @@
             "vendedor": "jordycell",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/auriculares-xiaomi-redmi-buds-6-play-inalambricos-bluetooth-54-36-h-sky-blue/p/MLA55462947"
         },
         {
@@ -1932,7 +1932,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 26949,
+            "precio_aprox": 25899,
             "emoji": "🧉",
             "imagen": "/img/productos/yerbera-azucarera-set.webp",
             "link_afiliado": "https://meli.la/1SDLhAX",
@@ -1947,7 +1947,7 @@
             "vendedor": "Tienda Dos Amigos",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/set-matero-canasta-matera-cuero-ecologico-latas-yerbera-azucarera-pico-vertedor/p/MLA63113122"
         },
         {
@@ -1974,7 +1974,7 @@
             "vendedor": "Hasbro",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/juego-de-mesa-hasbro-games-jenga/p/MLA67413839"
         },
         {
@@ -1986,7 +1986,7 @@
                 "amigo-invisible",
                 "parrillero"
             ],
-            "precio_aprox": 33950,
+            "precio_aprox": 31750,
             "emoji": "🍻",
             "imagen": "/img/productos/chop-cervecero-esmerilado.webp",
             "link_afiliado": "https://meli.la/1ANfdmP",
@@ -2001,7 +2001,7 @@
             "vendedor": "FRABAZAR",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/copas-stella-artois-500ml-cerveza-vidrio-cristal-transparente/p/MLA36043239"
         },
         {
@@ -2013,7 +2013,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 21999,
+            "precio_aprox": 23999,
             "emoji": "🎤",
             "imagen": "/img/productos/microfono-karaoke-bt.webp",
             "link_afiliado": "https://meli.la/2YWqvn2",
@@ -2028,35 +2028,35 @@
             "vendedor": "Veoquiero",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/maquina-karaoke-redondo-portatil-2-microfonos-parlante-rgb-celeste-veoquiero/p/MLA65093321"
         },
         {
             "slug": "telescopio-infantil",
             "estado": "publicado",
-            "titulo": "Telescopio Astronómico Portátil Daza F36060 Con Trípode",
-            "descripcion": "Telescopio refractor portátil con trípode y oculares intercambiables para observar la Luna y despertar curiosidad astronómica.",
+            "titulo": "Telescopio Catalejo Infantil Galileo F300x30 Con Trípode",
+            "descripcion": "Telescopio Galileo liviano y con trípode, pensado para que los chicos den sus primeros vistazos a la Luna y al paisaje.",
             "ocasiones": [
                 "reyes",
                 "parece-caro"
             ],
-            "precio_aprox": 66891,
+            "precio_aprox": 48699,
             "emoji": "🔭",
-            "imagen": "/img/productos/telescopio-infantil.webp",
-            "link_afiliado": "https://meli.la/2eezqMn",
+            "imagen": "/img/productos/telescopio-infantil-2.webp",
+            "link_afiliado": "https://meli.la/1DcUScz",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "2 cuotas sin interés",
-            "rating": 4.6,
-            "opiniones": 147,
+            "cuotas": "",
+            "rating": 4.4,
+            "opiniones": 853,
             "destacado": false,
-            "ml_id": "MLA44355641",
-            "vendedor": "PLANETA ZENOK",
+            "ml_id": "MLA23450922",
+            "vendedor": "Toys Market",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/telescopio-astronomico-portatil-daza-f36060-refractor-60-x-360-planetas-luna-terrestre-para-profesional-y-principiante-blanco/p/MLA44355641"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA23450922 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "arco-futbol-plegable",
@@ -2067,7 +2067,7 @@
                 "reyes",
                 "verano"
             ],
-            "precio_aprox": 66347,
+            "precio_aprox": 99999,
             "emoji": "🥅",
             "imagen": "/img/productos/arco-futbol-plegable.webp",
             "link_afiliado": "https://meli.la/1yV455L",
@@ -2082,34 +2082,34 @@
             "vendedor": "Bidcom",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/arco-de-futbol-gadnic-plegable-red-infantil-portatil-material-resistente-pp-y-pvc-interior-exterior-incluye-4-estacas-bolsa-de-almacenamiento/p/MLA37727609"
         },
         {
             "slug": "camara-fotos-infantil",
             "estado": "publicado",
-            "titulo": "Cámara Infantil Electroland Y300 Fotos + Impresión Instantánea",
-            "descripcion": "Cámara infantil con video HD e impresión térmica instantánea sin tinta para sacar fotos y llevarse recuerdos en papel al toque.",
+            "titulo": "Cámara De Fotos Infantil Con Impresora Térmica Veoquiero Celeste",
+            "descripcion": "Cámara infantil que graba video e imprime las fotos al instante en papel térmico, sin tinta, para llevarse el recuerdo en el momento.",
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 37799,
+            "precio_aprox": 44999,
             "emoji": "📷",
-            "imagen": "/img/productos/camara-fotos-infantil.webp",
-            "link_afiliado": "https://meli.la/2hE35Fc",
+            "imagen": "/img/productos/camara-fotos-infantil-2.webp",
+            "link_afiliado": "https://meli.la/1PHWQra",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.8,
-            "opiniones": 2785,
+            "rating": 4.7,
+            "opiniones": 2227,
             "destacado": false,
-            "ml_id": "MLA43948915",
-            "vendedor": "ELECTROLAND",
+            "ml_id": "MLA49997384",
+            "vendedor": "Veoquiero",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/electroland-y300-camara-de-fotos-infantil-portatil-video-hd-con-impresion-color-rosa/p/MLA43948915"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA49997384 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "patines-roller-infantil",
@@ -2119,7 +2119,7 @@
             "ocasiones": [
                 "reyes"
             ],
-            "precio_aprox": 51471,
+            "precio_aprox": 98999,
             "emoji": "🛼",
             "imagen": "/img/productos/patines-roller-infantil.webp",
             "link_afiliado": "https://meli.la/2NG2KcS",
@@ -2134,7 +2134,7 @@
             "vendedor": "Gadnic",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/rollers-gadnic-ajustables-ninos-convertibles-en-linea-o-patin-4-ruedas-luces-chasis-aluminio-incluye-bolso/p/MLA56199054"
         },
         {
@@ -2160,7 +2160,7 @@
             "vendedor": "DE TODO ONLINE",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/flotador-inflable-flamenco-rosa-explorer-fan-in22-nino-2-4-anos/p/MLA47006367"
         },
         {
@@ -2187,35 +2187,35 @@
             "vendedor": "Interseller",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/lona-manta-playera-impermeable-waggs-con-bolso-y-estacas-argentina/p/MLA80857917"
         },
         {
             "slug": "ventilador-portatil-usb",
             "estado": "publicado",
-            "titulo": "Ventilador Portátil USB Dehuka Recargable 3 Velocidades",
-            "descripcion": "Ventilador de mano recargable por USB con 3 velocidades y gancho plegable para llevar en la mochila, playa o escritorio.",
+            "titulo": "Mini Ventilador Portátil Recargable 3 Velocidades Blanco",
+            "descripcion": "Ventilador de mesa recargable por USB con 3 velocidades y hasta 4 horas de autonomía, para el escritorio, la carpa o la mesa de luz.",
             "ocasiones": [
                 "verano",
                 "amigo-invisible"
             ],
-            "precio_aprox": 12453,
+            "precio_aprox": 22523,
             "emoji": "🌬️",
-            "imagen": "/img/productos/ventilador-portatil-usb.webp",
-            "link_afiliado": "https://meli.la/322c6we",
+            "imagen": "/img/productos/ventilador-portatil-usb-2.webp",
+            "link_afiliado": "https://meli.la/1BgTPpJ",
             "full": true,
             "envio_gratis": false,
             "industria_nacional": false,
             "cuotas": "",
-            "rating": 4.8,
-            "opiniones": 90,
+            "rating": 4.7,
+            "opiniones": 200,
             "destacado": false,
-            "ml_id": "MLA42232055",
-            "vendedor": "Dehuka",
+            "ml_id": "MLA32431005",
+            "vendedor": "joacogames29",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/ventilador-portatil-recargable-mano-con-gancho-ajustable-3-niveles-dehuka/p/MLA42232055"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA32431005 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
         },
         {
             "slug": "aro-basquet-pileta",
@@ -2241,7 +2241,7 @@
             "vendedor": "Juguetería Cachavacha",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/juego-inflable-de-basquet-bestway-52418/up/MLAU209230696"
         },
         {
@@ -2267,7 +2267,7 @@
             "vendedor": "NG",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/gorro-sombrero-australiano-ng-ala-rigida-rayos-uv/up/MLAU2929918354"
         },
         {
@@ -2294,7 +2294,7 @@
             "vendedor": "Valsho Bazar",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/afilador-de-cuchillos-profesional-de-diamante/up/MLAU3268982979"
         },
         {
@@ -2306,7 +2306,7 @@
                 "parrillero",
                 "parece-caro"
             ],
-            "precio_aprox": 84136,
+            "precio_aprox": 72891,
             "emoji": "🍴",
             "imagen": "/img/productos/cubiertos-asado-tramontina.webp",
             "link_afiliado": "https://meli.la/2kM3pDe",
@@ -2321,7 +2321,7 @@
             "vendedor": "Mercado Libre",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/set-de-cubiertos-tramontina-polywood-21199705-con-cuchillos-de-asado-24-piezas/p/MLA32486303"
         },
         {
@@ -2347,7 +2347,7 @@
             "vendedor": "RM Churrasqueras",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/disco-de-arado-concavo-35cm-con-tapa-y-patas-desmontables-de-acero/p/MLA60854397"
         },
         {
@@ -2374,7 +2374,7 @@
             "vendedor": "Gadnic",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/set-parrilla-18-piezas-kit-asador-acero-inoxidable-estuche/up/MLAU378486263"
         },
         {
@@ -2401,7 +2401,7 @@
             "vendedor": "lvrbaz",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/tabla-pizzera-plato-algarrobo-madera-pizza-reforzado-35-cm/up/MLAU3127384835"
         },
         {
@@ -2412,7 +2412,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 69999,
+            "precio_aprox": 69399,
             "emoji": "🫖",
             "imagen": "/img/productos/pava-electrica-corte.webp",
             "link_afiliado": "https://meli.la/1yFEeWv",
@@ -2427,7 +2427,7 @@
             "vendedor": "PHOTOSTORE",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/pava-electrica-tactil-yelmo-pe-3912-digital-4-temp-17lts-negro-keep-warm/p/MLA32629839"
         },
         {
@@ -2439,7 +2439,7 @@
                 "parece-caro",
                 "reyes"
             ],
-            "precio_aprox": 25307,
+            "precio_aprox": 32999,
             "emoji": "🧇",
             "imagen": "/img/productos/waflera-mini-electrica.webp",
             "link_afiliado": "https://meli.la/1MoZm2D",
@@ -2454,7 +2454,7 @@
             "vendedor": "SHOP FERRETERO",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/mini-waflera-electrica-suono-placas-antiadherente-teflon-wafles-compacta-facil-de-usar/p/MLA73085251"
         },
         {
@@ -2465,7 +2465,7 @@
             "ocasiones": [
                 "parece-caro"
             ],
-            "precio_aprox": 61149,
+            "precio_aprox": 61249,
             "emoji": "💆",
             "imagen": "/img/productos/pistola-masajeadora.webp",
             "link_afiliado": "https://meli.la/1wwFYFN",
@@ -2480,7 +2480,7 @@
             "vendedor": "Gadnic",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/pistola-masajeadora-muscular-gadnic-inalambrica-30w-30-velocidades-bateria-recargable-pantalla-tactil-10-cabezales/p/MLA42090410"
         },
         {
@@ -2492,7 +2492,7 @@
                 "parece-caro",
                 "parrillero"
             ],
-            "precio_aprox": 17999,
+            "precio_aprox": 19363,
             "emoji": "🍾",
             "imagen": "/img/productos/enfriador-botellas-vino.webp",
             "link_afiliado": "https://meli.la/2UKmMrB",
@@ -2507,35 +2507,62 @@
             "vendedor": "TOLY POKEN",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
+            "revisado": "2026-12-16",
             "notas": "Curado desde ML · https://www.mercadolibre.com.ar/frapera-hielera-acero-inoxidable-4l-con-aro-plateado-crystal-rock/p/MLA38462080"
         },
         {
             "slug": "proyector-led-portatil",
             "estado": "publicado",
-            "titulo": "Mini Proyector Fika P8 HD Android Wi-Fi 8000 Lúmenes",
+            "titulo": "Proyector Smart Portátil Netmak HD Hasta 150 Pulgadas NM-PR300",
             "descripcion": "Proyector smart portátil con Android, Wi-Fi, Bluetooth, HDMI y USB para armar cine en casa o en el patio con pantalla gigante.",
             "ocasiones": [
                 "parece-caro",
                 "reyes"
             ],
-            "precio_aprox": 153999,
+            "precio_aprox": 95454,
             "emoji": "📽️",
-            "imagen": "/img/productos/proyector-led-portatil.webp",
-            "link_afiliado": "https://meli.la/19pb6jq",
+            "imagen": "/img/productos/proyector-led-portatil-2.webp",
+            "link_afiliado": "https://meli.la/2USZLRL",
             "full": true,
             "envio_gratis": true,
             "industria_nacional": false,
-            "cuotas": "3 cuotas sin interés",
-            "rating": 4.6,
-            "opiniones": 4357,
+            "cuotas": "6 cuotas sin interés",
+            "rating": 4.4,
+            "opiniones": 176,
             "destacado": true,
-            "ml_id": "MLA52661526",
-            "vendedor": "FIKA",
+            "ml_id": "MLA75866842",
+            "vendedor": "Diamond System",
             "comision_pct": null,
             "video": "",
-            "revisado": "2026-12-04",
-            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/mini-proyector-fika-led-portatil-4k-p8-hd-720p-8000-lumens-170-ansi-android-wifi-4k-cine-color-blanco/p/MLA52661526"
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA75866842 (reemplazo del 16/12: la publicación anterior dejó de estar disponible)"
+        },
+        {
+            "slug": "tostadora-electrica",
+            "estado": "publicado",
+            "titulo": "Tostadora Hamilton Beach Plateada 2 Rebanadas 750W",
+            "descripcion": "Tostadora Hamilton Beach con ranuras extra anchas, 7 niveles de tostado y bandeja recoge migas para arrancar la mañana con el pan a punto.",
+            "ocasiones": [
+                "parece-caro",
+                "amigo-invisible"
+            ],
+            "precio_aprox": 32648,
+            "emoji": "🍞",
+            "imagen": "/img/productos/tostadora-electrica.webp",
+            "link_afiliado": "https://meli.la/2AmDVCd",
+            "full": true,
+            "envio_gratis": false,
+            "industria_nacional": false,
+            "cuotas": "",
+            "rating": 4.8,
+            "opiniones": 215,
+            "destacado": false,
+            "ml_id": "MLA50546896",
+            "vendedor": "Tienda Oficial (Bidcom)",
+            "comision_pct": 7,
+            "video": "",
+            "revisado": "2026-12-16",
+            "notas": "Curado desde ML · https://www.mercadolibre.com.ar/p/MLA50546896"
         }
     ],
     "banners": [

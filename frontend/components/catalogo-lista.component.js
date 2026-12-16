@@ -159,7 +159,7 @@ export class CatalogoLista extends View {
                             }
                             @if (totalFiltrados > 0) {
                                 <p class="catalogo-contador m_0 font-size_-1 fade_1">
-                                    Mostrando <strong>{{ mostrados }}</strong> de <strong>{{ totalFiltrados }}</strong> regalos@if (restantes > 0) { · faltan <strong>{{ restantes }}</strong> por ver}
+                                    Mostrando <strong>{{ mostrados }}</strong> de <strong>{{ totalFiltrados }}</strong> regalos @if (restantes > 0) { · faltan <strong>{{ restantes }}</strong> por ver}
                                 </p>
                             }
                         </div>
