@@ -76,6 +76,7 @@ function datosEstructuradosDe(ruta) {
                     sameAs: [
                         'https://www.tiktok.com/@soydonnoel',
                         'https://www.instagram.com/soydonnoel/',
+                        'https://www.facebook.com/soydonnoel',
                         'https://www.youtube.com/@soydonnoel',
                         'https://x.com/soydonnoel',
                         'https://www.threads.com/@soydonnoel',

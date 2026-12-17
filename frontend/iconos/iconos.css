@@ -46,6 +46,7 @@
   .icon-external-link { --icon: url("./svg/external-link.svg"); }
   .icon-tiktok        { --icon: url("./svg/tiktok.svg"); }
   .icon-instagram     { --icon: url("./svg/instagram.svg"); }
+  .icon-facebook      { --icon: url("./svg/facebook.svg"); }
   .icon-youtube       { --icon: url("./svg/youtube.svg"); }
   .icon-x-social      { --icon: url("./svg/x-social.svg"); }
   .icon-threads       { --icon: url("./svg/threads.svg"); }
