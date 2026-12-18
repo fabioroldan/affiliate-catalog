@@ -1871,6 +1871,26 @@
             "rating": 4.8,
             "destacado": false,
             "revisado": "2026-12-16"
+        },
+        {
+            "slug": "gazebo-plegable-3x3",
+            "titulo": "Gazebo Plegable Freewind 3x3 Con Ventanas Impermeable Color Blanco",
+            "descripcion": "Gazebo plegable de 3x3 con ventanas e impermeable: se arma en minutos y te da sombra para el asado, la pileta o la playa.",
+            "ocasiones": [
+                "verano",
+                "parrillero"
+            ],
+            "precio_aprox": 179605,
+            "emoji": "⛱️",
+            "imagen": "/img/productos/gazebo-plegable-3x3.webp",
+            "link_afiliado": "https://meli.la/2okRAyj",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "6 cuotas sin interés",
+            "rating": 4.5,
+            "destacado": true,
+            "revisado": "2026-12-18"
         }
     ],
     "banners": [
