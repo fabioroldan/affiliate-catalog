@@ -1,5 +1,5 @@
 /* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/tienda.json — no editar a mano. */
-export const GENERADO = "2026-12-17";
+export const GENERADO = "2026-12-18";
 export const CATALOGO = [
     {
         "slug": "vaso-termico-cervecero",
@@ -500,6 +500,29 @@ export const CATALOGO = [
         "destacado": true,
         "revisado": "2026-12-16",
         "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "gazebo-plegable-3x3",
+        "titulo": "Gazebo Plegable Freewind 3x3 Con Ventanas Impermeable Color Blanco",
+        "descripcion": "Gazebo plegable de 3x3 con ventanas e impermeable: se arma en minutos y te da sombra para el asado, la pileta o la playa.",
+        "ocasiones": [
+            "verano",
+            "parrillero"
+        ],
+        "precio": 179605,
+        "precioTexto": "$179.605",
+        "presupuesto": "mas-60000",
+        "emoji": "⛱️",
+        "imagen": "/img/productos/gazebo-plegable-3x3.webp",
+        "link": "https://meli.la/2okRAyj",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "6 cuotas sin interés",
+        "rating": 4.5,
+        "destacado": true,
+        "revisado": "2026-12-18",
+        "revisadoTexto": "18/12"
     },
     {
         "slug": "pizarra-magica-lcd",

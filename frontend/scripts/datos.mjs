@@ -16,6 +16,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { OCASIONES, PRESUPUESTOS } from '../data/ocasiones.js';
+import { actualizarSlugs, textoRedirects } from './slugs.mjs';
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -32,6 +33,8 @@ const FUENTE_PATH = USA_JSON
     ? resolve(RAIZ, JSON_ARG ?? 'data/tienda.json')
     : resolve(RAIZ, CSV_ARG ?? 'data/productos.csv');
 const SALIDA = resolve(RAIZ, 'data/catalogo.js');
+const SLUGS_PATH = resolve(RAIZ, 'data/slugs.json');
+const REDIRECTS_PATH = resolve(RAIZ, 'public/_redirects');
 const DIAS_REVISION = Number(opcion('--dias', '7'));
 
 const ESTADOS = ['idea', 'link-pendiente', 'publicado', 'pausado', 'descartado'];
@@ -210,6 +213,14 @@ function main() {
         `export const CATALOGO = ${JSON.stringify(publicados, null, 4)};`,
         '',
     ].join('\n'), 'utf8');
+
+    /* ── Registro de slugs y redirecciones ───────────────────────── */
+    const hoyIso = new Date().toISOString().slice(0, 10);
+    const registroPrevio = existsSync(SLUGS_PATH) ? JSON.parse(readFileSync(SLUGS_PATH, 'utf8')).slugs : {};
+    const slugsInfo = actualizarSlugs(registroPrevio, publicados, hoyIso);
+    writeFileSync(SLUGS_PATH, JSON.stringify({ version: 1, slugs: slugsInfo.registro }, null, 4) + '\n', 'utf8');
+    writeFileSync(REDIRECTS_PATH, textoRedirects(slugsInfo.redirecciones), 'utf8');
+    for (const aviso of slugsInfo.avisos) avisos.push(aviso);
 
     /* ── Reporte ─────────────────────────────────────────────────── */
     const porEstado = Object.fromEntries(ESTADOS.map((estado) => [estado, 0]));

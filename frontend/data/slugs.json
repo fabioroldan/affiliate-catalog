@@ -1,0 +1,692 @@
+{
+    "version": 1,
+    "slugs": {
+        "afilador-cuchillos-pro": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "amigo-invisible"
+            ]
+        },
+        "antiparras-snorkel-kit": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "reyes"
+            ]
+        },
+        "arco-futbol-plegable": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "verano"
+            ]
+        },
+        "aro-basquet-pileta": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "reyes"
+            ]
+        },
+        "aro-luz-led-selfie": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "reyes"
+            ]
+        },
+        "auriculares-bt-inear": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "verano"
+            ]
+        },
+        "auto-control-remoto": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ]
+        },
+        "balanza-digital-cocina": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "amigo-invisible"
+            ]
+        },
+        "bloques-magneticos": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "parece-caro"
+            ]
+        },
+        "bolso-matero-playero": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "parrillero"
+            ]
+        },
+        "botella-termica-1l": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "amigo-invisible"
+            ]
+        },
+        "brasero-enlozado-chico": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero"
+            ]
+        },
+        "brasero-mesa-parrilla": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero"
+            ]
+        },
+        "camara-fotos-infantil": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ]
+        },
+        "cargador-inalambrico-3en1": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ]
+        },
+        "cartas-poker-lata": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "verano"
+            ]
+        },
+        "chop-cervecero-esmerilado": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parrillero"
+            ]
+        },
+        "colchoneta-pileta-dona": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "reyes"
+            ],
+            "videos": [
+                "PUB08"
+            ]
+        },
+        "conservadora-termica": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "parrillero"
+            ]
+        },
+        "cubiertos-asado-tramontina": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ]
+        },
+        "cubo-rubik-magnetico": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "amigo-invisible"
+            ],
+            "videos": [
+                "PUB07"
+            ]
+        },
+        "delantal-parrillero": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "amigo-invisible"
+            ]
+        },
+        "destapador-pared-madera": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parrillero"
+            ],
+            "videos": [
+                "PUB05A"
+            ]
+        },
+        "difusor-aromatico-led": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ]
+        },
+        "disco-arado-chapa": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero"
+            ]
+        },
+        "drone-mini-infantil": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "parece-caro"
+            ]
+        },
+        "encendedor-soplete-cocina": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "amigo-invisible"
+            ]
+        },
+        "enfriador-botellas-vino": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "parrillero"
+            ]
+        },
+        "especiero-parrillero-kit": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ]
+        },
+        "espumador-leche-regalo": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parece-caro"
+            ]
+        },
+        "gazebo-plegable-3x3": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "parrillero"
+            ],
+            "videos": [
+                "PUB12"
+            ]
+        },
+        "gorra-sombrero-uv": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano"
+            ]
+        },
+        "guante-termico-parrilla": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero"
+            ]
+        },
+        "inflable-flamenco-pileta": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano"
+            ]
+        },
+        "inflable-gigante": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano"
+            ]
+        },
+        "jenga-torre-madera": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "reyes"
+            ]
+        },
+        "juego-cartas-hdp": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "verano"
+            ]
+        },
+        "juego-cartas-previa": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "verano"
+            ]
+        },
+        "juego-mesa-teg-clasico": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "verano"
+            ]
+        },
+        "juego-playa-tejo": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "amigo-invisible"
+            ]
+        },
+        "juego-uno-cartas": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "verano"
+            ]
+        },
+        "lampara-atardecer-sunset": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ],
+            "videos": [
+                "PUB02"
+            ]
+        },
+        "lampara-velador-tactil": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "amigo-invisible"
+            ]
+        },
+        "lona-playera-impermeable": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "amigo-invisible"
+            ],
+            "videos": [
+                "PUB08"
+            ]
+        },
+        "lunchera-heladerita-termica": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "amigo-invisible"
+            ]
+        },
+        "mate-acero-termico": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parrillero"
+            ]
+        },
+        "microfono-karaoke-bt": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "verano"
+            ],
+            "videos": [
+                "PUB10"
+            ]
+        },
+        "mini-aspiradora-auto": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "amigo-invisible"
+            ]
+        },
+        "molde-hielo-esferico": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parece-caro"
+            ]
+        },
+        "molinillo-sal-pimienta": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ]
+        },
+        "monopatin-infantil-led": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "verano"
+            ]
+        },
+        "multiherramienta-navaja": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parrillero"
+            ]
+        },
+        "organizador-relojes-alhajero": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ]
+        },
+        "paletas-playa-madera": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano"
+            ]
+        },
+        "parlante-bluetooth-agua": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "parece-caro"
+            ]
+        },
+        "patines-roller-infantil": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ]
+        },
+        "pava-electrica-corte": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ]
+        },
+        "pelota-futbol-oficial": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "verano"
+            ]
+        },
+        "pista-autos-infantil": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ]
+        },
+        "pistola-agua-electrica": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "reyes"
+            ]
+        },
+        "pistola-masajeadora": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ]
+        },
+        "pizarra-magica-lcd": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "amigo-invisible"
+            ],
+            "videos": [
+                "PUB07"
+            ]
+        },
+        "plancheta-dos-hornallas": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ]
+        },
+        "power-bank-10000": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parece-caro"
+            ]
+        },
+        "prensa-francesa-cafe": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "amigo-invisible"
+            ]
+        },
+        "provoletara-hierro": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ],
+            "videos": [
+                "PUB09"
+            ]
+        },
+        "proyector-led-portatil": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "reyes"
+            ],
+            "videos": [
+                "PUB13"
+            ]
+        },
+        "reloj-despertador-espejo": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ]
+        },
+        "reposera-plegable": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano"
+            ]
+        },
+        "sacacorchos-electrico": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "parrillero"
+            ]
+        },
+        "set-coctelera-bartender": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parece-caro"
+            ]
+        },
+        "set-copas-fernet-vino": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "amigo-invisible"
+            ]
+        },
+        "set-cuchillo-asado": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ]
+        },
+        "set-cuchillos-cocina": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "parrillero"
+            ]
+        },
+        "set-herramientas-juguete": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ]
+        },
+        "set-utensilios-asador": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ]
+        },
+        "slime-fabrica-kit": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ]
+        },
+        "sombrilla-playa-uv": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano"
+            ]
+        },
+        "soporte-celular-escritorio": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parece-caro"
+            ]
+        },
+        "tabla-asado-teca": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero"
+            ]
+        },
+        "tabla-picada-giratoria": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ],
+            "videos": [
+                "PUB03"
+            ]
+        },
+        "tabla-pizza-madera": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "amigo-invisible"
+            ]
+        },
+        "taza-magica-termo": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible"
+            ]
+        },
+        "taza-termica-acero": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible"
+            ]
+        },
+        "telescopio-infantil": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes",
+                "parece-caro"
+            ]
+        },
+        "termometro-digital-cocina": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parrillero",
+                "parece-caro"
+            ],
+            "videos": [
+                "PUB05C"
+            ]
+        },
+        "tira-led-rgb-smart": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "reyes"
+            ]
+        },
+        "toallon-microfibra-playa": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano"
+            ]
+        },
+        "tostadora-electrica": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "amigo-invisible"
+            ],
+            "videos": [
+                "PUB06"
+            ]
+        },
+        "valija-arte-pintura": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ]
+        },
+        "vaso-termico-cervecero": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parrillero"
+            ],
+            "videos": [
+                "PUB05B"
+            ]
+        },
+        "velador-galaxia-luna": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro"
+            ]
+        },
+        "ventilador-portatil-usb": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "verano",
+                "amigo-invisible"
+            ]
+        },
+        "waflera-mini-electrica": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "parece-caro",
+                "reyes"
+            ]
+        },
+        "walkie-talkies-infantiles": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "reyes"
+            ],
+            "videos": [
+                "PUB07"
+            ]
+        },
+        "yerbera-azucarera-set": {
+            "alta": "2026-12-18",
+            "ocasiones": [
+                "amigo-invisible",
+                "parrillero"
+            ]
+        }
+    }
+}
