@@ -1891,6 +1891,101 @@
             "rating": 4.5,
             "destacado": true,
             "revisado": "2026-12-18"
+        },
+        {
+            "slug": "aire-acondicionado-bgh-inverter-3000f",
+            "titulo": "Aire Acondicionado Split BGH Inverter Frío/Calor 3100F",
+            "descripcion": "Split inverter de 3000 frigorías frío/calor: enfría rápido, gasta menos luz y es de los más vendidos de BGH. Para pasar enero sin derretirse.",
+            "ocasiones": [
+                "verano"
+            ],
+            "precio_aprox": 929999,
+            "emoji": "❄️",
+            "imagen": "/img/productos/aire-acondicionado-bgh-inverter-3000f.webp",
+            "link_afiliado": "https://meli.la/2KgK16V",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "6 cuotas sin interés",
+            "rating": 4.9,
+            "destacado": true,
+            "revisado": "2026-12-19"
+        },
+        {
+            "slug": "pileta-estructural-bestway-457",
+            "titulo": "Pileta Lona Grande Estructural Bestway 457x107 14970l + Kit",
+            "descripcion": "Pileta estructural de 4,57 m con casi 15.000 litros y kit incluido: el verano entero en el fondo de casa.",
+            "ocasiones": [
+                "verano"
+            ],
+            "precio_aprox": 1065886,
+            "emoji": "🏊",
+            "imagen": "/img/productos/pileta-estructural-bestway-457.webp",
+            "link_afiliado": "https://meli.la/166hPGD",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "9 cuotas sin interés",
+            "rating": 4.6,
+            "destacado": true,
+            "revisado": "2026-12-19"
+        },
+        {
+            "slug": "smart-tv-samsung-55-qled",
+            "titulo": "Smart TV Samsung 55\" QLED 4K con Tizen y Asistente de Voz",
+            "descripcion": "Tele de 55\" QLED 4K para ver películas, partidos y series en familia como en el cine.",
+            "ocasiones": [
+                "reyes"
+            ],
+            "precio_aprox": 934999,
+            "emoji": "📺",
+            "imagen": "/img/productos/smart-tv-samsung-55-qled.webp",
+            "link_afiliado": "https://meli.la/1LAjvgY",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "3 cuotas sin interés",
+            "rating": 4.8,
+            "destacado": false,
+            "revisado": "2026-12-19"
+        },
+        {
+            "slug": "playstation-5-slim-astro-bot-gt7",
+            "titulo": "Sony Playstation 5 Slim Standard + Juegos Astro Bot y GT7",
+            "descripcion": "La PS5 Slim con lectora y dos juegos incluidos: el regalo de Reyes que se festeja a los gritos.",
+            "ocasiones": [
+                "reyes"
+            ],
+            "precio_aprox": 2199999,
+            "emoji": "🎮",
+            "imagen": "/img/productos/playstation-5-slim-astro-bot-gt7.webp",
+            "link_afiliado": "https://meli.la/1qYc3BE",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "6 cuotas sin interés",
+            "rating": 4.9,
+            "destacado": true,
+            "revisado": "2026-12-19"
+        },
+        {
+            "slug": "notebook-hp-omnibook-5-ryzen-7",
+            "titulo": "Notebook HP Omnibook 5 AMD Ryzen AI 7 350 16 GB 512 GB SSD 16\" 2K",
+            "descripcion": "Notebook de 16\" con Ryzen 7, 16 GB y SSD: para estudiar, trabajar y que dure años.",
+            "ocasiones": [
+                "reyes"
+            ],
+            "precio_aprox": 1267795,
+            "emoji": "💻",
+            "imagen": "/img/productos/notebook-hp-omnibook-5-ryzen-7.webp",
+            "link_afiliado": "https://meli.la/2XoBpyw",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "9 cuotas sin interés",
+            "rating": 4.8,
+            "destacado": false,
+            "revisado": "2026-12-19"
         }
     ],
     "banners": [
