@@ -1,5 +1,5 @@
 /* ⚠️ ARCHIVO GENERADO por scripts/datos.mjs desde data/tienda.json — no editar a mano. */
-export const GENERADO = "2026-12-18";
+export const GENERADO = "2026-12-19";
 export const CATALOGO = [
     {
         "slug": "vaso-termico-cervecero",
