@@ -1986,6 +1986,63 @@
             "rating": 4.8,
             "destacado": false,
             "revisado": "2026-12-19"
+        },
+        {
+            "slug": "parrilla-weber-original-kettle",
+            "titulo": "Parrilla Móvil Weber Original Kettle 57 cm a Carbón",
+            "descripcion": "La clásica Weber a carbón con tapa: asado, ahumado y hamburguesas parejitas. Para el parrillero que ya tiene todo.",
+            "ocasiones": [
+                "parrillero"
+            ],
+            "precio_aprox": 678990,
+            "emoji": "🔥",
+            "imagen": "/img/productos/parrilla-weber-original-kettle.webp",
+            "link_afiliado": "https://meli.la/1XqcMyW",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "6 cuotas sin interés",
+            "rating": 4.9,
+            "destacado": true,
+            "revisado": "2026-12-19"
+        },
+        {
+            "slug": "bicicleta-vairo-xr-4-rodado-29",
+            "titulo": "Bicicleta MTB Vairo XR 4.0 1x10 Shimano Rodado 29",
+            "descripcion": "Mountain bike rodado 29 con transmisión Shimano 1x10: para salir a pedalear todo el verano.",
+            "ocasiones": [
+                "verano"
+            ],
+            "precio_aprox": 1143912,
+            "emoji": "🚲",
+            "imagen": "/img/productos/bicicleta-vairo-xr-4-rodado-29.webp",
+            "link_afiliado": "https://meli.la/1Nbo2ww",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "3 cuotas sin interés",
+            "rating": 4.8,
+            "destacado": false,
+            "revisado": "2026-12-19"
+        },
+        {
+            "slug": "celular-samsung-galaxy-s25-fe-256gb",
+            "titulo": "Celular Samsung Galaxy S25 FE 256 GB Jetblack",
+            "descripcion": "Galaxy S25 FE con 256 GB: buena cámara, batería para todo el día y más de 28.000 opiniones que lo respaldan.",
+            "ocasiones": [
+                "reyes"
+            ],
+            "precio_aprox": 1225496,
+            "emoji": "📱",
+            "imagen": "/img/productos/celular-samsung-galaxy-s25-fe-256gb.webp",
+            "link_afiliado": "https://meli.la/2DwrZpz",
+            "full": false,
+            "envio_gratis": true,
+            "industria_nacional": false,
+            "cuotas": "3 cuotas sin interés",
+            "rating": 4.9,
+            "destacado": false,
+            "revisado": "2026-12-19"
         }
     ],
     "banners": [

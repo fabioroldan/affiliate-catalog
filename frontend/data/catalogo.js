@@ -525,6 +525,94 @@ export const CATALOGO = [
         "revisadoTexto": "18/12"
     },
     {
+        "slug": "parrilla-weber-original-kettle",
+        "titulo": "Parrilla Móvil Weber Original Kettle 57 cm a Carbón",
+        "descripcion": "La clásica Weber a carbón con tapa: asado, ahumado y hamburguesas parejitas. Para el parrillero que ya tiene todo.",
+        "ocasiones": [
+            "parrillero"
+        ],
+        "precio": 678990,
+        "precioTexto": "$678.990",
+        "presupuesto": "mas-60000",
+        "emoji": "🔥",
+        "imagen": "/img/productos/parrilla-weber-original-kettle.webp",
+        "link": "https://meli.la/1XqcMyW",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "6 cuotas sin interés",
+        "rating": 4.9,
+        "destacado": true,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
+    },
+    {
+        "slug": "aire-acondicionado-bgh-inverter-3000f",
+        "titulo": "Aire Acondicionado Split BGH Inverter Frío/Calor 3100F",
+        "descripcion": "Split inverter de 3000 frigorías frío/calor: enfría rápido, gasta menos luz y es de los más vendidos de BGH. Para pasar enero sin derretirse.",
+        "ocasiones": [
+            "verano"
+        ],
+        "precio": 929999,
+        "precioTexto": "$929.999",
+        "presupuesto": "mas-60000",
+        "emoji": "❄️",
+        "imagen": "/img/productos/aire-acondicionado-bgh-inverter-3000f.webp",
+        "link": "https://meli.la/2KgK16V",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "6 cuotas sin interés",
+        "rating": 4.9,
+        "destacado": true,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
+    },
+    {
+        "slug": "pileta-estructural-bestway-457",
+        "titulo": "Pileta Lona Grande Estructural Bestway 457x107 14970l + Kit",
+        "descripcion": "Pileta estructural de 4,57 m con casi 15.000 litros y kit incluido: el verano entero en el fondo de casa.",
+        "ocasiones": [
+            "verano"
+        ],
+        "precio": 1065886,
+        "precioTexto": "$1.065.886",
+        "presupuesto": "mas-60000",
+        "emoji": "🏊",
+        "imagen": "/img/productos/pileta-estructural-bestway-457.webp",
+        "link": "https://meli.la/166hPGD",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "9 cuotas sin interés",
+        "rating": 4.6,
+        "destacado": true,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
+    },
+    {
+        "slug": "playstation-5-slim-astro-bot-gt7",
+        "titulo": "Sony Playstation 5 Slim Standard + Juegos Astro Bot y GT7",
+        "descripcion": "La PS5 Slim con lectora y dos juegos incluidos: el regalo de Reyes que se festeja a los gritos.",
+        "ocasiones": [
+            "reyes"
+        ],
+        "precio": 2199999,
+        "precioTexto": "$2.199.999",
+        "presupuesto": "mas-60000",
+        "emoji": "🎮",
+        "imagen": "/img/productos/playstation-5-slim-astro-bot-gt7.webp",
+        "link": "https://meli.la/1qYc3BE",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "6 cuotas sin interés",
+        "rating": 4.9,
+        "destacado": true,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
+    },
+    {
         "slug": "pizarra-magica-lcd",
         "titulo": "Pizarra Mágica Led De Colores Para Niños Multicolor 8.5 Pulgadas",
         "descripcion": "Tablet LCD liviana para que dibujen y borren mil veces con un botón, sin gastar hojas ni manchar la casa.",
@@ -2178,5 +2266,93 @@ export const CATALOGO = [
         "destacado": false,
         "revisado": "2026-12-16",
         "revisadoTexto": "16/12"
+    },
+    {
+        "slug": "smart-tv-samsung-55-qled",
+        "titulo": "Smart TV Samsung 55\" QLED 4K con Tizen y Asistente de Voz",
+        "descripcion": "Tele de 55\" QLED 4K para ver películas, partidos y series en familia como en el cine.",
+        "ocasiones": [
+            "reyes"
+        ],
+        "precio": 934999,
+        "precioTexto": "$934.999",
+        "presupuesto": "mas-60000",
+        "emoji": "📺",
+        "imagen": "/img/productos/smart-tv-samsung-55-qled.webp",
+        "link": "https://meli.la/1LAjvgY",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "3 cuotas sin interés",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
+    },
+    {
+        "slug": "bicicleta-vairo-xr-4-rodado-29",
+        "titulo": "Bicicleta MTB Vairo XR 4.0 1x10 Shimano Rodado 29",
+        "descripcion": "Mountain bike rodado 29 con transmisión Shimano 1x10: para salir a pedalear todo el verano.",
+        "ocasiones": [
+            "verano"
+        ],
+        "precio": 1143912,
+        "precioTexto": "$1.143.912",
+        "presupuesto": "mas-60000",
+        "emoji": "🚲",
+        "imagen": "/img/productos/bicicleta-vairo-xr-4-rodado-29.webp",
+        "link": "https://meli.la/1Nbo2ww",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "3 cuotas sin interés",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
+    },
+    {
+        "slug": "celular-samsung-galaxy-s25-fe-256gb",
+        "titulo": "Celular Samsung Galaxy S25 FE 256 GB Jetblack",
+        "descripcion": "Galaxy S25 FE con 256 GB: buena cámara, batería para todo el día y más de 28.000 opiniones que lo respaldan.",
+        "ocasiones": [
+            "reyes"
+        ],
+        "precio": 1225496,
+        "precioTexto": "$1.225.496",
+        "presupuesto": "mas-60000",
+        "emoji": "📱",
+        "imagen": "/img/productos/celular-samsung-galaxy-s25-fe-256gb.webp",
+        "link": "https://meli.la/2DwrZpz",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "3 cuotas sin interés",
+        "rating": 4.9,
+        "destacado": false,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
+    },
+    {
+        "slug": "notebook-hp-omnibook-5-ryzen-7",
+        "titulo": "Notebook HP Omnibook 5 AMD Ryzen AI 7 350 16 GB 512 GB SSD 16\" 2K",
+        "descripcion": "Notebook de 16\" con Ryzen 7, 16 GB y SSD: para estudiar, trabajar y que dure años.",
+        "ocasiones": [
+            "reyes"
+        ],
+        "precio": 1267795,
+        "precioTexto": "$1.267.795",
+        "presupuesto": "mas-60000",
+        "emoji": "💻",
+        "imagen": "/img/productos/notebook-hp-omnibook-5-ryzen-7.webp",
+        "link": "https://meli.la/2XoBpyw",
+        "full": false,
+        "envioGratis": true,
+        "industriaNacional": false,
+        "cuotas": "9 cuotas sin interés",
+        "rating": 4.8,
+        "destacado": false,
+        "revisado": "2026-12-19",
+        "revisadoTexto": "19/12"
     }
 ];
