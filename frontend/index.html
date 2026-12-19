@@ -28,10 +28,28 @@
                            aria-label="Buscar un regalo" autocomplete="off" enterkeyhint="search">
                 </form>
             </div>
-            <div id="esquema-raiz" class="tienda-esquema">
-                <button class="btn btn-ghost btn-sm tema-toggle" type="button" aria-label="Cambiar a modo oscuro" title="Cambiar a modo oscuro">
-                    <span class="icon icon-moon" aria-hidden="true"></span>
-                </button>
+            <div class="tienda-acciones">
+                <!-- Redes a mano sin bajar hasta el pie: en celular solo la burbuja, en pantallas medianas "Seguime". -->
+                <details class="seguime">
+                    <summary class="btn btn-ghost btn-sm seguime-boton" aria-label="Seguí a Don Noel en redes sociales" title="Seguí a Don Noel">
+                        <span class="icon icon-message" aria-hidden="true"></span>
+                        <span class="seguime-texto">Seguime</span>
+                    </summary>
+                    <nav class="seguime-panel" aria-label="Redes sociales de Don Noel (menú)">
+                        <p class="seguime-titulo">@soydonnoel</p>
+                        <a href="https://www.tiktok.com/@soydonnoel" target="_blank" rel="noopener noreferrer"><span class="icon icon-tiktok" aria-hidden="true"></span>TikTok</a>
+                        <a href="https://www.instagram.com/soydonnoel/" target="_blank" rel="noopener noreferrer"><span class="icon icon-instagram" aria-hidden="true"></span>Instagram</a>
+                        <a href="https://www.facebook.com/soydonnoel" target="_blank" rel="noopener noreferrer"><span class="icon icon-facebook" aria-hidden="true"></span>Facebook</a>
+                        <a href="https://www.youtube.com/@soydonnoel" target="_blank" rel="noopener noreferrer"><span class="icon icon-youtube" aria-hidden="true"></span>YouTube</a>
+                        <a href="https://x.com/soydonnoel" target="_blank" rel="noopener noreferrer"><span class="icon icon-x-social" aria-hidden="true"></span>X</a>
+                        <a href="https://www.threads.com/@soydonnoel" target="_blank" rel="noopener noreferrer"><span class="icon icon-threads" aria-hidden="true"></span>Threads</a>
+                    </nav>
+                </details>
+                <div id="esquema-raiz" class="tienda-esquema">
+                    <button class="btn btn-ghost btn-sm tema-toggle" type="button" aria-label="Cambiar a modo oscuro" title="Cambiar a modo oscuro">
+                        <span class="icon icon-moon" aria-hidden="true"></span>
+                    </button>
+                </div>
             </div>
         </header>
 

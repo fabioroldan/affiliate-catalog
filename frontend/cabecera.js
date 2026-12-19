@@ -20,6 +20,7 @@ export function montarCabecera(
 ) {
     if (typeof document !== 'undefined') {
         document.querySelector('.tienda-marca')?.addEventListener('click', () => store.limpiarFiltros());
+        cerrarSeguimeAlSalir(document.querySelector('.seguime'));
     }
     if (raizEsquema) {
         raizEsquema.innerHTML = '';
@@ -31,4 +32,23 @@ export function montarCabecera(
     raiz.innerHTML = '';   // el marcado estático sólo cubre la primera pintura (sin salto de layout)
     mountView(buscador, raiz);
     return buscador;
+}
+
+/**
+ * El menú "Seguime" es un `<details>` (funciona sin JS); esto lo cierra al tocar afuera, al elegir una red o con Escape.
+ * @param {HTMLDetailsElement | null} menu
+ */
+function cerrarSeguimeAlSalir(menu) {
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+        if (menu.open && (!menu.contains(/** @type {Node} */ (e.target)) || /** @type {Element} */ (e.target).closest('a'))) {
+            menu.open = false;
+        }
+    });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.open) {
+            menu.open = false;
+            menu.querySelector('summary')?.focus();
+        }
+    });
 }

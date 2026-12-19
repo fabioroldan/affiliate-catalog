@@ -92,6 +92,76 @@ html {
   justify-content: flex-end;
 }
 
+/* ── Seguime: redes sociales desde la cabecera ───────────────────── */
+.tienda-acciones {
+  display: flex;
+  align-items: center;
+  gap: var(--space_1);
+}
+
+.seguime {
+  position: relative;
+}
+
+.seguime-boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space_2);
+  min-inline-size: 2.5rem;
+  block-size: 2.5rem;
+  padding-inline: var(--space_2);
+  list-style: none;
+  cursor: pointer;
+}
+
+.seguime-boton::-webkit-details-marker {
+  display: none;
+}
+
+.seguime-texto {
+  display: none;
+  font-weight: 700;
+}
+
+.seguime-panel {
+  position: absolute;
+  inset-block-start: calc(100% + var(--space_2));
+  inset-inline-end: 0;
+  z-index: var(--z-index_3);
+  display: grid;
+  gap: var(--space_1);
+  min-inline-size: 11rem;
+  padding: var(--space_2);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius_3);
+  background: var(--color-default);
+  box-shadow: var(--shadow_3);
+}
+
+.seguime-titulo {
+  margin: 0;
+  padding: var(--space_1) var(--space_2);
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.seguime-panel a {
+  display: flex;
+  align-items: center;
+  gap: var(--space_2);
+  padding: var(--space_2);
+  border-radius: var(--radius_2);
+  color: inherit;
+  text-decoration: none;
+}
+
+.seguime-panel a:hover,
+.seguime-panel a:focus-visible {
+  background: var(--color-accent);
+  color: #1f2937;
+}
+
 .tema-toggle {
   display: inline-flex;
   align-items: center;
@@ -623,6 +693,10 @@ html {
   .tienda-marca {
     grid-column: auto;
     justify-self: start;
+  }
+
+  .seguime-texto {
+    display: inline;
   }
 
   .hero-imagen img,

@@ -50,4 +50,5 @@
   .icon-youtube       { --icon: url("./svg/youtube.svg"); }
   .icon-x-social      { --icon: url("./svg/x-social.svg"); }
   .icon-threads       { --icon: url("./svg/threads.svg"); }
+  .icon-message       { --icon: url("./svg/message-circle.svg"); }
 }
